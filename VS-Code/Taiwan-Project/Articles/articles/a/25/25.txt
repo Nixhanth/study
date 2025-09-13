@@ -1,0 +1,15531 @@
+Common types of scam text messages
+How to identify scam text messages
+Drawing the line: SMS scams vs. SMS spam
+Tips to protect yourself from SMS scams
+Reporting text messaging scams
+Stay vigilant
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Features
+
+
+
+
+
+SMS
+
+
+
+Chat
+
+
+
+Collaboration
+
+
+
+Integrations
+
+
+
+Channels
+
+
+
+Contacts
+
+
+
+Email
+
+
+
+Numbers
+
+
+
+Voice
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Features 
+
+
+
+
+
+
+
+
+
+
+
+
+
+Send texts online 
+
+
+
+Send text messages to your staff and customers and receive replies. 
+
+
+
+
+
+
+
+
+
+Schedule text messages 
+
+
+
+Schedule your important SMS reminders, alerts, and campaigns. 
+
+
+
+
+
+
+
+
+
+Two-way SMS chat 
+
+
+
+Send and receive instant text messages and notifications with online SMS chat. 
+
+
+
+
+
+
+
+
+
+Import mobile numbers 
+
+
+
+Upload contacts from Excel or paste from clipboard and send campaigns. 
+
+
+
+
+
+
+
+
+
+10DLC texting 
+
+
+
+Unlock better deliverability and reliability with our 10DLC texting feature. 
+
+
+
+
+
+
+
+
+
+Toll-free texting 
+
+
+
+Use toll-free texting to run SMS campaigns and two-way messaging. 
+
+
+
+
+
+
+
+
+
+SMS marketing campaigns 
+
+
+
+Generate more sales and qualified leads for your business with SMS campaigns. 
+
+
+
+
+
+
+
+
+
+Mail merge SMS and templates 
+
+
+
+Personalize your SMS campaigns with dynamic mail merge contact fields. 
+
+
+
+
+
+
+
+
+
+Bring your own CPaaS 
+
+
+
+Enrich your CPaaS with user-friendly interface. 
+
+
+
+
+
+
+
+
+
+Two-way SMS chat 
+
+
+
+Send and receive instant text messages and notifications with online SMS chat. 
+
+
+
+
+
+
+
+
+
+Receive SMS online 
+
+
+
+Use our dedicated virtual SMS numbers to receive messages from anyone. 
+
+
+
+
+
+
+
+
+
+Click to text widget 
+
+
+
+Embed a “click-to-text” widget on your website to generate more leads. 
+
+
+
+
+
+
+
+
+
+Email to SMS 
+
+
+
+Send texts directly from your email inbox. No coding or plugins required. 
+
+
+
+
+
+
+
+
+
+Virtual mobile numbers 
+
+
+
+Receive text messages and calls from anyone without having to text them first. 
+
+
+
+
+
+
+
+
+
+Incoming messages automation 
+
+
+
+Create rules and auto-responders for processing incoming text messages. 
+
+
+
+
+
+
+
+
+
+WhatsApp 
+Soon
+
+
+
+Redefine your customer service strategy with the WhatsApp business integration. 
+
+
+
+
+
+
+
+
+
+Messenger by Meta 
+Soon
+
+
+
+Extend your communication channels with the Meta Messenger integration. 
+
+
+
+
+
+
+
+
+
+Two-way SMS chat 
+
+
+
+Send and receive instant text messages and notifications with online SMS chat. 
+
+
+
+
+
+
+
+
+
+Sub-accounts for team members 
+
+
+
+You can create sub-accounts that give team members access to. 
+
+
+
+
+
+
+
+
+
+Enterprise SMS solutions 
+
+
+
+Enterprise features include audit logs, role-based access, 2FA and SSO. 
+
+
+
+
+
+
+
+
+
+Single Sign-On (SSO) 
+
+
+
+Securely log in to Textmagic using your SSO identity provider credentials. 
+
+
+
+
+
+
+
+
+
+SMS API gateway 
+
+
+
+Integrate our SMS gateway with your website or software in minutes. 
+
+
+
+
+
+
+
+
+
+Zapier integrations 
+
+
+
+Use Zapier to connect Textmagic with your favorite apps. No coding needed. 
+
+
+
+
+
+
+
+
+
+Email to SMS 
+
+
+
+Send texts directly from your email inbox. No coding or plugins required. 
+
+
+
+
+
+
+
+
+
+Incoming messages automation 
+
+
+
+Create rules and auto-responders for processing incoming text messages. 
+
+
+
+
+
+
+
+
+
+SMS distribution lists 
+
+
+
+Deliver alerts to multiple recipients with the Email to SMS distribution lists. 
+
+
+
+
+
+
+
+
+
+Single Sign-On (SSO) 
+
+
+
+Securely log in to Textmagic using your SSO identity provider credentials. 
+
+
+
+
+
+
+
+
+
+Bring your own CPaaS 
+
+
+
+Enrich your CPaaS with user-friendly interface. 
+
+
+
+
+
+
+
+
+
+Send texts online 
+
+
+
+Send text messages to your staff and customers and receive replies. 
+
+
+
+
+
+
+
+
+
+Voice calls and forwarding 
+
+
+
+Make and receive calls, or forward them directly to your own real phone number. 
+
+
+
+
+
+
+
+
+
+Bring your own CPaaS 
+
+
+
+Enrich your CPaaS with user-friendly interface. 
+
+
+
+
+
+
+
+
+
+Email marketing 
+Soon
+
+
+
+Expand your reach with our easy-to-use email marketing campaigns feature. 
+
+
+
+
+
+
+
+
+
+Shared inboxes for teams 
+Soon
+
+
+
+Easily respond to incoming emails in a collaborative environment. 
+
+
+
+
+
+
+
+
+
+WhatsApp 
+Soon
+
+
+
+Redefine your customer service strategy with the WhatsApp business integration. 
+
+
+
+
+
+
+
+
+
+Messenger by Meta 
+Soon
+
+
+
+Extend your communication channels with the Meta Messenger integration. 
+
+
+
+
+
+
+
+
+
+Import mobile numbers 
+
+
+
+Upload contacts from Excel or paste from clipboard and send campaigns. 
+
+
+
+
+
+
+
+
+
+Text marketing lists 
+
+
+
+Organize thousands of contacts in just a couple of clicks using lists. 
+
+
+
+
+
+
+
+
+
+SMS opt-out management 
+
+
+
+Allow subscribers to opt out at any time and comply with texting regulations. 
+
+
+
+
+
+
+
+
+
+List building and subscribe forms 
+
+
+
+Grow your contacts database by embedding subscribe forms to your site. 
+
+
+
+
+
+
+
+
+
+Click to text widget 
+
+
+
+Embed a “click-to-text” widget on your website to generate more leads. 
+
+
+
+
+
+
+
+
+
+Email to SMS 
+
+
+
+Send texts directly from your email inbox. No coding or plugins required. 
+
+
+
+
+
+
+
+
+
+Email lookup and validation 
+
+
+
+Easily check the validity, deliverability, and risk level of any email address. 
+
+
+
+
+
+
+
+
+
+SMS distribution lists 
+
+
+
+Deliver alerts to multiple recipients with the Email to SMS distribution lists. 
+
+
+
+
+
+
+
+
+
+Email marketing 
+Soon
+
+
+
+Expand your reach with our easy-to-use email marketing campaigns feature. 
+
+
+
+
+
+
+
+
+
+Shared inboxes for teams 
+Soon
+
+
+
+Easily respond to incoming emails in a collaborative environment. 
+
+
+
+
+
+
+
+
+
+Virtual mobile numbers 
+
+
+
+Receive text messages and calls from anyone without having to text them first. 
+
+
+
+
+
+
+
+
+
+SMS sender ID 
+
+
+
+Brand your messages with your organization name for better open rates. 
+
+
+
+
+
+
+
+
+
+10DLC texting 
+
+
+
+Unlock better deliverability and reliability with our 10DLC texting feature. 
+
+
+
+
+
+
+
+
+
+Toll-free texting 
+
+
+
+Use toll-free texting to run SMS campaigns and two-way messaging. 
+
+
+
+
+
+
+
+
+
+Bring your own CPaaS 
+
+
+
+Enrich your CPaaS with user-friendly interface. 
+
+
+
+
+
+
+
+
+
+Voice calls and forwarding 
+
+
+
+Make and receive calls, or forward them directly to your own real phone number. 
+
+
+
+
+
+
+View all features
+
+
+
+
+
+
+
+
+Pricing 
+
+
+
+Customers 
+
+
+
+Blog 
+
+
+
+
+Help 
+
+
+
+
+
+
+
+
+
+
+How to articles 
+
+
+
+Read guides on how to use Textmagic 
+
+
+
+
+
+
+
+
+
+Video tutorials 
+
+
+
+Watch the online video tutorials 
+
+
+
+
+
+
+
+
+
+FAQ 
+
+
+
+Check the frequently asked questions 
+
+
+
+
+
+
+
+
+
+Changelog 
+
+
+
+Learn about recent product updates 
+
+
+
+
+
+
+
+
+
+Contact us 
+
+
+
+Get support via email, live chat or call 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ Log in
+Free trial
+ 
+Log in
+Free trial
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Features 
+
+
+
+
+
+
+
+
+
+
+All features 
+
+
+
+Get support via email, live chat or call 
+
+
+
+
+
+
+
+
+
+SMS 
+
+
+
+Get support via email, live chat or call 
+
+
+
+
+
+
+
+
+
+Chat 
+
+
+
+Get support via email, live chat or call 
+
+
+
+
+
+
+
+
+
+Collaboration 
+
+
+
+Get support via email, live chat or call 
+
+
+
+
+
+
+
+
+
+Integrations 
+
+
+
+Get support via email, live chat or call 
+
+
+
+
+
+
+
+
+
+Channels 
+
+
+
+Get support via email, live chat or call 
+
+
+
+
+
+
+
+
+
+Contacts 
+
+
+
+Get support via email, live chat or call 
+
+
+
+
+
+
+
+
+
+Email 
+
+
+
+Get support via email, live chat or call 
+
+
+
+
+
+
+
+
+
+Numbers 
+
+
+
+Get support via email, live chat or call 
+
+
+
+
+
+
+
+
+
+Voice 
+
+
+
+Get support via email, live chat or call 
+
+
+
+
+
+
+Pricing 
+
+
+
+Customers 
+
+
+
+Blog 
+
+
+
+
+Help 
+
+
+
+
+
+
+
+
+
+
+How to articles 
+
+
+
+Read guides on how to use Textmagic 
+
+
+
+
+
+
+
+
+
+Video tutorials 
+
+
+
+Watch the online video tutorials 
+
+
+
+
+
+
+
+
+
+FAQ 
+
+
+
+Check the frequently asked questions 
+
+
+
+
+
+
+
+
+
+Changelog 
+
+
+
+Learn about recent product updates 
+
+
+
+
+
+
+
+
+
+Contact us 
+
+
+
+Get support via email, live chat or call 
+
+
+
+
+
+
+Free trial
+Log in
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Features
+
+
+
+
+
+SMS
+
+
+
+Chat
+
+
+
+Collaboration
+
+
+
+Integrations
+
+
+
+Channels
+
+
+
+Contacts
+
+
+
+Email
+
+
+
+Numbers
+
+
+
+Voice
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Features 
+
+
+
+
+
+
+
+
+
+
+
+
+
+Send texts online 
+
+
+
+Send text messages to your staff and customers and receive replies. 
+
+
+
+
+
+
+
+
+
+Schedule text messages 
+
+
+
+Schedule your important SMS reminders, alerts, and campaigns. 
+
+
+
+
+
+
+
+
+
+Two-way SMS chat 
+
+
+
+Send and receive instant text messages and notifications with online SMS chat. 
+
+
+
+
+
+
+
+
+
+Import mobile numbers 
+
+
+
+Upload contacts from Excel or paste from clipboard and send campaigns. 
+
+
+
+
+
+
+
+
+
+10DLC texting 
+
+
+
+Unlock better deliverability and reliability with our 10DLC texting feature. 
+
+
+
+
+
+
+
+
+
+Toll-free texting 
+
+
+
+Use toll-free texting to run SMS campaigns and two-way messaging. 
+
+
+
+
+
+
+
+
+
+SMS marketing campaigns 
+
+
+
+Generate more sales and qualified leads for your business with SMS campaigns. 
+
+
+
+
+
+
+
+
+
+Mail merge SMS and templates 
+
+
+
+Personalize your SMS campaigns with dynamic mail merge contact fields. 
+
+
+
+
+
+
+
+
+
+Bring your own CPaaS 
+
+
+
+Enrich your CPaaS with user-friendly interface. 
+
+
+
+
+
+
+
+
+
+Two-way SMS chat 
+
+
+
+Send and receive instant text messages and notifications with online SMS chat. 
+
+
+
+
+
+
+
+
+
+Receive SMS online 
+
+
+
+Use our dedicated virtual SMS numbers to receive messages from anyone. 
+
+
+
+
+
+
+
+
+
+Click to text widget 
+
+
+
+Embed a “click-to-text” widget on your website to generate more leads. 
+
+
+
+
+
+
+
+
+
+Email to SMS 
+
+
+
+Send texts directly from your email inbox. No coding or plugins required. 
+
+
+
+
+
+
+
+
+
+Virtual mobile numbers 
+
+
+
+Receive text messages and calls from anyone without having to text them first. 
+
+
+
+
+
+
+
+
+
+Incoming messages automation 
+
+
+
+Create rules and auto-responders for processing incoming text messages. 
+
+
+
+
+
+
+
+
+
+WhatsApp 
+Soon
+
+
+
+Redefine your customer service strategy with the WhatsApp business integration. 
+
+
+
+
+
+
+
+
+
+Messenger by Meta 
+Soon
+
+
+
+Extend your communication channels with the Meta Messenger integration. 
+
+
+
+
+
+
+
+
+
+Two-way SMS chat 
+
+
+
+Send and receive instant text messages and notifications with online SMS chat. 
+
+
+
+
+
+
+
+
+
+Sub-accounts for team members 
+
+
+
+You can create sub-accounts that give team members access to. 
+
+
+
+
+
+
+
+
+
+Enterprise SMS solutions 
+
+
+
+Enterprise features include audit logs, role-based access, 2FA and SSO. 
+
+
+
+
+
+
+
+
+
+Single Sign-On (SSO) 
+
+
+
+Securely log in to Textmagic using your SSO identity provider credentials. 
+
+
+
+
+
+
+
+
+
+SMS API gateway 
+
+
+
+Integrate our SMS gateway with your website or software in minutes. 
+
+
+
+
+
+
+
+
+
+Zapier integrations 
+
+
+
+Use Zapier to connect Textmagic with your favorite apps. No coding needed. 
+
+
+
+
+
+
+
+
+
+Email to SMS 
+
+
+
+Send texts directly from your email inbox. No coding or plugins required. 
+
+
+
+
+
+
+
+
+
+Incoming messages automation 
+
+
+
+Create rules and auto-responders for processing incoming text messages. 
+
+
+
+
+
+
+
+
+
+SMS distribution lists 
+
+
+
+Deliver alerts to multiple recipients with the Email to SMS distribution lists. 
+
+
+
+
+
+
+
+
+
+Single Sign-On (SSO) 
+
+
+
+Securely log in to Textmagic using your SSO identity provider credentials. 
+
+
+
+
+
+
+
+
+
+Bring your own CPaaS 
+
+
+
+Enrich your CPaaS with user-friendly interface. 
+
+
+
+
+
+
+
+
+
+Send texts online 
+
+
+
+Send text messages to your staff and customers and receive replies. 
+
+
+
+
+
+
+
+
+
+Voice calls and forwarding 
+
+
+
+Make and receive calls, or forward them directly to your own real phone number. 
+
+
+
+
+
+
+
+
+
+Bring your own CPaaS 
+
+
+
+Enrich your CPaaS with user-friendly interface. 
+
+
+
+
+
+
+
+
+
+Email marketing 
+Soon
+
+
+
+Expand your reach with our easy-to-use email marketing campaigns feature. 
+
+
+
+
+
+
+
+
+
+Shared inboxes for teams 
+Soon
+
+
+
+Easily respond to incoming emails in a collaborative environment. 
+
+
+
+
+
+
+
+
+
+WhatsApp 
+Soon
+
+
+
+Redefine your customer service strategy with the WhatsApp business integration. 
+
+
+
+
+
+
+
+
+
+Messenger by Meta 
+Soon
+
+
+
+Extend your communication channels with the Meta Messenger integration. 
+
+
+
+
+
+
+
+
+
+Import mobile numbers 
+
+
+
+Upload contacts from Excel or paste from clipboard and send campaigns. 
+
+
+
+
+
+
+
+
+
+Text marketing lists 
+
+
+
+Organize thousands of contacts in just a couple of clicks using lists. 
+
+
+
+
+
+
+
+
+
+SMS opt-out management 
+
+
+
+Allow subscribers to opt out at any time and comply with texting regulations. 
+
+
+
+
+
+
+
+
+
+List building and subscribe forms 
+
+
+
+Grow your contacts database by embedding subscribe forms to your site. 
+
+
+
+
+
+
+
+
+
+Click to text widget 
+
+
+
+Embed a “click-to-text” widget on your website to generate more leads. 
+
+
+
+
+
+
+
+
+
+Email to SMS 
+
+
+
+Send texts directly from your email inbox. No coding or plugins required. 
+
+
+
+
+
+
+
+
+
+Email lookup and validation 
+
+
+
+Easily check the validity, deliverability, and risk level of any email address. 
+
+
+
+
+
+
+
+
+
+SMS distribution lists 
+
+
+
+Deliver alerts to multiple recipients with the Email to SMS distribution lists. 
+
+
+
+
+
+
+
+
+
+Email marketing 
+Soon
+
+
+
+Expand your reach with our easy-to-use email marketing campaigns feature. 
+
+
+
+
+
+
+
+
+
+Shared inboxes for teams 
+Soon
+
+
+
+Easily respond to incoming emails in a collaborative environment. 
+
+
+
+
+
+
+
+
+
+Virtual mobile numbers 
+
+
+
+Receive text messages and calls from anyone without having to text them first. 
+
+
+
+
+
+
+
+
+
+SMS sender ID 
+
+
+
+Brand your messages with your organization name for better open rates. 
+
+
+
+
+
+
+
+
+
+10DLC texting 
+
+
+
+Unlock better deliverability and reliability with our 10DLC texting feature. 
+
+
+
+
+
+
+
+
+
+Toll-free texting 
+
+
+
+Use toll-free texting to run SMS campaigns and two-way messaging. 
+
+
+
+
+
+
+
+
+
+Bring your own CPaaS 
+
+
+
+Enrich your CPaaS with user-friendly interface. 
+
+
+
+
+
+
+
+
+
+Voice calls and forwarding 
+
+
+
+Make and receive calls, or forward them directly to your own real phone number. 
+
+
+
+
+
+
+View all features
+
+
+
+
+
+
+
+
+Pricing 
+
+
+
+Customers 
+
+
+
+Blog 
+
+
+
+
+Help 
+
+
+
+
+
+
+
+
+
+
+How to articles 
+
+
+
+Read guides on how to use Textmagic 
+
+
+
+
+
+
+
+
+
+Video tutorials 
+
+
+
+Watch the online video tutorials 
+
+
+
+
+
+
+
+
+
+FAQ 
+
+
+
+Check the frequently asked questions 
+
+
+
+
+
+
+
+
+
+Changelog 
+
+
+
+Learn about recent product updates 
+
+
+
+
+
+
+
+
+
+Contact us 
+
+
+
+Get support via email, live chat or call 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ Log in
+Free trial
+ 
+Log in
+Free trial
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Features
+
+
+
+
+
+SMS
+
+
+
+Chat
+
+
+
+Collaboration
+
+
+
+Integrations
+
+
+
+Channels
+
+
+
+Contacts
+
+
+
+Email
+
+
+
+Numbers
+
+
+
+Voice
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Features 
+
+
+
+
+
+
+
+
+
+
+
+
+
+Send texts online 
+
+
+
+Send text messages to your staff and customers and receive replies. 
+
+
+
+
+
+
+
+
+
+Schedule text messages 
+
+
+
+Schedule your important SMS reminders, alerts, and campaigns. 
+
+
+
+
+
+
+
+
+
+Two-way SMS chat 
+
+
+
+Send and receive instant text messages and notifications with online SMS chat. 
+
+
+
+
+
+
+
+
+
+Import mobile numbers 
+
+
+
+Upload contacts from Excel or paste from clipboard and send campaigns. 
+
+
+
+
+
+
+
+
+
+10DLC texting 
+
+
+
+Unlock better deliverability and reliability with our 10DLC texting feature. 
+
+
+
+
+
+
+
+
+
+Toll-free texting 
+
+
+
+Use toll-free texting to run SMS campaigns and two-way messaging. 
+
+
+
+
+
+
+
+
+
+SMS marketing campaigns 
+
+
+
+Generate more sales and qualified leads for your business with SMS campaigns. 
+
+
+
+
+
+
+
+
+
+Mail merge SMS and templates 
+
+
+
+Personalize your SMS campaigns with dynamic mail merge contact fields. 
+
+
+
+
+
+
+
+
+
+Bring your own CPaaS 
+
+
+
+Enrich your CPaaS with user-friendly interface. 
+
+
+
+
+
+
+
+
+
+Two-way SMS chat 
+
+
+
+Send and receive instant text messages and notifications with online SMS chat. 
+
+
+
+
+
+
+
+
+
+Receive SMS online 
+
+
+
+Use our dedicated virtual SMS numbers to receive messages from anyone. 
+
+
+
+
+
+
+
+
+
+Click to text widget 
+
+
+
+Embed a “click-to-text” widget on your website to generate more leads. 
+
+
+
+
+
+
+
+
+
+Email to SMS 
+
+
+
+Send texts directly from your email inbox. No coding or plugins required. 
+
+
+
+
+
+
+
+
+
+Virtual mobile numbers 
+
+
+
+Receive text messages and calls from anyone without having to text them first. 
+
+
+
+
+
+
+
+
+
+Incoming messages automation 
+
+
+
+Create rules and auto-responders for processing incoming text messages. 
+
+
+
+
+
+
+
+
+
+WhatsApp 
+Soon
+
+
+
+Redefine your customer service strategy with the WhatsApp business integration. 
+
+
+
+
+
+
+
+
+
+Messenger by Meta 
+Soon
+
+
+
+Extend your communication channels with the Meta Messenger integration. 
+
+
+
+
+
+
+
+
+
+Two-way SMS chat 
+
+
+
+Send and receive instant text messages and notifications with online SMS chat. 
+
+
+
+
+
+
+
+
+
+Sub-accounts for team members 
+
+
+
+You can create sub-accounts that give team members access to. 
+
+
+
+
+
+
+
+
+
+Enterprise SMS solutions 
+
+
+
+Enterprise features include audit logs, role-based access, 2FA and SSO. 
+
+
+
+
+
+
+
+
+
+Single Sign-On (SSO) 
+
+
+
+Securely log in to Textmagic using your SSO identity provider credentials. 
+
+
+
+
+
+
+
+
+
+SMS API gateway 
+
+
+
+Integrate our SMS gateway with your website or software in minutes. 
+
+
+
+
+
+
+
+
+
+Zapier integrations 
+
+
+
+Use Zapier to connect Textmagic with your favorite apps. No coding needed. 
+
+
+
+
+
+
+
+
+
+Email to SMS 
+
+
+
+Send texts directly from your email inbox. No coding or plugins required. 
+
+
+
+
+
+
+
+
+
+Incoming messages automation 
+
+
+
+Create rules and auto-responders for processing incoming text messages. 
+
+
+
+
+
+
+
+
+
+SMS distribution lists 
+
+
+
+Deliver alerts to multiple recipients with the Email to SMS distribution lists. 
+
+
+
+
+
+
+
+
+
+Single Sign-On (SSO) 
+
+
+
+Securely log in to Textmagic using your SSO identity provider credentials. 
+
+
+
+
+
+
+
+
+
+Bring your own CPaaS 
+
+
+
+Enrich your CPaaS with user-friendly interface. 
+
+
+
+
+
+
+
+
+
+Send texts online 
+
+
+
+Send text messages to your staff and customers and receive replies. 
+
+
+
+
+
+
+
+
+
+Voice calls and forwarding 
+
+
+
+Make and receive calls, or forward them directly to your own real phone number. 
+
+
+
+
+
+
+
+
+
+Bring your own CPaaS 
+
+
+
+Enrich your CPaaS with user-friendly interface. 
+
+
+
+
+
+
+
+
+
+Email marketing 
+Soon
+
+
+
+Expand your reach with our easy-to-use email marketing campaigns feature. 
+
+
+
+
+
+
+
+
+
+Shared inboxes for teams 
+Soon
+
+
+
+Easily respond to incoming emails in a collaborative environment. 
+
+
+
+
+
+
+
+
+
+WhatsApp 
+Soon
+
+
+
+Redefine your customer service strategy with the WhatsApp business integration. 
+
+
+
+
+
+
+
+
+
+Messenger by Meta 
+Soon
+
+
+
+Extend your communication channels with the Meta Messenger integration. 
+
+
+
+
+
+
+
+
+
+Import mobile numbers 
+
+
+
+Upload contacts from Excel or paste from clipboard and send campaigns. 
+
+
+
+
+
+
+
+
+
+Text marketing lists 
+
+
+
+Organize thousands of contacts in just a couple of clicks using lists. 
+
+
+
+
+
+
+
+
+
+SMS opt-out management 
+
+
+
+Allow subscribers to opt out at any time and comply with texting regulations. 
+
+
+
+
+
+
+
+
+
+List building and subscribe forms 
+
+
+
+Grow your contacts database by embedding subscribe forms to your site. 
+
+
+
+
+
+
+
+
+
+Click to text widget 
+
+
+
+Embed a “click-to-text” widget on your website to generate more leads. 
+
+
+
+
+
+
+
+
+
+Email to SMS 
+
+
+
+Send texts directly from your email inbox. No coding or plugins required. 
+
+
+
+
+
+
+
+
+
+Email lookup and validation 
+
+
+
+Easily check the validity, deliverability, and risk level of any email address. 
+
+
+
+
+
+
+
+
+
+SMS distribution lists 
+
+
+
+Deliver alerts to multiple recipients with the Email to SMS distribution lists. 
+
+
+
+
+
+
+
+
+
+Email marketing 
+Soon
+
+
+
+Expand your reach with our easy-to-use email marketing campaigns feature. 
+
+
+
+
+
+
+
+
+
+Shared inboxes for teams 
+Soon
+
+
+
+Easily respond to incoming emails in a collaborative environment. 
+
+
+
+
+
+
+
+
+
+Virtual mobile numbers 
+
+
+
+Receive text messages and calls from anyone without having to text them first. 
+
+
+
+
+
+
+
+
+
+SMS sender ID 
+
+
+
+Brand your messages with your organization name for better open rates. 
+
+
+
+
+
+
+
+
+
+10DLC texting 
+
+
+
+Unlock better deliverability and reliability with our 10DLC texting feature. 
+
+
+
+
+
+
+
+
+
+Toll-free texting 
+
+
+
+Use toll-free texting to run SMS campaigns and two-way messaging. 
+
+
+
+
+
+
+
+
+
+Bring your own CPaaS 
+
+
+
+Enrich your CPaaS with user-friendly interface. 
+
+
+
+
+
+
+
+
+
+Voice calls and forwarding 
+
+
+
+Make and receive calls, or forward them directly to your own real phone number. 
+
+
+
+
+
+
+View all features
+
+
+
+
+
+
+
+
+Pricing 
+
+
+
+Customers 
+
+
+
+Blog 
+
+
+
+
+Help 
+
+
+
+
+
+
+
+
+
+
+How to articles 
+
+
+
+Read guides on how to use Textmagic 
+
+
+
+
+
+
+
+
+
+Video tutorials 
+
+
+
+Watch the online video tutorials 
+
+
+
+
+
+
+
+
+
+FAQ 
+
+
+
+Check the frequently asked questions 
+
+
+
+
+
+
+
+
+
+Changelog 
+
+
+
+Learn about recent product updates 
+
+
+
+
+
+
+
+
+
+Contact us 
+
+
+
+Get support via email, live chat or call 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ Log in
+Free trial
+ 
+Log in
+Free trial
+
+
+
+
+
+
+
+
+
+
+
+Features
+
+
+
+
+
+SMS
+
+
+
+Chat
+
+
+
+Collaboration
+
+
+
+Integrations
+
+
+
+Channels
+
+
+
+Contacts
+
+
+
+Email
+
+
+
+Numbers
+
+
+
+Voice
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Features 
+
+
+
+
+
+
+
+
+
+
+
+
+
+Send texts online 
+
+
+
+Send text messages to your staff and customers and receive replies. 
+
+
+
+
+
+
+
+
+
+Schedule text messages 
+
+
+
+Schedule your important SMS reminders, alerts, and campaigns. 
+
+
+
+
+
+
+
+
+
+Two-way SMS chat 
+
+
+
+Send and receive instant text messages and notifications with online SMS chat. 
+
+
+
+
+
+
+
+
+
+Import mobile numbers 
+
+
+
+Upload contacts from Excel or paste from clipboard and send campaigns. 
+
+
+
+
+
+
+
+
+
+10DLC texting 
+
+
+
+Unlock better deliverability and reliability with our 10DLC texting feature. 
+
+
+
+
+
+
+
+
+
+Toll-free texting 
+
+
+
+Use toll-free texting to run SMS campaigns and two-way messaging. 
+
+
+
+
+
+
+
+
+
+SMS marketing campaigns 
+
+
+
+Generate more sales and qualified leads for your business with SMS campaigns. 
+
+
+
+
+
+
+
+
+
+Mail merge SMS and templates 
+
+
+
+Personalize your SMS campaigns with dynamic mail merge contact fields. 
+
+
+
+
+
+
+
+
+
+Bring your own CPaaS 
+
+
+
+Enrich your CPaaS with user-friendly interface. 
+
+
+
+
+
+
+
+
+
+Two-way SMS chat 
+
+
+
+Send and receive instant text messages and notifications with online SMS chat. 
+
+
+
+
+
+
+
+
+
+Receive SMS online 
+
+
+
+Use our dedicated virtual SMS numbers to receive messages from anyone. 
+
+
+
+
+
+
+
+
+
+Click to text widget 
+
+
+
+Embed a “click-to-text” widget on your website to generate more leads. 
+
+
+
+
+
+
+
+
+
+Email to SMS 
+
+
+
+Send texts directly from your email inbox. No coding or plugins required. 
+
+
+
+
+
+
+
+
+
+Virtual mobile numbers 
+
+
+
+Receive text messages and calls from anyone without having to text them first. 
+
+
+
+
+
+
+
+
+
+Incoming messages automation 
+
+
+
+Create rules and auto-responders for processing incoming text messages. 
+
+
+
+
+
+
+
+
+
+WhatsApp 
+Soon
+
+
+
+Redefine your customer service strategy with the WhatsApp business integration. 
+
+
+
+
+
+
+
+
+
+Messenger by Meta 
+Soon
+
+
+
+Extend your communication channels with the Meta Messenger integration. 
+
+
+
+
+
+
+
+
+
+Two-way SMS chat 
+
+
+
+Send and receive instant text messages and notifications with online SMS chat. 
+
+
+
+
+
+
+
+
+
+Sub-accounts for team members 
+
+
+
+You can create sub-accounts that give team members access to. 
+
+
+
+
+
+
+
+
+
+Enterprise SMS solutions 
+
+
+
+Enterprise features include audit logs, role-based access, 2FA and SSO. 
+
+
+
+
+
+
+
+
+
+Single Sign-On (SSO) 
+
+
+
+Securely log in to Textmagic using your SSO identity provider credentials. 
+
+
+
+
+
+
+
+
+
+SMS API gateway 
+
+
+
+Integrate our SMS gateway with your website or software in minutes. 
+
+
+
+
+
+
+
+
+
+Zapier integrations 
+
+
+
+Use Zapier to connect Textmagic with your favorite apps. No coding needed. 
+
+
+
+
+
+
+
+
+
+Email to SMS 
+
+
+
+Send texts directly from your email inbox. No coding or plugins required. 
+
+
+
+
+
+
+
+
+
+Incoming messages automation 
+
+
+
+Create rules and auto-responders for processing incoming text messages. 
+
+
+
+
+
+
+
+
+
+SMS distribution lists 
+
+
+
+Deliver alerts to multiple recipients with the Email to SMS distribution lists. 
+
+
+
+
+
+
+
+
+
+Single Sign-On (SSO) 
+
+
+
+Securely log in to Textmagic using your SSO identity provider credentials. 
+
+
+
+
+
+
+
+
+
+Bring your own CPaaS 
+
+
+
+Enrich your CPaaS with user-friendly interface. 
+
+
+
+
+
+
+
+
+
+Send texts online 
+
+
+
+Send text messages to your staff and customers and receive replies. 
+
+
+
+
+
+
+
+
+
+Voice calls and forwarding 
+
+
+
+Make and receive calls, or forward them directly to your own real phone number. 
+
+
+
+
+
+
+
+
+
+Bring your own CPaaS 
+
+
+
+Enrich your CPaaS with user-friendly interface. 
+
+
+
+
+
+
+
+
+
+Email marketing 
+Soon
+
+
+
+Expand your reach with our easy-to-use email marketing campaigns feature. 
+
+
+
+
+
+
+
+
+
+Shared inboxes for teams 
+Soon
+
+
+
+Easily respond to incoming emails in a collaborative environment. 
+
+
+
+
+
+
+
+
+
+WhatsApp 
+Soon
+
+
+
+Redefine your customer service strategy with the WhatsApp business integration. 
+
+
+
+
+
+
+
+
+
+Messenger by Meta 
+Soon
+
+
+
+Extend your communication channels with the Meta Messenger integration. 
+
+
+
+
+
+
+
+
+
+Import mobile numbers 
+
+
+
+Upload contacts from Excel or paste from clipboard and send campaigns. 
+
+
+
+
+
+
+
+
+
+Text marketing lists 
+
+
+
+Organize thousands of contacts in just a couple of clicks using lists. 
+
+
+
+
+
+
+
+
+
+SMS opt-out management 
+
+
+
+Allow subscribers to opt out at any time and comply with texting regulations. 
+
+
+
+
+
+
+
+
+
+List building and subscribe forms 
+
+
+
+Grow your contacts database by embedding subscribe forms to your site. 
+
+
+
+
+
+
+
+
+
+Click to text widget 
+
+
+
+Embed a “click-to-text” widget on your website to generate more leads. 
+
+
+
+
+
+
+
+
+
+Email to SMS 
+
+
+
+Send texts directly from your email inbox. No coding or plugins required. 
+
+
+
+
+
+
+
+
+
+Email lookup and validation 
+
+
+
+Easily check the validity, deliverability, and risk level of any email address. 
+
+
+
+
+
+
+
+
+
+SMS distribution lists 
+
+
+
+Deliver alerts to multiple recipients with the Email to SMS distribution lists. 
+
+
+
+
+
+
+
+
+
+Email marketing 
+Soon
+
+
+
+Expand your reach with our easy-to-use email marketing campaigns feature. 
+
+
+
+
+
+
+
+
+
+Shared inboxes for teams 
+Soon
+
+
+
+Easily respond to incoming emails in a collaborative environment. 
+
+
+
+
+
+
+
+
+
+Virtual mobile numbers 
+
+
+
+Receive text messages and calls from anyone without having to text them first. 
+
+
+
+
+
+
+
+
+
+SMS sender ID 
+
+
+
+Brand your messages with your organization name for better open rates. 
+
+
+
+
+
+
+
+
+
+10DLC texting 
+
+
+
+Unlock better deliverability and reliability with our 10DLC texting feature. 
+
+
+
+
+
+
+
+
+
+Toll-free texting 
+
+
+
+Use toll-free texting to run SMS campaigns and two-way messaging. 
+
+
+
+
+
+
+
+
+
+Bring your own CPaaS 
+
+
+
+Enrich your CPaaS with user-friendly interface. 
+
+
+
+
+
+
+
+
+
+Voice calls and forwarding 
+
+
+
+Make and receive calls, or forward them directly to your own real phone number. 
+
+
+
+
+
+
+View all features
+
+
+
+
+
+
+
+
+Pricing 
+
+
+
+Customers 
+
+
+
+Blog 
+
+
+
+
+Help 
+
+
+
+
+
+
+
+
+
+
+How to articles 
+
+
+
+Read guides on how to use Textmagic 
+
+
+
+
+
+
+
+
+
+Video tutorials 
+
+
+
+Watch the online video tutorials 
+
+
+
+
+
+
+
+
+
+FAQ 
+
+
+
+Check the frequently asked questions 
+
+
+
+
+
+
+
+
+
+Changelog 
+
+
+
+Learn about recent product updates 
+
+
+
+
+
+
+
+
+
+Contact us 
+
+
+
+Get support via email, live chat or call 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Features
+
+
+
+
+
+SMS
+
+
+
+Chat
+
+
+
+Collaboration
+
+
+
+Integrations
+
+
+
+Channels
+
+
+
+Contacts
+
+
+
+Email
+
+
+
+Numbers
+
+
+
+Voice
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Features 
+
+
+
+
+
+
+
+
+
+
+
+
+
+Send texts online 
+
+
+
+Send text messages to your staff and customers and receive replies. 
+
+
+
+
+
+
+
+
+
+Schedule text messages 
+
+
+
+Schedule your important SMS reminders, alerts, and campaigns. 
+
+
+
+
+
+
+
+
+
+Two-way SMS chat 
+
+
+
+Send and receive instant text messages and notifications with online SMS chat. 
+
+
+
+
+
+
+
+
+
+Import mobile numbers 
+
+
+
+Upload contacts from Excel or paste from clipboard and send campaigns. 
+
+
+
+
+
+
+
+
+
+10DLC texting 
+
+
+
+Unlock better deliverability and reliability with our 10DLC texting feature. 
+
+
+
+
+
+
+
+
+
+Toll-free texting 
+
+
+
+Use toll-free texting to run SMS campaigns and two-way messaging. 
+
+
+
+
+
+
+
+
+
+SMS marketing campaigns 
+
+
+
+Generate more sales and qualified leads for your business with SMS campaigns. 
+
+
+
+
+
+
+
+
+
+Mail merge SMS and templates 
+
+
+
+Personalize your SMS campaigns with dynamic mail merge contact fields. 
+
+
+
+
+
+
+
+
+
+Bring your own CPaaS 
+
+
+
+Enrich your CPaaS with user-friendly interface. 
+
+
+
+
+
+
+
+
+
+Two-way SMS chat 
+
+
+
+Send and receive instant text messages and notifications with online SMS chat. 
+
+
+
+
+
+
+
+
+
+Receive SMS online 
+
+
+
+Use our dedicated virtual SMS numbers to receive messages from anyone. 
+
+
+
+
+
+
+
+
+
+Click to text widget 
+
+
+
+Embed a “click-to-text” widget on your website to generate more leads. 
+
+
+
+
+
+
+
+
+
+Email to SMS 
+
+
+
+Send texts directly from your email inbox. No coding or plugins required. 
+
+
+
+
+
+
+
+
+
+Virtual mobile numbers 
+
+
+
+Receive text messages and calls from anyone without having to text them first. 
+
+
+
+
+
+
+
+
+
+Incoming messages automation 
+
+
+
+Create rules and auto-responders for processing incoming text messages. 
+
+
+
+
+
+
+
+
+
+WhatsApp 
+Soon
+
+
+
+Redefine your customer service strategy with the WhatsApp business integration. 
+
+
+
+
+
+
+
+
+
+Messenger by Meta 
+Soon
+
+
+
+Extend your communication channels with the Meta Messenger integration. 
+
+
+
+
+
+
+
+
+
+Two-way SMS chat 
+
+
+
+Send and receive instant text messages and notifications with online SMS chat. 
+
+
+
+
+
+
+
+
+
+Sub-accounts for team members 
+
+
+
+You can create sub-accounts that give team members access to. 
+
+
+
+
+
+
+
+
+
+Enterprise SMS solutions 
+
+
+
+Enterprise features include audit logs, role-based access, 2FA and SSO. 
+
+
+
+
+
+
+
+
+
+Single Sign-On (SSO) 
+
+
+
+Securely log in to Textmagic using your SSO identity provider credentials. 
+
+
+
+
+
+
+
+
+
+SMS API gateway 
+
+
+
+Integrate our SMS gateway with your website or software in minutes. 
+
+
+
+
+
+
+
+
+
+Zapier integrations 
+
+
+
+Use Zapier to connect Textmagic with your favorite apps. No coding needed. 
+
+
+
+
+
+
+
+
+
+Email to SMS 
+
+
+
+Send texts directly from your email inbox. No coding or plugins required. 
+
+
+
+
+
+
+
+
+
+Incoming messages automation 
+
+
+
+Create rules and auto-responders for processing incoming text messages. 
+
+
+
+
+
+
+
+
+
+SMS distribution lists 
+
+
+
+Deliver alerts to multiple recipients with the Email to SMS distribution lists. 
+
+
+
+
+
+
+
+
+
+Single Sign-On (SSO) 
+
+
+
+Securely log in to Textmagic using your SSO identity provider credentials. 
+
+
+
+
+
+
+
+
+
+Bring your own CPaaS 
+
+
+
+Enrich your CPaaS with user-friendly interface. 
+
+
+
+
+
+
+
+
+
+Send texts online 
+
+
+
+Send text messages to your staff and customers and receive replies. 
+
+
+
+
+
+
+
+
+
+Voice calls and forwarding 
+
+
+
+Make and receive calls, or forward them directly to your own real phone number. 
+
+
+
+
+
+
+
+
+
+Bring your own CPaaS 
+
+
+
+Enrich your CPaaS with user-friendly interface. 
+
+
+
+
+
+
+
+
+
+Email marketing 
+Soon
+
+
+
+Expand your reach with our easy-to-use email marketing campaigns feature. 
+
+
+
+
+
+
+
+
+
+Shared inboxes for teams 
+Soon
+
+
+
+Easily respond to incoming emails in a collaborative environment. 
+
+
+
+
+
+
+
+
+
+WhatsApp 
+Soon
+
+
+
+Redefine your customer service strategy with the WhatsApp business integration. 
+
+
+
+
+
+
+
+
+
+Messenger by Meta 
+Soon
+
+
+
+Extend your communication channels with the Meta Messenger integration. 
+
+
+
+
+
+
+
+
+
+Import mobile numbers 
+
+
+
+Upload contacts from Excel or paste from clipboard and send campaigns. 
+
+
+
+
+
+
+
+
+
+Text marketing lists 
+
+
+
+Organize thousands of contacts in just a couple of clicks using lists. 
+
+
+
+
+
+
+
+
+
+SMS opt-out management 
+
+
+
+Allow subscribers to opt out at any time and comply with texting regulations. 
+
+
+
+
+
+
+
+
+
+List building and subscribe forms 
+
+
+
+Grow your contacts database by embedding subscribe forms to your site. 
+
+
+
+
+
+
+
+
+
+Click to text widget 
+
+
+
+Embed a “click-to-text” widget on your website to generate more leads. 
+
+
+
+
+
+
+
+
+
+Email to SMS 
+
+
+
+Send texts directly from your email inbox. No coding or plugins required. 
+
+
+
+
+
+
+
+
+
+Email lookup and validation 
+
+
+
+Easily check the validity, deliverability, and risk level of any email address. 
+
+
+
+
+
+
+
+
+
+SMS distribution lists 
+
+
+
+Deliver alerts to multiple recipients with the Email to SMS distribution lists. 
+
+
+
+
+
+
+
+
+
+Email marketing 
+Soon
+
+
+
+Expand your reach with our easy-to-use email marketing campaigns feature. 
+
+
+
+
+
+
+
+
+
+Shared inboxes for teams 
+Soon
+
+
+
+Easily respond to incoming emails in a collaborative environment. 
+
+
+
+
+
+
+
+
+
+Virtual mobile numbers 
+
+
+
+Receive text messages and calls from anyone without having to text them first. 
+
+
+
+
+
+
+
+
+
+SMS sender ID 
+
+
+
+Brand your messages with your organization name for better open rates. 
+
+
+
+
+
+
+
+
+
+10DLC texting 
+
+
+
+Unlock better deliverability and reliability with our 10DLC texting feature. 
+
+
+
+
+
+
+
+
+
+Toll-free texting 
+
+
+
+Use toll-free texting to run SMS campaigns and two-way messaging. 
+
+
+
+
+
+
+
+
+
+Bring your own CPaaS 
+
+
+
+Enrich your CPaaS with user-friendly interface. 
+
+
+
+
+
+
+
+
+
+Voice calls and forwarding 
+
+
+
+Make and receive calls, or forward them directly to your own real phone number. 
+
+
+
+
+
+
+View all features
+
+
+
+
+
+
+
+
+
+SMS
+
+
+
+Chat
+
+
+
+Collaboration
+
+
+
+Integrations
+
+
+
+Channels
+
+
+
+Contacts
+
+
+
+Email
+
+
+
+Numbers
+
+
+
+Voice
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Features 
+
+
+
+
+
+
+
+
+
+
+
+
+
+Send texts online 
+
+
+
+Send text messages to your staff and customers and receive replies. 
+
+
+
+
+
+
+
+
+
+Schedule text messages 
+
+
+
+Schedule your important SMS reminders, alerts, and campaigns. 
+
+
+
+
+
+
+
+
+
+Two-way SMS chat 
+
+
+
+Send and receive instant text messages and notifications with online SMS chat. 
+
+
+
+
+
+
+
+
+
+Import mobile numbers 
+
+
+
+Upload contacts from Excel or paste from clipboard and send campaigns. 
+
+
+
+
+
+
+
+
+
+10DLC texting 
+
+
+
+Unlock better deliverability and reliability with our 10DLC texting feature. 
+
+
+
+
+
+
+
+
+
+Toll-free texting 
+
+
+
+Use toll-free texting to run SMS campaigns and two-way messaging. 
+
+
+
+
+
+
+
+
+
+SMS marketing campaigns 
+
+
+
+Generate more sales and qualified leads for your business with SMS campaigns. 
+
+
+
+
+
+
+
+
+
+Mail merge SMS and templates 
+
+
+
+Personalize your SMS campaigns with dynamic mail merge contact fields. 
+
+
+
+
+
+
+
+
+
+Bring your own CPaaS 
+
+
+
+Enrich your CPaaS with user-friendly interface. 
+
+
+
+
+
+
+
+
+
+Two-way SMS chat 
+
+
+
+Send and receive instant text messages and notifications with online SMS chat. 
+
+
+
+
+
+
+
+
+
+Receive SMS online 
+
+
+
+Use our dedicated virtual SMS numbers to receive messages from anyone. 
+
+
+
+
+
+
+
+
+
+Click to text widget 
+
+
+
+Embed a “click-to-text” widget on your website to generate more leads. 
+
+
+
+
+
+
+
+
+
+Email to SMS 
+
+
+
+Send texts directly from your email inbox. No coding or plugins required. 
+
+
+
+
+
+
+
+
+
+Virtual mobile numbers 
+
+
+
+Receive text messages and calls from anyone without having to text them first. 
+
+
+
+
+
+
+
+
+
+Incoming messages automation 
+
+
+
+Create rules and auto-responders for processing incoming text messages. 
+
+
+
+
+
+
+
+
+
+WhatsApp 
+Soon
+
+
+
+Redefine your customer service strategy with the WhatsApp business integration. 
+
+
+
+
+
+
+
+
+
+Messenger by Meta 
+Soon
+
+
+
+Extend your communication channels with the Meta Messenger integration. 
+
+
+
+
+
+
+
+
+
+Two-way SMS chat 
+
+
+
+Send and receive instant text messages and notifications with online SMS chat. 
+
+
+
+
+
+
+
+
+
+Sub-accounts for team members 
+
+
+
+You can create sub-accounts that give team members access to. 
+
+
+
+
+
+
+
+
+
+Enterprise SMS solutions 
+
+
+
+Enterprise features include audit logs, role-based access, 2FA and SSO. 
+
+
+
+
+
+
+
+
+
+Single Sign-On (SSO) 
+
+
+
+Securely log in to Textmagic using your SSO identity provider credentials. 
+
+
+
+
+
+
+
+
+
+SMS API gateway 
+
+
+
+Integrate our SMS gateway with your website or software in minutes. 
+
+
+
+
+
+
+
+
+
+Zapier integrations 
+
+
+
+Use Zapier to connect Textmagic with your favorite apps. No coding needed. 
+
+
+
+
+
+
+
+
+
+Email to SMS 
+
+
+
+Send texts directly from your email inbox. No coding or plugins required. 
+
+
+
+
+
+
+
+
+
+Incoming messages automation 
+
+
+
+Create rules and auto-responders for processing incoming text messages. 
+
+
+
+
+
+
+
+
+
+SMS distribution lists 
+
+
+
+Deliver alerts to multiple recipients with the Email to SMS distribution lists. 
+
+
+
+
+
+
+
+
+
+Single Sign-On (SSO) 
+
+
+
+Securely log in to Textmagic using your SSO identity provider credentials. 
+
+
+
+
+
+
+
+
+
+Bring your own CPaaS 
+
+
+
+Enrich your CPaaS with user-friendly interface. 
+
+
+
+
+
+
+
+
+
+Send texts online 
+
+
+
+Send text messages to your staff and customers and receive replies. 
+
+
+
+
+
+
+
+
+
+Voice calls and forwarding 
+
+
+
+Make and receive calls, or forward them directly to your own real phone number. 
+
+
+
+
+
+
+
+
+
+Bring your own CPaaS 
+
+
+
+Enrich your CPaaS with user-friendly interface. 
+
+
+
+
+
+
+
+
+
+Email marketing 
+Soon
+
+
+
+Expand your reach with our easy-to-use email marketing campaigns feature. 
+
+
+
+
+
+
+
+
+
+Shared inboxes for teams 
+Soon
+
+
+
+Easily respond to incoming emails in a collaborative environment. 
+
+
+
+
+
+
+
+
+
+WhatsApp 
+Soon
+
+
+
+Redefine your customer service strategy with the WhatsApp business integration. 
+
+
+
+
+
+
+
+
+
+Messenger by Meta 
+Soon
+
+
+
+Extend your communication channels with the Meta Messenger integration. 
+
+
+
+
+
+
+
+
+
+Import mobile numbers 
+
+
+
+Upload contacts from Excel or paste from clipboard and send campaigns. 
+
+
+
+
+
+
+
+
+
+Text marketing lists 
+
+
+
+Organize thousands of contacts in just a couple of clicks using lists. 
+
+
+
+
+
+
+
+
+
+SMS opt-out management 
+
+
+
+Allow subscribers to opt out at any time and comply with texting regulations. 
+
+
+
+
+
+
+
+
+
+List building and subscribe forms 
+
+
+
+Grow your contacts database by embedding subscribe forms to your site. 
+
+
+
+
+
+
+
+
+
+Click to text widget 
+
+
+
+Embed a “click-to-text” widget on your website to generate more leads. 
+
+
+
+
+
+
+
+
+
+Email to SMS 
+
+
+
+Send texts directly from your email inbox. No coding or plugins required. 
+
+
+
+
+
+
+
+
+
+Email lookup and validation 
+
+
+
+Easily check the validity, deliverability, and risk level of any email address. 
+
+
+
+
+
+
+
+
+
+SMS distribution lists 
+
+
+
+Deliver alerts to multiple recipients with the Email to SMS distribution lists. 
+
+
+
+
+
+
+
+
+
+Email marketing 
+Soon
+
+
+
+Expand your reach with our easy-to-use email marketing campaigns feature. 
+
+
+
+
+
+
+
+
+
+Shared inboxes for teams 
+Soon
+
+
+
+Easily respond to incoming emails in a collaborative environment. 
+
+
+
+
+
+
+
+
+
+Virtual mobile numbers 
+
+
+
+Receive text messages and calls from anyone without having to text them first. 
+
+
+
+
+
+
+
+
+
+SMS sender ID 
+
+
+
+Brand your messages with your organization name for better open rates. 
+
+
+
+
+
+
+
+
+
+10DLC texting 
+
+
+
+Unlock better deliverability and reliability with our 10DLC texting feature. 
+
+
+
+
+
+
+
+
+
+Toll-free texting 
+
+
+
+Use toll-free texting to run SMS campaigns and two-way messaging. 
+
+
+
+
+
+
+
+
+
+Bring your own CPaaS 
+
+
+
+Enrich your CPaaS with user-friendly interface. 
+
+
+
+
+
+
+
+
+
+Voice calls and forwarding 
+
+
+
+Make and receive calls, or forward them directly to your own real phone number. 
+
+
+
+
+
+
+View all features
+
+
+
+
+
+
+
+SMS
+
+
+
+Chat
+
+
+
+Collaboration
+
+
+
+Integrations
+
+
+
+Channels
+
+
+
+Contacts
+
+
+
+Email
+
+
+
+Numbers
+
+
+
+Voice
+
+
+
+
+SMS
+
+
+
+Chat
+
+
+
+Collaboration
+
+
+
+Integrations
+
+
+
+Channels
+
+
+
+Contacts
+
+
+
+Email
+
+
+
+Numbers
+
+
+
+Voice
+
+
+
+
+
+
+
+
+
+
+
+
+All Features 
+
+
+
+
+
+
+
+
+
+
+
+
+
+Send texts online 
+
+
+
+Send text messages to your staff and customers and receive replies. 
+
+
+
+
+
+
+
+
+
+Schedule text messages 
+
+
+
+Schedule your important SMS reminders, alerts, and campaigns. 
+
+
+
+
+
+
+
+
+
+Two-way SMS chat 
+
+
+
+Send and receive instant text messages and notifications with online SMS chat. 
+
+
+
+
+
+
+
+
+
+Import mobile numbers 
+
+
+
+Upload contacts from Excel or paste from clipboard and send campaigns. 
+
+
+
+
+
+
+
+
+
+10DLC texting 
+
+
+
+Unlock better deliverability and reliability with our 10DLC texting feature. 
+
+
+
+
+
+
+
+
+
+Toll-free texting 
+
+
+
+Use toll-free texting to run SMS campaigns and two-way messaging. 
+
+
+
+
+
+
+
+
+
+SMS marketing campaigns 
+
+
+
+Generate more sales and qualified leads for your business with SMS campaigns. 
+
+
+
+
+
+
+
+
+
+Mail merge SMS and templates 
+
+
+
+Personalize your SMS campaigns with dynamic mail merge contact fields. 
+
+
+
+
+
+
+
+
+
+Bring your own CPaaS 
+
+
+
+Enrich your CPaaS with user-friendly interface. 
+
+
+
+
+
+
+
+
+
+Two-way SMS chat 
+
+
+
+Send and receive instant text messages and notifications with online SMS chat. 
+
+
+
+
+
+
+
+
+
+Receive SMS online 
+
+
+
+Use our dedicated virtual SMS numbers to receive messages from anyone. 
+
+
+
+
+
+
+
+
+
+Click to text widget 
+
+
+
+Embed a “click-to-text” widget on your website to generate more leads. 
+
+
+
+
+
+
+
+
+
+Email to SMS 
+
+
+
+Send texts directly from your email inbox. No coding or plugins required. 
+
+
+
+
+
+
+
+
+
+Virtual mobile numbers 
+
+
+
+Receive text messages and calls from anyone without having to text them first. 
+
+
+
+
+
+
+
+
+
+Incoming messages automation 
+
+
+
+Create rules and auto-responders for processing incoming text messages. 
+
+
+
+
+
+
+
+
+
+WhatsApp 
+Soon
+
+
+
+Redefine your customer service strategy with the WhatsApp business integration. 
+
+
+
+
+
+
+
+
+
+Messenger by Meta 
+Soon
+
+
+
+Extend your communication channels with the Meta Messenger integration. 
+
+
+
+
+
+
+
+
+
+Two-way SMS chat 
+
+
+
+Send and receive instant text messages and notifications with online SMS chat. 
+
+
+
+
+
+
+
+
+
+Sub-accounts for team members 
+
+
+
+You can create sub-accounts that give team members access to. 
+
+
+
+
+
+
+
+
+
+Enterprise SMS solutions 
+
+
+
+Enterprise features include audit logs, role-based access, 2FA and SSO. 
+
+
+
+
+
+
+
+
+
+Single Sign-On (SSO) 
+
+
+
+Securely log in to Textmagic using your SSO identity provider credentials. 
+
+
+
+
+
+
+
+
+
+SMS API gateway 
+
+
+
+Integrate our SMS gateway with your website or software in minutes. 
+
+
+
+
+
+
+
+
+
+Zapier integrations 
+
+
+
+Use Zapier to connect Textmagic with your favorite apps. No coding needed. 
+
+
+
+
+
+
+
+
+
+Email to SMS 
+
+
+
+Send texts directly from your email inbox. No coding or plugins required. 
+
+
+
+
+
+
+
+
+
+Incoming messages automation 
+
+
+
+Create rules and auto-responders for processing incoming text messages. 
+
+
+
+
+
+
+
+
+
+SMS distribution lists 
+
+
+
+Deliver alerts to multiple recipients with the Email to SMS distribution lists. 
+
+
+
+
+
+
+
+
+
+Single Sign-On (SSO) 
+
+
+
+Securely log in to Textmagic using your SSO identity provider credentials. 
+
+
+
+
+
+
+
+
+
+Bring your own CPaaS 
+
+
+
+Enrich your CPaaS with user-friendly interface. 
+
+
+
+
+
+
+
+
+
+Send texts online 
+
+
+
+Send text messages to your staff and customers and receive replies. 
+
+
+
+
+
+
+
+
+
+Voice calls and forwarding 
+
+
+
+Make and receive calls, or forward them directly to your own real phone number. 
+
+
+
+
+
+
+
+
+
+Bring your own CPaaS 
+
+
+
+Enrich your CPaaS with user-friendly interface. 
+
+
+
+
+
+
+
+
+
+Email marketing 
+Soon
+
+
+
+Expand your reach with our easy-to-use email marketing campaigns feature. 
+
+
+
+
+
+
+
+
+
+Shared inboxes for teams 
+Soon
+
+
+
+Easily respond to incoming emails in a collaborative environment. 
+
+
+
+
+
+
+
+
+
+WhatsApp 
+Soon
+
+
+
+Redefine your customer service strategy with the WhatsApp business integration. 
+
+
+
+
+
+
+
+
+
+Messenger by Meta 
+Soon
+
+
+
+Extend your communication channels with the Meta Messenger integration. 
+
+
+
+
+
+
+
+
+
+Import mobile numbers 
+
+
+
+Upload contacts from Excel or paste from clipboard and send campaigns. 
+
+
+
+
+
+
+
+
+
+Text marketing lists 
+
+
+
+Organize thousands of contacts in just a couple of clicks using lists. 
+
+
+
+
+
+
+
+
+
+SMS opt-out management 
+
+
+
+Allow subscribers to opt out at any time and comply with texting regulations. 
+
+
+
+
+
+
+
+
+
+List building and subscribe forms 
+
+
+
+Grow your contacts database by embedding subscribe forms to your site. 
+
+
+
+
+
+
+
+
+
+Click to text widget 
+
+
+
+Embed a “click-to-text” widget on your website to generate more leads. 
+
+
+
+
+
+
+
+
+
+Email to SMS 
+
+
+
+Send texts directly from your email inbox. No coding or plugins required. 
+
+
+
+
+
+
+
+
+
+Email lookup and validation 
+
+
+
+Easily check the validity, deliverability, and risk level of any email address. 
+
+
+
+
+
+
+
+
+
+SMS distribution lists 
+
+
+
+Deliver alerts to multiple recipients with the Email to SMS distribution lists. 
+
+
+
+
+
+
+
+
+
+Email marketing 
+Soon
+
+
+
+Expand your reach with our easy-to-use email marketing campaigns feature. 
+
+
+
+
+
+
+
+
+
+Shared inboxes for teams 
+Soon
+
+
+
+Easily respond to incoming emails in a collaborative environment. 
+
+
+
+
+
+
+
+
+
+Virtual mobile numbers 
+
+
+
+Receive text messages and calls from anyone without having to text them first. 
+
+
+
+
+
+
+
+
+
+SMS sender ID 
+
+
+
+Brand your messages with your organization name for better open rates. 
+
+
+
+
+
+
+
+
+
+10DLC texting 
+
+
+
+Unlock better deliverability and reliability with our 10DLC texting feature. 
+
+
+
+
+
+
+
+
+
+Toll-free texting 
+
+
+
+Use toll-free texting to run SMS campaigns and two-way messaging. 
+
+
+
+
+
+
+
+
+
+Bring your own CPaaS 
+
+
+
+Enrich your CPaaS with user-friendly interface. 
+
+
+
+
+
+
+
+
+
+Voice calls and forwarding 
+
+
+
+Make and receive calls, or forward them directly to your own real phone number. 
+
+
+
+
+
+
+View all features
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Features 
+
+
+
+
+
+
+
+
+
+
+
+
+
+Send texts online 
+
+
+
+Send text messages to your staff and customers and receive replies. 
+
+
+
+
+
+
+
+
+
+Schedule text messages 
+
+
+
+Schedule your important SMS reminders, alerts, and campaigns. 
+
+
+
+
+
+
+
+
+
+Two-way SMS chat 
+
+
+
+Send and receive instant text messages and notifications with online SMS chat. 
+
+
+
+
+
+
+
+
+
+Import mobile numbers 
+
+
+
+Upload contacts from Excel or paste from clipboard and send campaigns. 
+
+
+
+
+
+
+
+
+
+10DLC texting 
+
+
+
+Unlock better deliverability and reliability with our 10DLC texting feature. 
+
+
+
+
+
+
+
+
+
+Toll-free texting 
+
+
+
+Use toll-free texting to run SMS campaigns and two-way messaging. 
+
+
+
+
+
+
+
+
+
+SMS marketing campaigns 
+
+
+
+Generate more sales and qualified leads for your business with SMS campaigns. 
+
+
+
+
+
+
+
+
+
+Mail merge SMS and templates 
+
+
+
+Personalize your SMS campaigns with dynamic mail merge contact fields. 
+
+
+
+
+
+
+
+
+
+Bring your own CPaaS 
+
+
+
+Enrich your CPaaS with user-friendly interface. 
+
+
+
+
+
+
+
+
+
+Two-way SMS chat 
+
+
+
+Send and receive instant text messages and notifications with online SMS chat. 
+
+
+
+
+
+
+
+
+
+Receive SMS online 
+
+
+
+Use our dedicated virtual SMS numbers to receive messages from anyone. 
+
+
+
+
+
+
+
+
+
+Click to text widget 
+
+
+
+Embed a “click-to-text” widget on your website to generate more leads. 
+
+
+
+
+
+
+
+
+
+Email to SMS 
+
+
+
+Send texts directly from your email inbox. No coding or plugins required. 
+
+
+
+
+
+
+
+
+
+Virtual mobile numbers 
+
+
+
+Receive text messages and calls from anyone without having to text them first. 
+
+
+
+
+
+
+
+
+
+Incoming messages automation 
+
+
+
+Create rules and auto-responders for processing incoming text messages. 
+
+
+
+
+
+
+
+
+
+WhatsApp 
+Soon
+
+
+
+Redefine your customer service strategy with the WhatsApp business integration. 
+
+
+
+
+
+
+
+
+
+Messenger by Meta 
+Soon
+
+
+
+Extend your communication channels with the Meta Messenger integration. 
+
+
+
+
+
+
+
+
+
+Two-way SMS chat 
+
+
+
+Send and receive instant text messages and notifications with online SMS chat. 
+
+
+
+
+
+
+
+
+
+Sub-accounts for team members 
+
+
+
+You can create sub-accounts that give team members access to. 
+
+
+
+
+
+
+
+
+
+Enterprise SMS solutions 
+
+
+
+Enterprise features include audit logs, role-based access, 2FA and SSO. 
+
+
+
+
+
+
+
+
+
+Single Sign-On (SSO) 
+
+
+
+Securely log in to Textmagic using your SSO identity provider credentials. 
+
+
+
+
+
+
+
+
+
+SMS API gateway 
+
+
+
+Integrate our SMS gateway with your website or software in minutes. 
+
+
+
+
+
+
+
+
+
+Zapier integrations 
+
+
+
+Use Zapier to connect Textmagic with your favorite apps. No coding needed. 
+
+
+
+
+
+
+
+
+
+Email to SMS 
+
+
+
+Send texts directly from your email inbox. No coding or plugins required. 
+
+
+
+
+
+
+
+
+
+Incoming messages automation 
+
+
+
+Create rules and auto-responders for processing incoming text messages. 
+
+
+
+
+
+
+
+
+
+SMS distribution lists 
+
+
+
+Deliver alerts to multiple recipients with the Email to SMS distribution lists. 
+
+
+
+
+
+
+
+
+
+Single Sign-On (SSO) 
+
+
+
+Securely log in to Textmagic using your SSO identity provider credentials. 
+
+
+
+
+
+
+
+
+
+Bring your own CPaaS 
+
+
+
+Enrich your CPaaS with user-friendly interface. 
+
+
+
+
+
+
+
+
+
+Send texts online 
+
+
+
+Send text messages to your staff and customers and receive replies. 
+
+
+
+
+
+
+
+
+
+Voice calls and forwarding 
+
+
+
+Make and receive calls, or forward them directly to your own real phone number. 
+
+
+
+
+
+
+
+
+
+Bring your own CPaaS 
+
+
+
+Enrich your CPaaS with user-friendly interface. 
+
+
+
+
+
+
+
+
+
+Email marketing 
+Soon
+
+
+
+Expand your reach with our easy-to-use email marketing campaigns feature. 
+
+
+
+
+
+
+
+
+
+Shared inboxes for teams 
+Soon
+
+
+
+Easily respond to incoming emails in a collaborative environment. 
+
+
+
+
+
+
+
+
+
+WhatsApp 
+Soon
+
+
+
+Redefine your customer service strategy with the WhatsApp business integration. 
+
+
+
+
+
+
+
+
+
+Messenger by Meta 
+Soon
+
+
+
+Extend your communication channels with the Meta Messenger integration. 
+
+
+
+
+
+
+
+
+
+Import mobile numbers 
+
+
+
+Upload contacts from Excel or paste from clipboard and send campaigns. 
+
+
+
+
+
+
+
+
+
+Text marketing lists 
+
+
+
+Organize thousands of contacts in just a couple of clicks using lists. 
+
+
+
+
+
+
+
+
+
+SMS opt-out management 
+
+
+
+Allow subscribers to opt out at any time and comply with texting regulations. 
+
+
+
+
+
+
+
+
+
+List building and subscribe forms 
+
+
+
+Grow your contacts database by embedding subscribe forms to your site. 
+
+
+
+
+
+
+
+
+
+Click to text widget 
+
+
+
+Embed a “click-to-text” widget on your website to generate more leads. 
+
+
+
+
+
+
+
+
+
+Email to SMS 
+
+
+
+Send texts directly from your email inbox. No coding or plugins required. 
+
+
+
+
+
+
+
+
+
+Email lookup and validation 
+
+
+
+Easily check the validity, deliverability, and risk level of any email address. 
+
+
+
+
+
+
+
+
+
+SMS distribution lists 
+
+
+
+Deliver alerts to multiple recipients with the Email to SMS distribution lists. 
+
+
+
+
+
+
+
+
+
+Email marketing 
+Soon
+
+
+
+Expand your reach with our easy-to-use email marketing campaigns feature. 
+
+
+
+
+
+
+
+
+
+Shared inboxes for teams 
+Soon
+
+
+
+Easily respond to incoming emails in a collaborative environment. 
+
+
+
+
+
+
+
+
+
+Virtual mobile numbers 
+
+
+
+Receive text messages and calls from anyone without having to text them first. 
+
+
+
+
+
+
+
+
+
+SMS sender ID 
+
+
+
+Brand your messages with your organization name for better open rates. 
+
+
+
+
+
+
+
+
+
+10DLC texting 
+
+
+
+Unlock better deliverability and reliability with our 10DLC texting feature. 
+
+
+
+
+
+
+
+
+
+Toll-free texting 
+
+
+
+Use toll-free texting to run SMS campaigns and two-way messaging. 
+
+
+
+
+
+
+
+
+
+Bring your own CPaaS 
+
+
+
+Enrich your CPaaS with user-friendly interface. 
+
+
+
+
+
+
+
+
+
+Voice calls and forwarding 
+
+
+
+Make and receive calls, or forward them directly to your own real phone number. 
+
+
+
+
+
+
+
+
+
+
+
+
+All Features 
+
+
+
+
+
+
+
+
+
+
+
+
+
+Send texts online 
+
+
+
+Send text messages to your staff and customers and receive replies. 
+
+
+
+
+
+
+
+
+
+Schedule text messages 
+
+
+
+Schedule your important SMS reminders, alerts, and campaigns. 
+
+
+
+
+
+
+
+
+
+Two-way SMS chat 
+
+
+
+Send and receive instant text messages and notifications with online SMS chat. 
+
+
+
+
+
+
+
+
+
+Import mobile numbers 
+
+
+
+Upload contacts from Excel or paste from clipboard and send campaigns. 
+
+
+
+
+
+
+
+
+
+10DLC texting 
+
+
+
+Unlock better deliverability and reliability with our 10DLC texting feature. 
+
+
+
+
+
+
+
+
+
+Toll-free texting 
+
+
+
+Use toll-free texting to run SMS campaigns and two-way messaging. 
+
+
+
+
+
+
+
+
+
+SMS marketing campaigns 
+
+
+
+Generate more sales and qualified leads for your business with SMS campaigns. 
+
+
+
+
+
+
+
+
+
+Mail merge SMS and templates 
+
+
+
+Personalize your SMS campaigns with dynamic mail merge contact fields. 
+
+
+
+
+
+
+
+
+
+Bring your own CPaaS 
+
+
+
+Enrich your CPaaS with user-friendly interface. 
+
+
+
+
+
+
+
+
+
+Two-way SMS chat 
+
+
+
+Send and receive instant text messages and notifications with online SMS chat. 
+
+
+
+
+
+
+
+
+
+Receive SMS online 
+
+
+
+Use our dedicated virtual SMS numbers to receive messages from anyone. 
+
+
+
+
+
+
+
+
+
+Click to text widget 
+
+
+
+Embed a “click-to-text” widget on your website to generate more leads. 
+
+
+
+
+
+
+
+
+
+Email to SMS 
+
+
+
+Send texts directly from your email inbox. No coding or plugins required. 
+
+
+
+
+
+
+
+
+
+Virtual mobile numbers 
+
+
+
+Receive text messages and calls from anyone without having to text them first. 
+
+
+
+
+
+
+
+
+
+Incoming messages automation 
+
+
+
+Create rules and auto-responders for processing incoming text messages. 
+
+
+
+
+
+
+
+
+
+WhatsApp 
+Soon
+
+
+
+Redefine your customer service strategy with the WhatsApp business integration. 
+
+
+
+
+
+
+
+
+
+Messenger by Meta 
+Soon
+
+
+
+Extend your communication channels with the Meta Messenger integration. 
+
+
+
+
+
+
+
+
+
+Two-way SMS chat 
+
+
+
+Send and receive instant text messages and notifications with online SMS chat. 
+
+
+
+
+
+
+
+
+
+Sub-accounts for team members 
+
+
+
+You can create sub-accounts that give team members access to. 
+
+
+
+
+
+
+
+
+
+Enterprise SMS solutions 
+
+
+
+Enterprise features include audit logs, role-based access, 2FA and SSO. 
+
+
+
+
+
+
+
+
+
+Single Sign-On (SSO) 
+
+
+
+Securely log in to Textmagic using your SSO identity provider credentials. 
+
+
+
+
+
+
+
+
+
+SMS API gateway 
+
+
+
+Integrate our SMS gateway with your website or software in minutes. 
+
+
+
+
+
+
+
+
+
+Zapier integrations 
+
+
+
+Use Zapier to connect Textmagic with your favorite apps. No coding needed. 
+
+
+
+
+
+
+
+
+
+Email to SMS 
+
+
+
+Send texts directly from your email inbox. No coding or plugins required. 
+
+
+
+
+
+
+
+
+
+Incoming messages automation 
+
+
+
+Create rules and auto-responders for processing incoming text messages. 
+
+
+
+
+
+
+
+
+
+SMS distribution lists 
+
+
+
+Deliver alerts to multiple recipients with the Email to SMS distribution lists. 
+
+
+
+
+
+
+
+
+
+Single Sign-On (SSO) 
+
+
+
+Securely log in to Textmagic using your SSO identity provider credentials. 
+
+
+
+
+
+
+
+
+
+Bring your own CPaaS 
+
+
+
+Enrich your CPaaS with user-friendly interface. 
+
+
+
+
+
+
+
+
+
+Send texts online 
+
+
+
+Send text messages to your staff and customers and receive replies. 
+
+
+
+
+
+
+
+
+
+Voice calls and forwarding 
+
+
+
+Make and receive calls, or forward them directly to your own real phone number. 
+
+
+
+
+
+
+
+
+
+Bring your own CPaaS 
+
+
+
+Enrich your CPaaS with user-friendly interface. 
+
+
+
+
+
+
+
+
+
+Email marketing 
+Soon
+
+
+
+Expand your reach with our easy-to-use email marketing campaigns feature. 
+
+
+
+
+
+
+
+
+
+Shared inboxes for teams 
+Soon
+
+
+
+Easily respond to incoming emails in a collaborative environment. 
+
+
+
+
+
+
+
+
+
+WhatsApp 
+Soon
+
+
+
+Redefine your customer service strategy with the WhatsApp business integration. 
+
+
+
+
+
+
+
+
+
+Messenger by Meta 
+Soon
+
+
+
+Extend your communication channels with the Meta Messenger integration. 
+
+
+
+
+
+
+
+
+
+Import mobile numbers 
+
+
+
+Upload contacts from Excel or paste from clipboard and send campaigns. 
+
+
+
+
+
+
+
+
+
+Text marketing lists 
+
+
+
+Organize thousands of contacts in just a couple of clicks using lists. 
+
+
+
+
+
+
+
+
+
+SMS opt-out management 
+
+
+
+Allow subscribers to opt out at any time and comply with texting regulations. 
+
+
+
+
+
+
+
+
+
+List building and subscribe forms 
+
+
+
+Grow your contacts database by embedding subscribe forms to your site. 
+
+
+
+
+
+
+
+
+
+Click to text widget 
+
+
+
+Embed a “click-to-text” widget on your website to generate more leads. 
+
+
+
+
+
+
+
+
+
+Email to SMS 
+
+
+
+Send texts directly from your email inbox. No coding or plugins required. 
+
+
+
+
+
+
+
+
+
+Email lookup and validation 
+
+
+
+Easily check the validity, deliverability, and risk level of any email address. 
+
+
+
+
+
+
+
+
+
+SMS distribution lists 
+
+
+
+Deliver alerts to multiple recipients with the Email to SMS distribution lists. 
+
+
+
+
+
+
+
+
+
+Email marketing 
+Soon
+
+
+
+Expand your reach with our easy-to-use email marketing campaigns feature. 
+
+
+
+
+
+
+
+
+
+Shared inboxes for teams 
+Soon
+
+
+
+Easily respond to incoming emails in a collaborative environment. 
+
+
+
+
+
+
+
+
+
+Virtual mobile numbers 
+
+
+
+Receive text messages and calls from anyone without having to text them first. 
+
+
+
+
+
+
+
+
+
+SMS sender ID 
+
+
+
+Brand your messages with your organization name for better open rates. 
+
+
+
+
+
+
+
+
+
+10DLC texting 
+
+
+
+Unlock better deliverability and reliability with our 10DLC texting feature. 
+
+
+
+
+
+
+
+
+
+Toll-free texting 
+
+
+
+Use toll-free texting to run SMS campaigns and two-way messaging. 
+
+
+
+
+
+
+
+
+
+Bring your own CPaaS 
+
+
+
+Enrich your CPaaS with user-friendly interface. 
+
+
+
+
+
+
+
+
+
+Voice calls and forwarding 
+
+
+
+Make and receive calls, or forward them directly to your own real phone number. 
+
+
+
+
+
+
+
+
+
+All Features 
+
+
+
+
+
+
+
+All Features 
+
+
+
+
+
+
+
+
+
+
+Send texts online 
+
+
+
+Send text messages to your staff and customers and receive replies. 
+
+
+
+Send texts online 
+
+
+
+Send text messages to your staff and customers and receive replies. 
+
+
+
+
+
+
+Schedule text messages 
+
+
+
+Schedule your important SMS reminders, alerts, and campaigns. 
+
+
+
+Schedule text messages 
+
+
+
+Schedule your important SMS reminders, alerts, and campaigns. 
+
+
+
+
+
+
+Two-way SMS chat 
+
+
+
+Send and receive instant text messages and notifications with online SMS chat. 
+
+
+
+Two-way SMS chat 
+
+
+
+Send and receive instant text messages and notifications with online SMS chat. 
+
+
+
+
+
+
+Import mobile numbers 
+
+
+
+Upload contacts from Excel or paste from clipboard and send campaigns. 
+
+
+
+Import mobile numbers 
+
+
+
+Upload contacts from Excel or paste from clipboard and send campaigns. 
+
+
+
+
+
+
+10DLC texting 
+
+
+
+Unlock better deliverability and reliability with our 10DLC texting feature. 
+
+
+
+10DLC texting 
+
+
+
+Unlock better deliverability and reliability with our 10DLC texting feature. 
+
+
+
+
+
+
+Toll-free texting 
+
+
+
+Use toll-free texting to run SMS campaigns and two-way messaging. 
+
+
+
+Toll-free texting 
+
+
+
+Use toll-free texting to run SMS campaigns and two-way messaging. 
+
+
+
+
+
+
+SMS marketing campaigns 
+
+
+
+Generate more sales and qualified leads for your business with SMS campaigns. 
+
+
+
+SMS marketing campaigns 
+
+
+
+Generate more sales and qualified leads for your business with SMS campaigns. 
+
+
+
+
+
+
+Mail merge SMS and templates 
+
+
+
+Personalize your SMS campaigns with dynamic mail merge contact fields. 
+
+
+
+Mail merge SMS and templates 
+
+
+
+Personalize your SMS campaigns with dynamic mail merge contact fields. 
+
+
+
+
+
+
+Bring your own CPaaS 
+
+
+
+Enrich your CPaaS with user-friendly interface. 
+
+
+
+Bring your own CPaaS 
+
+
+
+Enrich your CPaaS with user-friendly interface. 
+
+
+
+
+
+
+Two-way SMS chat 
+
+
+
+Send and receive instant text messages and notifications with online SMS chat. 
+
+
+
+Two-way SMS chat 
+
+
+
+Send and receive instant text messages and notifications with online SMS chat. 
+
+
+
+
+
+
+Receive SMS online 
+
+
+
+Use our dedicated virtual SMS numbers to receive messages from anyone. 
+
+
+
+Receive SMS online 
+
+
+
+Use our dedicated virtual SMS numbers to receive messages from anyone. 
+
+
+
+
+
+
+Click to text widget 
+
+
+
+Embed a “click-to-text” widget on your website to generate more leads. 
+
+
+
+Click to text widget 
+
+
+
+Embed a “click-to-text” widget on your website to generate more leads. 
+
+
+
+
+
+
+Email to SMS 
+
+
+
+Send texts directly from your email inbox. No coding or plugins required. 
+
+
+
+Email to SMS 
+
+
+
+Send texts directly from your email inbox. No coding or plugins required. 
+
+
+
+
+
+
+Virtual mobile numbers 
+
+
+
+Receive text messages and calls from anyone without having to text them first. 
+
+
+
+Virtual mobile numbers 
+
+
+
+Receive text messages and calls from anyone without having to text them first. 
+
+
+
+
+
+
+Incoming messages automation 
+
+
+
+Create rules and auto-responders for processing incoming text messages. 
+
+
+
+Incoming messages automation 
+
+
+
+Create rules and auto-responders for processing incoming text messages. 
+
+
+
+
+
+
+WhatsApp 
+Soon
+
+
+
+Redefine your customer service strategy with the WhatsApp business integration. 
+
+
+
+WhatsApp 
+Soon
+
+
+
+Redefine your customer service strategy with the WhatsApp business integration. 
+
+
+
+
+
+
+Messenger by Meta 
+Soon
+
+
+
+Extend your communication channels with the Meta Messenger integration. 
+
+
+
+Messenger by Meta 
+Soon
+
+
+
+Extend your communication channels with the Meta Messenger integration. 
+
+
+
+
+
+
+Two-way SMS chat 
+
+
+
+Send and receive instant text messages and notifications with online SMS chat. 
+
+
+
+Two-way SMS chat 
+
+
+
+Send and receive instant text messages and notifications with online SMS chat. 
+
+
+
+
+
+
+Sub-accounts for team members 
+
+
+
+You can create sub-accounts that give team members access to. 
+
+
+
+Sub-accounts for team members 
+
+
+
+You can create sub-accounts that give team members access to. 
+
+
+
+
+
+
+Enterprise SMS solutions 
+
+
+
+Enterprise features include audit logs, role-based access, 2FA and SSO. 
+
+
+
+Enterprise SMS solutions 
+
+
+
+Enterprise features include audit logs, role-based access, 2FA and SSO. 
+
+
+
+
+
+
+Single Sign-On (SSO) 
+
+
+
+Securely log in to Textmagic using your SSO identity provider credentials. 
+
+
+
+Single Sign-On (SSO) 
+
+
+
+Securely log in to Textmagic using your SSO identity provider credentials. 
+
+
+
+
+
+
+SMS API gateway 
+
+
+
+Integrate our SMS gateway with your website or software in minutes. 
+
+
+
+SMS API gateway 
+
+
+
+Integrate our SMS gateway with your website or software in minutes. 
+
+
+
+
+
+
+Zapier integrations 
+
+
+
+Use Zapier to connect Textmagic with your favorite apps. No coding needed. 
+
+
+
+Zapier integrations 
+
+
+
+Use Zapier to connect Textmagic with your favorite apps. No coding needed. 
+
+
+
+
+
+
+Email to SMS 
+
+
+
+Send texts directly from your email inbox. No coding or plugins required. 
+
+
+
+Email to SMS 
+
+
+
+Send texts directly from your email inbox. No coding or plugins required. 
+
+
+
+
+
+
+Incoming messages automation 
+
+
+
+Create rules and auto-responders for processing incoming text messages. 
+
+
+
+Incoming messages automation 
+
+
+
+Create rules and auto-responders for processing incoming text messages. 
+
+
+
+
+
+
+SMS distribution lists 
+
+
+
+Deliver alerts to multiple recipients with the Email to SMS distribution lists. 
+
+
+
+SMS distribution lists 
+
+
+
+Deliver alerts to multiple recipients with the Email to SMS distribution lists. 
+
+
+
+
+
+
+Single Sign-On (SSO) 
+
+
+
+Securely log in to Textmagic using your SSO identity provider credentials. 
+
+
+
+Single Sign-On (SSO) 
+
+
+
+Securely log in to Textmagic using your SSO identity provider credentials. 
+
+
+
+
+
+
+Bring your own CPaaS 
+
+
+
+Enrich your CPaaS with user-friendly interface. 
+
+
+
+Bring your own CPaaS 
+
+
+
+Enrich your CPaaS with user-friendly interface. 
+
+
+
+
+
+
+Send texts online 
+
+
+
+Send text messages to your staff and customers and receive replies. 
+
+
+
+Send texts online 
+
+
+
+Send text messages to your staff and customers and receive replies. 
+
+
+
+
+
+
+Voice calls and forwarding 
+
+
+
+Make and receive calls, or forward them directly to your own real phone number. 
+
+
+
+Voice calls and forwarding 
+
+
+
+Make and receive calls, or forward them directly to your own real phone number. 
+
+
+
+
+
+
+Bring your own CPaaS 
+
+
+
+Enrich your CPaaS with user-friendly interface. 
+
+
+
+Bring your own CPaaS 
+
+
+
+Enrich your CPaaS with user-friendly interface. 
+
+
+
+
+
+
+Email marketing 
+Soon
+
+
+
+Expand your reach with our easy-to-use email marketing campaigns feature. 
+
+
+
+Email marketing 
+Soon
+
+
+
+Expand your reach with our easy-to-use email marketing campaigns feature. 
+
+
+
+
+
+
+Shared inboxes for teams 
+Soon
+
+
+
+Easily respond to incoming emails in a collaborative environment. 
+
+
+
+Shared inboxes for teams 
+Soon
+
+
+
+Easily respond to incoming emails in a collaborative environment. 
+
+
+
+
+
+
+WhatsApp 
+Soon
+
+
+
+Redefine your customer service strategy with the WhatsApp business integration. 
+
+
+
+WhatsApp 
+Soon
+
+
+
+Redefine your customer service strategy with the WhatsApp business integration. 
+
+
+
+
+
+
+Messenger by Meta 
+Soon
+
+
+
+Extend your communication channels with the Meta Messenger integration. 
+
+
+
+Messenger by Meta 
+Soon
+
+
+
+Extend your communication channels with the Meta Messenger integration. 
+
+
+
+
+
+
+Import mobile numbers 
+
+
+
+Upload contacts from Excel or paste from clipboard and send campaigns. 
+
+
+
+Import mobile numbers 
+
+
+
+Upload contacts from Excel or paste from clipboard and send campaigns. 
+
+
+
+
+
+
+Text marketing lists 
+
+
+
+Organize thousands of contacts in just a couple of clicks using lists. 
+
+
+
+Text marketing lists 
+
+
+
+Organize thousands of contacts in just a couple of clicks using lists. 
+
+
+
+
+
+
+SMS opt-out management 
+
+
+
+Allow subscribers to opt out at any time and comply with texting regulations. 
+
+
+
+SMS opt-out management 
+
+
+
+Allow subscribers to opt out at any time and comply with texting regulations. 
+
+
+
+
+
+
+List building and subscribe forms 
+
+
+
+Grow your contacts database by embedding subscribe forms to your site. 
+
+
+
+List building and subscribe forms 
+
+
+
+Grow your contacts database by embedding subscribe forms to your site. 
+
+
+
+
+
+
+Click to text widget 
+
+
+
+Embed a “click-to-text” widget on your website to generate more leads. 
+
+
+
+Click to text widget 
+
+
+
+Embed a “click-to-text” widget on your website to generate more leads. 
+
+
+
+
+
+
+Email to SMS 
+
+
+
+Send texts directly from your email inbox. No coding or plugins required. 
+
+
+
+Email to SMS 
+
+
+
+Send texts directly from your email inbox. No coding or plugins required. 
+
+
+
+
+
+
+Email lookup and validation 
+
+
+
+Easily check the validity, deliverability, and risk level of any email address. 
+
+
+
+Email lookup and validation 
+
+
+
+Easily check the validity, deliverability, and risk level of any email address. 
+
+
+
+
+
+
+SMS distribution lists 
+
+
+
+Deliver alerts to multiple recipients with the Email to SMS distribution lists. 
+
+
+
+SMS distribution lists 
+
+
+
+Deliver alerts to multiple recipients with the Email to SMS distribution lists. 
+
+
+
+
+
+
+Email marketing 
+Soon
+
+
+
+Expand your reach with our easy-to-use email marketing campaigns feature. 
+
+
+
+Email marketing 
+Soon
+
+
+
+Expand your reach with our easy-to-use email marketing campaigns feature. 
+
+
+
+
+
+
+Shared inboxes for teams 
+Soon
+
+
+
+Easily respond to incoming emails in a collaborative environment. 
+
+
+
+Shared inboxes for teams 
+Soon
+
+
+
+Easily respond to incoming emails in a collaborative environment. 
+
+
+
+
+
+
+Virtual mobile numbers 
+
+
+
+Receive text messages and calls from anyone without having to text them first. 
+
+
+
+Virtual mobile numbers 
+
+
+
+Receive text messages and calls from anyone without having to text them first. 
+
+
+
+
+
+
+SMS sender ID 
+
+
+
+Brand your messages with your organization name for better open rates. 
+
+
+
+SMS sender ID 
+
+
+
+Brand your messages with your organization name for better open rates. 
+
+
+
+
+
+
+10DLC texting 
+
+
+
+Unlock better deliverability and reliability with our 10DLC texting feature. 
+
+
+
+10DLC texting 
+
+
+
+Unlock better deliverability and reliability with our 10DLC texting feature. 
+
+
+
+
+
+
+Toll-free texting 
+
+
+
+Use toll-free texting to run SMS campaigns and two-way messaging. 
+
+
+
+Toll-free texting 
+
+
+
+Use toll-free texting to run SMS campaigns and two-way messaging. 
+
+
+
+
+
+
+Bring your own CPaaS 
+
+
+
+Enrich your CPaaS with user-friendly interface. 
+
+
+
+Bring your own CPaaS 
+
+
+
+Enrich your CPaaS with user-friendly interface. 
+
+
+
+
+
+
+Voice calls and forwarding 
+
+
+
+Make and receive calls, or forward them directly to your own real phone number. 
+
+
+
+Voice calls and forwarding 
+
+
+
+Make and receive calls, or forward them directly to your own real phone number. 
+
+
+View all features
+
+
+
+
+
+Pricing 
+
+
+
+Customers 
+
+
+
+Blog 
+
+
+
+
+Help 
+
+
+
+
+
+
+
+
+
+
+How to articles 
+
+
+
+Read guides on how to use Textmagic 
+
+
+
+
+
+
+
+
+
+Video tutorials 
+
+
+
+Watch the online video tutorials 
+
+
+
+
+
+
+
+
+
+FAQ 
+
+
+
+Check the frequently asked questions 
+
+
+
+
+
+
+
+
+
+Changelog 
+
+
+
+Learn about recent product updates 
+
+
+
+
+
+
+
+
+
+Contact us 
+
+
+
+Get support via email, live chat or call 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+How to articles 
+
+
+
+Read guides on how to use Textmagic 
+
+
+
+
+
+
+
+
+
+Video tutorials 
+
+
+
+Watch the online video tutorials 
+
+
+
+
+
+
+
+
+
+FAQ 
+
+
+
+Check the frequently asked questions 
+
+
+
+
+
+
+
+
+
+Changelog 
+
+
+
+Learn about recent product updates 
+
+
+
+
+
+
+
+
+
+Contact us 
+
+
+
+Get support via email, live chat or call 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+How to articles 
+
+
+
+Read guides on how to use Textmagic 
+
+
+
+How to articles 
+
+
+
+Read guides on how to use Textmagic 
+
+
+
+
+
+
+Video tutorials 
+
+
+
+Watch the online video tutorials 
+
+
+
+Video tutorials 
+
+
+
+Watch the online video tutorials 
+
+
+
+
+
+
+FAQ 
+
+
+
+Check the frequently asked questions 
+
+
+
+FAQ 
+
+
+
+Check the frequently asked questions 
+
+
+
+
+
+
+Changelog 
+
+
+
+Learn about recent product updates 
+
+
+
+Changelog 
+
+
+
+Learn about recent product updates 
+
+
+
+
+
+
+Contact us 
+
+
+
+Get support via email, live chat or call 
+
+
+
+Contact us 
+
+
+
+Get support via email, live chat or call 
+
+
+
+
+
+
+
+
+ Log in
+Free trial
+ 
+Log in
+Free trial
+
+
+
+
+
+
+
+
+
+
+Features 
+
+
+
+
+
+
+
+
+
+
+All features 
+
+
+
+Get support via email, live chat or call 
+
+
+
+
+
+
+
+
+
+SMS 
+
+
+
+Get support via email, live chat or call 
+
+
+
+
+
+
+
+
+
+Chat 
+
+
+
+Get support via email, live chat or call 
+
+
+
+
+
+
+
+
+
+Collaboration 
+
+
+
+Get support via email, live chat or call 
+
+
+
+
+
+
+
+
+
+Integrations 
+
+
+
+Get support via email, live chat or call 
+
+
+
+
+
+
+
+
+
+Channels 
+
+
+
+Get support via email, live chat or call 
+
+
+
+
+
+
+
+
+
+Contacts 
+
+
+
+Get support via email, live chat or call 
+
+
+
+
+
+
+
+
+
+Email 
+
+
+
+Get support via email, live chat or call 
+
+
+
+
+
+
+
+
+
+Numbers 
+
+
+
+Get support via email, live chat or call 
+
+
+
+
+
+
+
+
+
+Voice 
+
+
+
+Get support via email, live chat or call 
+
+
+
+
+
+
+Pricing 
+
+
+
+Customers 
+
+
+
+Blog 
+
+
+
+
+Help 
+
+
+
+
+
+
+
+
+
+
+How to articles 
+
+
+
+Read guides on how to use Textmagic 
+
+
+
+
+
+
+
+
+
+Video tutorials 
+
+
+
+Watch the online video tutorials 
+
+
+
+
+
+
+
+
+
+FAQ 
+
+
+
+Check the frequently asked questions 
+
+
+
+
+
+
+
+
+
+Changelog 
+
+
+
+Learn about recent product updates 
+
+
+
+
+
+
+
+
+
+Contact us 
+
+
+
+Get support via email, live chat or call 
+
+
+
+
+
+
+Free trial
+Log in
+
+
+
+
+
+
+
+
+
+
+Features 
+
+
+
+
+
+
+
+
+
+
+All features 
+
+
+
+Get support via email, live chat or call 
+
+
+
+
+
+
+
+
+
+SMS 
+
+
+
+Get support via email, live chat or call 
+
+
+
+
+
+
+
+
+
+Chat 
+
+
+
+Get support via email, live chat or call 
+
+
+
+
+
+
+
+
+
+Collaboration 
+
+
+
+Get support via email, live chat or call 
+
+
+
+
+
+
+
+
+
+Integrations 
+
+
+
+Get support via email, live chat or call 
+
+
+
+
+
+
+
+
+
+Channels 
+
+
+
+Get support via email, live chat or call 
+
+
+
+
+
+
+
+
+
+Contacts 
+
+
+
+Get support via email, live chat or call 
+
+
+
+
+
+
+
+
+
+Email 
+
+
+
+Get support via email, live chat or call 
+
+
+
+
+
+
+
+
+
+Numbers 
+
+
+
+Get support via email, live chat or call 
+
+
+
+
+
+
+
+
+
+Voice 
+
+
+
+Get support via email, live chat or call 
+
+
+
+
+
+
+Pricing 
+
+
+
+Customers 
+
+
+
+Blog 
+
+
+
+
+Help 
+
+
+
+
+
+
+
+
+
+
+How to articles 
+
+
+
+Read guides on how to use Textmagic 
+
+
+
+
+
+
+
+
+
+Video tutorials 
+
+
+
+Watch the online video tutorials 
+
+
+
+
+
+
+
+
+
+FAQ 
+
+
+
+Check the frequently asked questions 
+
+
+
+
+
+
+
+
+
+Changelog 
+
+
+
+Learn about recent product updates 
+
+
+
+
+
+
+
+
+
+Contact us 
+
+
+
+Get support via email, live chat or call 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Features 
+
+
+
+
+
+
+
+
+
+
+All features 
+
+
+
+Get support via email, live chat or call 
+
+
+
+
+
+
+
+
+
+SMS 
+
+
+
+Get support via email, live chat or call 
+
+
+
+
+
+
+
+
+
+Chat 
+
+
+
+Get support via email, live chat or call 
+
+
+
+
+
+
+
+
+
+Collaboration 
+
+
+
+Get support via email, live chat or call 
+
+
+
+
+
+
+
+
+
+Integrations 
+
+
+
+Get support via email, live chat or call 
+
+
+
+
+
+
+
+
+
+Channels 
+
+
+
+Get support via email, live chat or call 
+
+
+
+
+
+
+
+
+
+Contacts 
+
+
+
+Get support via email, live chat or call 
+
+
+
+
+
+
+
+
+
+Email 
+
+
+
+Get support via email, live chat or call 
+
+
+
+
+
+
+
+
+
+Numbers 
+
+
+
+Get support via email, live chat or call 
+
+
+
+
+
+
+
+
+
+Voice 
+
+
+
+Get support via email, live chat or call 
+
+
+
+
+
+
+
+
+
+
+
+
+All features 
+
+
+
+Get support via email, live chat or call 
+
+
+
+
+
+
+
+
+
+SMS 
+
+
+
+Get support via email, live chat or call 
+
+
+
+
+
+
+
+
+
+Chat 
+
+
+
+Get support via email, live chat or call 
+
+
+
+
+
+
+
+
+
+Collaboration 
+
+
+
+Get support via email, live chat or call 
+
+
+
+
+
+
+
+
+
+Integrations 
+
+
+
+Get support via email, live chat or call 
+
+
+
+
+
+
+
+
+
+Channels 
+
+
+
+Get support via email, live chat or call 
+
+
+
+
+
+
+
+
+
+Contacts 
+
+
+
+Get support via email, live chat or call 
+
+
+
+
+
+
+
+
+
+Email 
+
+
+
+Get support via email, live chat or call 
+
+
+
+
+
+
+
+
+
+Numbers 
+
+
+
+Get support via email, live chat or call 
+
+
+
+
+
+
+
+
+
+Voice 
+
+
+
+Get support via email, live chat or call 
+
+
+
+
+
+
+
+
+
+All features 
+
+
+
+Get support via email, live chat or call 
+
+
+
+All features 
+
+
+
+Get support via email, live chat or call 
+
+
+
+
+
+
+SMS 
+
+
+
+Get support via email, live chat or call 
+
+
+
+SMS 
+
+
+
+Get support via email, live chat or call 
+
+
+
+
+
+
+Chat 
+
+
+
+Get support via email, live chat or call 
+
+
+
+Chat 
+
+
+
+Get support via email, live chat or call 
+
+
+
+
+
+
+Collaboration 
+
+
+
+Get support via email, live chat or call 
+
+
+
+Collaboration 
+
+
+
+Get support via email, live chat or call 
+
+
+
+
+
+
+Integrations 
+
+
+
+Get support via email, live chat or call 
+
+
+
+Integrations 
+
+
+
+Get support via email, live chat or call 
+
+
+
+
+
+
+Channels 
+
+
+
+Get support via email, live chat or call 
+
+
+
+Channels 
+
+
+
+Get support via email, live chat or call 
+
+
+
+
+
+
+Contacts 
+
+
+
+Get support via email, live chat or call 
+
+
+
+Contacts 
+
+
+
+Get support via email, live chat or call 
+
+
+
+
+
+
+Email 
+
+
+
+Get support via email, live chat or call 
+
+
+
+Email 
+
+
+
+Get support via email, live chat or call 
+
+
+
+
+
+
+Numbers 
+
+
+
+Get support via email, live chat or call 
+
+
+
+Numbers 
+
+
+
+Get support via email, live chat or call 
+
+
+
+
+
+
+Voice 
+
+
+
+Get support via email, live chat or call 
+
+
+
+Voice 
+
+
+
+Get support via email, live chat or call 
+
+
+Pricing 
+
+
+
+Customers 
+
+
+
+Blog 
+
+
+
+
+Help 
+
+
+
+
+
+
+
+
+
+
+How to articles 
+
+
+
+Read guides on how to use Textmagic 
+
+
+
+
+
+
+
+
+
+Video tutorials 
+
+
+
+Watch the online video tutorials 
+
+
+
+
+
+
+
+
+
+FAQ 
+
+
+
+Check the frequently asked questions 
+
+
+
+
+
+
+
+
+
+Changelog 
+
+
+
+Learn about recent product updates 
+
+
+
+
+
+
+
+
+
+Contact us 
+
+
+
+Get support via email, live chat or call 
+
+
+
+
+
+
+
+
+
+
+
+
+How to articles 
+
+
+
+Read guides on how to use Textmagic 
+
+
+
+
+
+
+
+
+
+Video tutorials 
+
+
+
+Watch the online video tutorials 
+
+
+
+
+
+
+
+
+
+FAQ 
+
+
+
+Check the frequently asked questions 
+
+
+
+
+
+
+
+
+
+Changelog 
+
+
+
+Learn about recent product updates 
+
+
+
+
+
+
+
+
+
+Contact us 
+
+
+
+Get support via email, live chat or call 
+
+
+
+
+
+
+
+
+
+How to articles 
+
+
+
+Read guides on how to use Textmagic 
+
+
+
+How to articles 
+
+
+
+Read guides on how to use Textmagic 
+
+
+
+
+
+
+Video tutorials 
+
+
+
+Watch the online video tutorials 
+
+
+
+Video tutorials 
+
+
+
+Watch the online video tutorials 
+
+
+
+
+
+
+FAQ 
+
+
+
+Check the frequently asked questions 
+
+
+
+FAQ 
+
+
+
+Check the frequently asked questions 
+
+
+
+
+
+
+Changelog 
+
+
+
+Learn about recent product updates 
+
+
+
+Changelog 
+
+
+
+Learn about recent product updates 
+
+
+
+
+
+
+Contact us 
+
+
+
+Get support via email, live chat or call 
+
+
+
+Contact us 
+
+
+
+Get support via email, live chat or call 
+
+Free trial
+Log in
+
+
+
+
+Blog
+
+•
+
+Security
+
+
+
+Text message scams: How to spot and report suspicious messages 
+
+As text message scams proliferate, both individuals and businesses face increasing risks. We offer vital guidance for identifying and reporting suspicious texts to safeguard your digital security.
+
+
+
+Cezarina Dinu 
+•
+
+August 31, 2023 
+
+
+
+
+Blog
+
+•
+
+Security
+
+
+
+
+Cezarina Dinu 
+•
+
+August 31, 2023 
+
+
+
+
+Table of contents
+
+
+
+
+
+
+
+
+
+Common types of scam text messages1. Smishing2. Tax refund scams3. Prize and lottery scams4. Fake package delivery scams5. Financial scams6. Charity scams7. Job offer scams8. Romance scams9. Government impersonation10. Tech support scamsHow to identify scam text messages1. Unexpected messages from unknown numbers2. Urgent or threatening language3. Misspellings, grammatical errors, or suspicious links4. Requests for personal or financial information5. Unsolicited requests for payment or donationsDrawing the line: SMS scams vs. SMS spamTips to protect yourself from SMS scamsReporting text messaging scamsStay vigilant
+
+
+
+
+Table of contents
+
+
+
+
+
+
+
+
+
+Common types of scam text messages1. Smishing2. Tax refund scams3. Prize and lottery scams4. Fake package delivery scams5. Financial scams6. Charity scams7. Job offer scams8. Romance scams9. Government impersonation10. Tech support scamsHow to identify scam text messages1. Unexpected messages from unknown numbers2. Urgent or threatening language3. Misspellings, grammatical errors, or suspicious links4. Requests for personal or financial information5. Unsolicited requests for payment or donationsDrawing the line: SMS scams vs. SMS spamTips to protect yourself from SMS scamsReporting text messaging scamsStay vigilant
+
+
+
+
+Common types of scam text messages1. Smishing2. Tax refund scams3. Prize and lottery scams4. Fake package delivery scams5. Financial scams6. Charity scams7. Job offer scams8. Romance scams9. Government impersonation10. Tech support scamsHow to identify scam text messages1. Unexpected messages from unknown numbers2. Urgent or threatening language3. Misspellings, grammatical errors, or suspicious links4. Requests for personal or financial information5. Unsolicited requests for payment or donationsDrawing the line: SMS scams vs. SMS spamTips to protect yourself from SMS scamsReporting text messaging scamsStay vigilant
+
+
+
+
+contents
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Share
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Text message scams, also known as SMS scams or text message fraud, refer to deceptive and fraudulent schemes conducted through text messages sent to individuals’ mobile devices. These scams typically involve tricking recipients into divulging sensitive personal information, financial details, or clicking on malicious links that can lead to identity theft, financial loss, or unauthorized access to personal accounts.
+SMS scams exploit the ubiquity of texting to manipulate recipients into taking actions that benefit the scammers, often under the guise of legitimate organizations or urgent situations. Unfortunately, despite the advancements in the mobile communications industry, they are not ending anytime soon. 
+Hence, it is important to arm yourself against these scams engineered through text messages. This article focuses on the different types of scam text messages and how to identify them. We will also highlight practical ways to protect yourself and your business from being a victim of SMS scams.
+Common types of scam text messages
+Scam text messaging comes in various forms and tones, but the intent is always to steal money or sensitive information.
+Here are 10 examples of such messages so you can identify them at a glance:
+1. Smishing
+
+ 
+SMS phishing scams (smishing) are fraudulent and deceptive messages sent via SMS to trick recipients into divulging sensitive personal information, financial details, or clicking on malicious links. These messages often impersonate legitimate entities, such as banks or government agencies, aiming to steal data, credentials, or money through manipulated text communications.
+Smishing attacks exploit the immediacy of text messages to exploit recipients’ trust and prompt them to take actions that benefit the attackers. Scammers do this by including specific features of companies or products you know in their text messages so you don’t have to doubt their authenticity but do their bidding.
+Furthermore, they are accompanied by a sense of urgency, persuading you to click on malicious links and share sensitive information. So, whenever you receive any message that resembles the one in the image above, it is most likely a SMS scam.
+2. Tax refund scams
+
+ 
+In this type of scam, fraudsters pose as government agencies like the IRS and send text messages to individuals, claiming that they are eligible for a tax refund. The message often includes enticing phrases like “You are owed a tax refund” or “Claim your refund now”. To proceed, recipients are typically instructed to click on a link or reply to the message.
+Once recipients engage, scammers may request sensitive personal information, such as Social Security numbers, bank account details, or credit card information, under the guise of verifying their identity for the refund process. Alternatively, they might demand a processing fee upfront before the supposed refund can be released.
+These tactics play on recipients’ desire to receive a refund and their trust in government agencies, making them more susceptible to sharing confidential information or making payments. It’s important to remember that legitimate government agencies would never request sensitive information or fees through unsolicited text messages. To stay safe, you should avoid clicking on links, sharing personal information, or making any payments in response to such messages.
+3. Prize and lottery scams
+
+ 
+Prize and lottery scam messages make you believe you have won a contest or lottery, then demand that you pay or provide your data to claim your winnings. Scammers understand the excitement of randomly winning a prize. Hence, they use it to lure you into their trap with fake winning notifications.
+4. Fake package delivery scams
+
+ 
+Like SMS spoofing, this type of scam text message is used to impersonate reputable companies like Amazon and USPS. They claim to have your package and may ask you to provide specific details to prove ownership or resend a delivery code sent to your device. Other times, they may ask you to click a link to track or reschedule your delivery that was halted due to some issues. 
+5. Financial scams
+
+ 
+Scammers are leveraging the financial prosperity trend to rip people off their hard-earned money via SMS. They promise substantial—albeit fraudulent—investment opportunities, enticing recipients with returns that are, in reality, too good to be true. 
+They also persuade you to take immediate action, claiming the opportunity is time-sensitive. 
+Moreover, unlike legit investments, most financial scam messages do not contain credible information and data to assess their validity. 
+6. Charity scams
+
+ 
+Charity text message scams exploit people's goodwill. They are often from individuals or groups who pose as legitimate charity organizations to deceive people into donating to their malicious cause. 
+Scammers using this type of SMS scam may request you directly transfer to a specific account or input your credit card details on their website. Furthermore, charity scam messages are accompanied by emotional blackmail and a tone of urgency and pressure to win your sympathy and prompt you to act swiftly. 
+7. Job offer scams
+
+ 
+The typical job search journey is a wild-goose chase. Scammers know this and use it to exploit job seekers, especially since many are desperate for a job. Many scam job-offer messages trick you into paying a specific amount to land a job. 
+They may also persuade you to contact a number, click a link to accept a job offer, or read about their other employment opportunities. At first glance, it may seem harmless, but it is most likely a scam job. Authentic recruiters will not request money or ask you to click a link to land a job. 
+8. Romance scams
+
+ 
+This is one of the popular SMS scams that is difficult to identify due to the peculiarity of the subject matters – love and companionship. Fake romance messages are often accompanied by guilt, emotional blackmail, and fear. Here, scammers create fake online personas as potential love interests to manipulate and exploit unsuspecting people emotionally and financially. 
+Also, as you progress into the conversation, they may seek financial assistance through wire transfers, gift cards, or online payments. They might even promise to repay the money, creating false hope. 
+9. Government impersonation
+
+ 
+Government impersonation is an SMS scam where cyberattackers send fraudulent text messages pretending to be government officials or agencies. They use an official tone, logo, and language to appear legitimate. Furthermore, these messages are designed to deceive you into clicking a link or sharing sensitive personal information. 
+The goal is to exploit individuals’ trust in government entities and extract sensitive information or money for illicit purposes.
+10. Tech support scams
+
+ 
+This SMS scam is a cybercrime where scammers pretend to be real tech support representatives from well-known companies. They highlight a problem, offer unsolicited support, and create a sense of fear and urgency so you can respond almost immediately. They may also use real technical terms and provide case numbers and IDs to appear more legitimate. 
+In addition, as you engage them, they may guide you into providing them with remote access to your device. One way to do that is to persuade you to download a tool they can use to steal your personal and financial information.
+How to identify scam text messages
+Irrespective of how real they may appear, it is possible to identify scam text messages. Here are a few ways or signs to look out for to know a text message is fraudulent:
+1. Unexpected messages from unknown numbers
+Scam texts are often from unknown numbers not in your contact list. Sometimes, they don’t correspond with your country’s mobile number code. The reason is that scammers like to remain anonymous to avoid identification. 
+By using unknown numbers, you won’t be able to trace their messages to a particular individual or organization. As such, any text message sent out of the blue from an unknown number is most likely from scammers.
+2. Urgent or threatening language
+Scammers seldom have the patience to carry out their malicious activities because they fear being caught. Thus, their messages always have a tone of urgency and pressure. They try not to give you time to think, cross-check the message content, or ask relevant questions before taking necessary actions.  
+3. Misspellings, grammatical errors, or suspicious links
+In a bid to mimic the real ones, most scammers often end up misplacing words and punctuation. They also misuse capitalization, especially for names and common nouns. Furthermore, most scam text messages use short or broken, incoherent links. Some of them also have extra words and misspellings. For example, apetworld.com may appear as apettworld.com
+4. Requests for personal or financial information
+Reputable organizations have sophisticated databases, portals, and systems for securely collecting and storing customer information. Consequently, they do not need to request your social security number, passwords, or credit card information via SMS. Thus, pay no attention to messages requesting your personal or financial information, sensitive or not. 
+5. Unsolicited requests for payment or donations
+Genuine charitable organizations prioritize ethical fundraising practices and maintain decorum when approaching donors via SMS or other means. That is, they do not initiate requests for payment or donations to individuals who have not permitted them to contact them. So any unsolicited request to donate to a charity project via SMS indicates potential fraudulent activity. 
+Drawing the line: SMS scams vs. SMS spam
+While both unwanted, there’s a crucial distinction between SMS scams and SMS spam that users should recognize. SMS scams, particularly smishing, are deceptive maneuvers with malicious intent. They aim to trick recipients into divulging sensitive information, posing a significant threat to personal security and privacy. For instance, a scam text might pose as a bank, prompting the recipient to verify their account details through a fraudulent link.
+In contrast, SMS spam refers to bulk, unsolicited messages that promote products or services. To help users distinguish between malicious content and unwanted advertisements, a variety of spam text messages examples are provided on cybersecurity websites and platforms. For instance – receiving a text message promoting a sale at a store you’ve never shopped at or announcing you’ve won a contest you never entered. While spam messages can be annoying and potentially incur charges, they are not inherently malicious.
+Understanding the difference between SMS scams and SMS spam is vital, as it informs the appropriate response—whether actively protecting oneself against a potential security breach or simply deleting an unwanted promotional message.
+Tips to protect yourself from SMS scams
+As scammers devise increasingly sophisticated tactics, it’s crucial to arm yourself with knowledge and awareness to avoid falling victim.
+Below are some surefire tips to protect yourself from scam text messages:
+
+
+Never click on links from unknown sources until you have confirmed their authenticity.
+
+
+Exercise restraint and caution when providing your personal information.
+
+
+Verify requests through official channels before taking any action.
+
+
+Install security software from a reputable site and update your devices regularly.
+
+
+Clear your browsing history, downloads, and cache to remove any malware that may have entered your phone while you surfed the web.
+
+
+Use tools like https://haveibeenpwned.com/ to identify, thwart, and sidestep SMS scams, preserving your personal and financial security.
+
+
+Reporting text messaging scams
+Here are three effective ways to report scam text messages when you receive one:
+
+
+Contact your mobile carrier: Email, text, or call your mobile network carrier, informing them of every scam message you receive. 
+
+
+Report scams to regulatory authorities: In the UK, you can report to Action Fraud. Conversely, you can submit a report in the US via the FTC Complaints page.
+
+
+Forward scam messages to anti-fraud organizations: Forward all scam text messages to 7726, available for all mobile operators in the UK and the US, except Vodafone, which uses 87726.
+
+
+Stay vigilant
+As the digital space keeps expanding, scammers will continue to use scam text messages to exploit people's ignorance and vulnerability. Hence, you must stay vigilant and protect yourself. Furthermore, as a business owner, you are not exempted—endeavor to prioritize your customers' safety. Your bulk messages may come off as SMS phishing scams to most people, irrespective of your genuineness.
+Therefore, activating our SMS STOP Command is essential to enable customers to opt out of your SMS list anytime. This saves your company money and potentially its reputation too. 
+
+
+
+ 
+
+Cezarina Dinu 
+
+Content Marketing Manager at Textmagic, seamlessly integrating SEO strategies, UX, and data analysis for maximum audience reach. 
+
+
+
+Get the latest news from us
+Subscribe to our newsletter to get all updates to your inbox.
+
+
+
+
+
+
+
+Subscribe
+
+
+
+Related articles
+
+
+Marketing•March 29, 2024Emergency SMS alert system for crisis communication managementWhen facing unfortunate circumstances, having a reli...
+
+
+
+Marketing•July 19, 2021The power of timing – Email vs SMS vs social mediaOptimizing the best time to send marketing emails is...
+
+
+
+Marketing•February 28, 2020What is SMS and how is it different from text messages?What is SMS? SMS has been in our lives for decades n...
+
+
+
+Marketing•July 12, 2023Text messaging advertising 101: Strategies and best practicesWithin the time you took to check this article, over...
+
+
+
+Marketing•December 27, 20236 Customer retention strategies for small businessesRecent trends in business and consumer behavior have...
+
+
+
+
+
+
+
+
+
+Share
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Text message scams, also known as SMS scams or text message fraud, refer to deceptive and fraudulent schemes conducted through text messages sent to individuals’ mobile devices. These scams typically involve tricking recipients into divulging sensitive personal information, financial details, or clicking on malicious links that can lead to identity theft, financial loss, or unauthorized access to personal accounts.
+SMS scams exploit the ubiquity of texting to manipulate recipients into taking actions that benefit the scammers, often under the guise of legitimate organizations or urgent situations. Unfortunately, despite the advancements in the mobile communications industry, they are not ending anytime soon. 
+Hence, it is important to arm yourself against these scams engineered through text messages. This article focuses on the different types of scam text messages and how to identify them. We will also highlight practical ways to protect yourself and your business from being a victim of SMS scams.
+Common types of scam text messages
+Scam text messaging comes in various forms and tones, but the intent is always to steal money or sensitive information.
+Here are 10 examples of such messages so you can identify them at a glance:
+1. Smishing
+
+ 
+SMS phishing scams (smishing) are fraudulent and deceptive messages sent via SMS to trick recipients into divulging sensitive personal information, financial details, or clicking on malicious links. These messages often impersonate legitimate entities, such as banks or government agencies, aiming to steal data, credentials, or money through manipulated text communications.
+Smishing attacks exploit the immediacy of text messages to exploit recipients’ trust and prompt them to take actions that benefit the attackers. Scammers do this by including specific features of companies or products you know in their text messages so you don’t have to doubt their authenticity but do their bidding.
+Furthermore, they are accompanied by a sense of urgency, persuading you to click on malicious links and share sensitive information. So, whenever you receive any message that resembles the one in the image above, it is most likely a SMS scam.
+2. Tax refund scams
+
+ 
+In this type of scam, fraudsters pose as government agencies like the IRS and send text messages to individuals, claiming that they are eligible for a tax refund. The message often includes enticing phrases like “You are owed a tax refund” or “Claim your refund now”. To proceed, recipients are typically instructed to click on a link or reply to the message.
+Once recipients engage, scammers may request sensitive personal information, such as Social Security numbers, bank account details, or credit card information, under the guise of verifying their identity for the refund process. Alternatively, they might demand a processing fee upfront before the supposed refund can be released.
+These tactics play on recipients’ desire to receive a refund and their trust in government agencies, making them more susceptible to sharing confidential information or making payments. It’s important to remember that legitimate government agencies would never request sensitive information or fees through unsolicited text messages. To stay safe, you should avoid clicking on links, sharing personal information, or making any payments in response to such messages.
+3. Prize and lottery scams
+
+ 
+Prize and lottery scam messages make you believe you have won a contest or lottery, then demand that you pay or provide your data to claim your winnings. Scammers understand the excitement of randomly winning a prize. Hence, they use it to lure you into their trap with fake winning notifications.
+4. Fake package delivery scams
+
+ 
+Like SMS spoofing, this type of scam text message is used to impersonate reputable companies like Amazon and USPS. They claim to have your package and may ask you to provide specific details to prove ownership or resend a delivery code sent to your device. Other times, they may ask you to click a link to track or reschedule your delivery that was halted due to some issues. 
+5. Financial scams
+
+ 
+Scammers are leveraging the financial prosperity trend to rip people off their hard-earned money via SMS. They promise substantial—albeit fraudulent—investment opportunities, enticing recipients with returns that are, in reality, too good to be true. 
+They also persuade you to take immediate action, claiming the opportunity is time-sensitive. 
+Moreover, unlike legit investments, most financial scam messages do not contain credible information and data to assess their validity. 
+6. Charity scams
+
+ 
+Charity text message scams exploit people's goodwill. They are often from individuals or groups who pose as legitimate charity organizations to deceive people into donating to their malicious cause. 
+Scammers using this type of SMS scam may request you directly transfer to a specific account or input your credit card details on their website. Furthermore, charity scam messages are accompanied by emotional blackmail and a tone of urgency and pressure to win your sympathy and prompt you to act swiftly. 
+7. Job offer scams
+
+ 
+The typical job search journey is a wild-goose chase. Scammers know this and use it to exploit job seekers, especially since many are desperate for a job. Many scam job-offer messages trick you into paying a specific amount to land a job. 
+They may also persuade you to contact a number, click a link to accept a job offer, or read about their other employment opportunities. At first glance, it may seem harmless, but it is most likely a scam job. Authentic recruiters will not request money or ask you to click a link to land a job. 
+8. Romance scams
+
+ 
+This is one of the popular SMS scams that is difficult to identify due to the peculiarity of the subject matters – love and companionship. Fake romance messages are often accompanied by guilt, emotional blackmail, and fear. Here, scammers create fake online personas as potential love interests to manipulate and exploit unsuspecting people emotionally and financially. 
+Also, as you progress into the conversation, they may seek financial assistance through wire transfers, gift cards, or online payments. They might even promise to repay the money, creating false hope. 
+9. Government impersonation
+
+ 
+Government impersonation is an SMS scam where cyberattackers send fraudulent text messages pretending to be government officials or agencies. They use an official tone, logo, and language to appear legitimate. Furthermore, these messages are designed to deceive you into clicking a link or sharing sensitive personal information. 
+The goal is to exploit individuals’ trust in government entities and extract sensitive information or money for illicit purposes.
+10. Tech support scams
+
+ 
+This SMS scam is a cybercrime where scammers pretend to be real tech support representatives from well-known companies. They highlight a problem, offer unsolicited support, and create a sense of fear and urgency so you can respond almost immediately. They may also use real technical terms and provide case numbers and IDs to appear more legitimate. 
+In addition, as you engage them, they may guide you into providing them with remote access to your device. One way to do that is to persuade you to download a tool they can use to steal your personal and financial information.
+How to identify scam text messages
+Irrespective of how real they may appear, it is possible to identify scam text messages. Here are a few ways or signs to look out for to know a text message is fraudulent:
+1. Unexpected messages from unknown numbers
+Scam texts are often from unknown numbers not in your contact list. Sometimes, they don’t correspond with your country’s mobile number code. The reason is that scammers like to remain anonymous to avoid identification. 
+By using unknown numbers, you won’t be able to trace their messages to a particular individual or organization. As such, any text message sent out of the blue from an unknown number is most likely from scammers.
+2. Urgent or threatening language
+Scammers seldom have the patience to carry out their malicious activities because they fear being caught. Thus, their messages always have a tone of urgency and pressure. They try not to give you time to think, cross-check the message content, or ask relevant questions before taking necessary actions.  
+3. Misspellings, grammatical errors, or suspicious links
+In a bid to mimic the real ones, most scammers often end up misplacing words and punctuation. They also misuse capitalization, especially for names and common nouns. Furthermore, most scam text messages use short or broken, incoherent links. Some of them also have extra words and misspellings. For example, apetworld.com may appear as apettworld.com
+4. Requests for personal or financial information
+Reputable organizations have sophisticated databases, portals, and systems for securely collecting and storing customer information. Consequently, they do not need to request your social security number, passwords, or credit card information via SMS. Thus, pay no attention to messages requesting your personal or financial information, sensitive or not. 
+5. Unsolicited requests for payment or donations
+Genuine charitable organizations prioritize ethical fundraising practices and maintain decorum when approaching donors via SMS or other means. That is, they do not initiate requests for payment or donations to individuals who have not permitted them to contact them. So any unsolicited request to donate to a charity project via SMS indicates potential fraudulent activity. 
+Drawing the line: SMS scams vs. SMS spam
+While both unwanted, there’s a crucial distinction between SMS scams and SMS spam that users should recognize. SMS scams, particularly smishing, are deceptive maneuvers with malicious intent. They aim to trick recipients into divulging sensitive information, posing a significant threat to personal security and privacy. For instance, a scam text might pose as a bank, prompting the recipient to verify their account details through a fraudulent link.
+In contrast, SMS spam refers to bulk, unsolicited messages that promote products or services. To help users distinguish between malicious content and unwanted advertisements, a variety of spam text messages examples are provided on cybersecurity websites and platforms. For instance – receiving a text message promoting a sale at a store you’ve never shopped at or announcing you’ve won a contest you never entered. While spam messages can be annoying and potentially incur charges, they are not inherently malicious.
+Understanding the difference between SMS scams and SMS spam is vital, as it informs the appropriate response—whether actively protecting oneself against a potential security breach or simply deleting an unwanted promotional message.
+Tips to protect yourself from SMS scams
+As scammers devise increasingly sophisticated tactics, it’s crucial to arm yourself with knowledge and awareness to avoid falling victim.
+Below are some surefire tips to protect yourself from scam text messages:
+
+
+Never click on links from unknown sources until you have confirmed their authenticity.
+
+
+Exercise restraint and caution when providing your personal information.
+
+
+Verify requests through official channels before taking any action.
+
+
+Install security software from a reputable site and update your devices regularly.
+
+
+Clear your browsing history, downloads, and cache to remove any malware that may have entered your phone while you surfed the web.
+
+
+Use tools like https://haveibeenpwned.com/ to identify, thwart, and sidestep SMS scams, preserving your personal and financial security.
+
+
+Reporting text messaging scams
+Here are three effective ways to report scam text messages when you receive one:
+
+
+Contact your mobile carrier: Email, text, or call your mobile network carrier, informing them of every scam message you receive. 
+
+
+Report scams to regulatory authorities: In the UK, you can report to Action Fraud. Conversely, you can submit a report in the US via the FTC Complaints page.
+
+
+Forward scam messages to anti-fraud organizations: Forward all scam text messages to 7726, available for all mobile operators in the UK and the US, except Vodafone, which uses 87726.
+
+
+Stay vigilant
+As the digital space keeps expanding, scammers will continue to use scam text messages to exploit people's ignorance and vulnerability. Hence, you must stay vigilant and protect yourself. Furthermore, as a business owner, you are not exempted—endeavor to prioritize your customers' safety. Your bulk messages may come off as SMS phishing scams to most people, irrespective of your genuineness.
+Therefore, activating our SMS STOP Command is essential to enable customers to opt out of your SMS list anytime. This saves your company money and potentially its reputation too. 
+
+
+
+
+Share
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Text message scams, also known as SMS scams or text message fraud, refer to deceptive and fraudulent schemes conducted through text messages sent to individuals’ mobile devices. These scams typically involve tricking recipients into divulging sensitive personal information, financial details, or clicking on malicious links that can lead to identity theft, financial loss, or unauthorized access to personal accounts.
+SMS scams exploit the ubiquity of texting to manipulate recipients into taking actions that benefit the scammers, often under the guise of legitimate organizations or urgent situations. Unfortunately, despite the advancements in the mobile communications industry, they are not ending anytime soon. 
+Hence, it is important to arm yourself against these scams engineered through text messages. This article focuses on the different types of scam text messages and how to identify them. We will also highlight practical ways to protect yourself and your business from being a victim of SMS scams.
+Common types of scam text messages
+Scam text messaging comes in various forms and tones, but the intent is always to steal money or sensitive information.
+Here are 10 examples of such messages so you can identify them at a glance:
+1. Smishing
+
+ 
+SMS phishing scams (smishing) are fraudulent and deceptive messages sent via SMS to trick recipients into divulging sensitive personal information, financial details, or clicking on malicious links. These messages often impersonate legitimate entities, such as banks or government agencies, aiming to steal data, credentials, or money through manipulated text communications.
+Smishing attacks exploit the immediacy of text messages to exploit recipients’ trust and prompt them to take actions that benefit the attackers. Scammers do this by including specific features of companies or products you know in their text messages so you don’t have to doubt their authenticity but do their bidding.
+Furthermore, they are accompanied by a sense of urgency, persuading you to click on malicious links and share sensitive information. So, whenever you receive any message that resembles the one in the image above, it is most likely a SMS scam.
+2. Tax refund scams
+
+ 
+In this type of scam, fraudsters pose as government agencies like the IRS and send text messages to individuals, claiming that they are eligible for a tax refund. The message often includes enticing phrases like “You are owed a tax refund” or “Claim your refund now”. To proceed, recipients are typically instructed to click on a link or reply to the message.
+Once recipients engage, scammers may request sensitive personal information, such as Social Security numbers, bank account details, or credit card information, under the guise of verifying their identity for the refund process. Alternatively, they might demand a processing fee upfront before the supposed refund can be released.
+These tactics play on recipients’ desire to receive a refund and their trust in government agencies, making them more susceptible to sharing confidential information or making payments. It’s important to remember that legitimate government agencies would never request sensitive information or fees through unsolicited text messages. To stay safe, you should avoid clicking on links, sharing personal information, or making any payments in response to such messages.
+3. Prize and lottery scams
+
+ 
+Prize and lottery scam messages make you believe you have won a contest or lottery, then demand that you pay or provide your data to claim your winnings. Scammers understand the excitement of randomly winning a prize. Hence, they use it to lure you into their trap with fake winning notifications.
+4. Fake package delivery scams
+
+ 
+Like SMS spoofing, this type of scam text message is used to impersonate reputable companies like Amazon and USPS. They claim to have your package and may ask you to provide specific details to prove ownership or resend a delivery code sent to your device. Other times, they may ask you to click a link to track or reschedule your delivery that was halted due to some issues. 
+5. Financial scams
+
+ 
+Scammers are leveraging the financial prosperity trend to rip people off their hard-earned money via SMS. They promise substantial—albeit fraudulent—investment opportunities, enticing recipients with returns that are, in reality, too good to be true. 
+They also persuade you to take immediate action, claiming the opportunity is time-sensitive. 
+Moreover, unlike legit investments, most financial scam messages do not contain credible information and data to assess their validity. 
+6. Charity scams
+
+ 
+Charity text message scams exploit people's goodwill. They are often from individuals or groups who pose as legitimate charity organizations to deceive people into donating to their malicious cause. 
+Scammers using this type of SMS scam may request you directly transfer to a specific account or input your credit card details on their website. Furthermore, charity scam messages are accompanied by emotional blackmail and a tone of urgency and pressure to win your sympathy and prompt you to act swiftly. 
+7. Job offer scams
+
+ 
+The typical job search journey is a wild-goose chase. Scammers know this and use it to exploit job seekers, especially since many are desperate for a job. Many scam job-offer messages trick you into paying a specific amount to land a job. 
+They may also persuade you to contact a number, click a link to accept a job offer, or read about their other employment opportunities. At first glance, it may seem harmless, but it is most likely a scam job. Authentic recruiters will not request money or ask you to click a link to land a job. 
+8. Romance scams
+
+ 
+This is one of the popular SMS scams that is difficult to identify due to the peculiarity of the subject matters – love and companionship. Fake romance messages are often accompanied by guilt, emotional blackmail, and fear. Here, scammers create fake online personas as potential love interests to manipulate and exploit unsuspecting people emotionally and financially. 
+Also, as you progress into the conversation, they may seek financial assistance through wire transfers, gift cards, or online payments. They might even promise to repay the money, creating false hope. 
+9. Government impersonation
+
+ 
+Government impersonation is an SMS scam where cyberattackers send fraudulent text messages pretending to be government officials or agencies. They use an official tone, logo, and language to appear legitimate. Furthermore, these messages are designed to deceive you into clicking a link or sharing sensitive personal information. 
+The goal is to exploit individuals’ trust in government entities and extract sensitive information or money for illicit purposes.
+10. Tech support scams
+
+ 
+This SMS scam is a cybercrime where scammers pretend to be real tech support representatives from well-known companies. They highlight a problem, offer unsolicited support, and create a sense of fear and urgency so you can respond almost immediately. They may also use real technical terms and provide case numbers and IDs to appear more legitimate. 
+In addition, as you engage them, they may guide you into providing them with remote access to your device. One way to do that is to persuade you to download a tool they can use to steal your personal and financial information.
+How to identify scam text messages
+Irrespective of how real they may appear, it is possible to identify scam text messages. Here are a few ways or signs to look out for to know a text message is fraudulent:
+1. Unexpected messages from unknown numbers
+Scam texts are often from unknown numbers not in your contact list. Sometimes, they don’t correspond with your country’s mobile number code. The reason is that scammers like to remain anonymous to avoid identification. 
+By using unknown numbers, you won’t be able to trace their messages to a particular individual or organization. As such, any text message sent out of the blue from an unknown number is most likely from scammers.
+2. Urgent or threatening language
+Scammers seldom have the patience to carry out their malicious activities because they fear being caught. Thus, their messages always have a tone of urgency and pressure. They try not to give you time to think, cross-check the message content, or ask relevant questions before taking necessary actions.  
+3. Misspellings, grammatical errors, or suspicious links
+In a bid to mimic the real ones, most scammers often end up misplacing words and punctuation. They also misuse capitalization, especially for names and common nouns. Furthermore, most scam text messages use short or broken, incoherent links. Some of them also have extra words and misspellings. For example, apetworld.com may appear as apettworld.com
+4. Requests for personal or financial information
+Reputable organizations have sophisticated databases, portals, and systems for securely collecting and storing customer information. Consequently, they do not need to request your social security number, passwords, or credit card information via SMS. Thus, pay no attention to messages requesting your personal or financial information, sensitive or not. 
+5. Unsolicited requests for payment or donations
+Genuine charitable organizations prioritize ethical fundraising practices and maintain decorum when approaching donors via SMS or other means. That is, they do not initiate requests for payment or donations to individuals who have not permitted them to contact them. So any unsolicited request to donate to a charity project via SMS indicates potential fraudulent activity. 
+Drawing the line: SMS scams vs. SMS spam
+While both unwanted, there’s a crucial distinction between SMS scams and SMS spam that users should recognize. SMS scams, particularly smishing, are deceptive maneuvers with malicious intent. They aim to trick recipients into divulging sensitive information, posing a significant threat to personal security and privacy. For instance, a scam text might pose as a bank, prompting the recipient to verify their account details through a fraudulent link.
+In contrast, SMS spam refers to bulk, unsolicited messages that promote products or services. To help users distinguish between malicious content and unwanted advertisements, a variety of spam text messages examples are provided on cybersecurity websites and platforms. For instance – receiving a text message promoting a sale at a store you’ve never shopped at or announcing you’ve won a contest you never entered. While spam messages can be annoying and potentially incur charges, they are not inherently malicious.
+Understanding the difference between SMS scams and SMS spam is vital, as it informs the appropriate response—whether actively protecting oneself against a potential security breach or simply deleting an unwanted promotional message.
+Tips to protect yourself from SMS scams
+As scammers devise increasingly sophisticated tactics, it’s crucial to arm yourself with knowledge and awareness to avoid falling victim.
+Below are some surefire tips to protect yourself from scam text messages:
+
+
+Never click on links from unknown sources until you have confirmed their authenticity.
+
+
+Exercise restraint and caution when providing your personal information.
+
+
+Verify requests through official channels before taking any action.
+
+
+Install security software from a reputable site and update your devices regularly.
+
+
+Clear your browsing history, downloads, and cache to remove any malware that may have entered your phone while you surfed the web.
+
+
+Use tools like https://haveibeenpwned.com/ to identify, thwart, and sidestep SMS scams, preserving your personal and financial security.
+
+
+Reporting text messaging scams
+Here are three effective ways to report scam text messages when you receive one:
+
+
+Contact your mobile carrier: Email, text, or call your mobile network carrier, informing them of every scam message you receive. 
+
+
+Report scams to regulatory authorities: In the UK, you can report to Action Fraud. Conversely, you can submit a report in the US via the FTC Complaints page.
+
+
+Forward scam messages to anti-fraud organizations: Forward all scam text messages to 7726, available for all mobile operators in the UK and the US, except Vodafone, which uses 87726.
+
+
+Stay vigilant
+As the digital space keeps expanding, scammers will continue to use scam text messages to exploit people's ignorance and vulnerability. Hence, you must stay vigilant and protect yourself. Furthermore, as a business owner, you are not exempted—endeavor to prioritize your customers' safety. Your bulk messages may come off as SMS phishing scams to most people, irrespective of your genuineness.
+Therefore, activating our SMS STOP Command is essential to enable customers to opt out of your SMS list anytime. This saves your company money and potentially its reputation too. 
+
+
+Share
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Share
+
+
+
+
+
+
+
+
+
+
+
+
+
+Share
+
+
+ 
+
+Cezarina Dinu 
+
+Content Marketing Manager at Textmagic, seamlessly integrating SEO strategies, UX, and data analysis for maximum audience reach. 
+
+
+ 
+
+
+Get the latest news from us
+Subscribe to our newsletter to get all updates to your inbox.
+
+
+
+
+
+
+
+Subscribe
+
+
+
+Get the latest news from us
+Subscribe to our newsletter to get all updates to your inbox.
+
+
+
+
+
+
+
+
+Related articles
+
+
+Marketing•March 29, 2024Emergency SMS alert system for crisis communication managementWhen facing unfortunate circumstances, having a reli...
+
+
+
+Marketing•July 19, 2021The power of timing – Email vs SMS vs social mediaOptimizing the best time to send marketing emails is...
+
+
+
+Marketing•February 28, 2020What is SMS and how is it different from text messages?What is SMS? SMS has been in our lives for decades n...
+
+
+
+Marketing•July 12, 2023Text messaging advertising 101: Strategies and best practicesWithin the time you took to check this article, over...
+
+
+
+Marketing•December 27, 20236 Customer retention strategies for small businessesRecent trends in business and consumer behavior have...
+
+
+
+
+
+
+Marketing•March 29, 2024Emergency SMS alert system for crisis communication managementWhen facing unfortunate circumstances, having a reli...
+
+
+
+Marketing•July 19, 2021The power of timing – Email vs SMS vs social mediaOptimizing the best time to send marketing emails is...
+
+
+
+Marketing•February 28, 2020What is SMS and how is it different from text messages?What is SMS? SMS has been in our lives for decades n...
+
+
+
+Marketing•July 12, 2023Text messaging advertising 101: Strategies and best practicesWithin the time you took to check this article, over...
+
+
+
+Marketing•December 27, 20236 Customer retention strategies for small businessesRecent trends in business and consumer behavior have...
+
+
+
+
+Marketing•March 29, 2024Emergency SMS alert system for crisis communication managementWhen facing unfortunate circumstances, having a reli...
+
+Marketing•March 29, 2024Emergency SMS alert system for crisis communication managementWhen facing unfortunate circumstances, having a reli...
+Marketing•March 29, 2024
+
+Marketing•July 19, 2021The power of timing – Email vs SMS vs social mediaOptimizing the best time to send marketing emails is...
+
+Marketing•July 19, 2021The power of timing – Email vs SMS vs social mediaOptimizing the best time to send marketing emails is...
+Marketing•July 19, 2021
+
+Marketing•February 28, 2020What is SMS and how is it different from text messages?What is SMS? SMS has been in our lives for decades n...
+
+Marketing•February 28, 2020What is SMS and how is it different from text messages?What is SMS? SMS has been in our lives for decades n...
+Marketing•February 28, 2020
+
+Marketing•July 12, 2023Text messaging advertising 101: Strategies and best practicesWithin the time you took to check this article, over...
+
+Marketing•July 12, 2023Text messaging advertising 101: Strategies and best practicesWithin the time you took to check this article, over...
+Marketing•July 12, 2023
+
+Marketing•December 27, 20236 Customer retention strategies for small businessesRecent trends in business and consumer behavior have...
+
+Marketing•December 27, 20236 Customer retention strategies for small businessesRecent trends in business and consumer behavior have...
+Marketing•December 27, 2023
+
+
+
+ 
+
+Cezarina Dinu
+
+
+Content Marketing Manager at Textmagic, seamlessly integrating SEO strategies, UX, and data analysis for maximum audience reach. 
+
+
+
+Share
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Get the latest news
+
+
+
+Subscribe
+
+
+
+
+
+
+
+
+
+
+
+
+contents
+
+
+
+Why use SMS marketing?
+
+
+SMS product launch checklist
+1. Create a product launch plan
+2. Generate awareness and engagement before the launch
+3. Make an impression on launch day
+4. Keep the excitement going post-launch
+New product launch message samples
+Conclusions
+
+
+
+
+
+
+
+ 
+
+Cezarina Dinu
+
+
+Content Marketing Manager at Textmagic, seamlessly integrating SEO strategies, UX, and data analysis for maximum audience reach. 
+
+
+ 
+
+
+Share
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Get the latest news
+
+
+
+Subscribe
+
+
+
+
+
+
+
+
+
+
+
+
+contents
+
+
+
+Why use SMS marketing?
+
+
+SMS product launch checklist
+1. Create a product launch plan
+2. Generate awareness and engagement before the launch
+3. Make an impression on launch day
+4. Keep the excitement going post-launch
+New product launch message samples
+Conclusions
+
+
+
+
+
+Share
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Share
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Get the latest news
+
+
+
+Subscribe
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+contents
+
+
+
+Why use SMS marketing?
+
+
+SMS product launch checklist
+1. Create a product launch plan
+2. Generate awareness and engagement before the launch
+3. Make an impression on launch day
+4. Keep the excitement going post-launch
+New product launch message samples
+Conclusions
+
+
+
+
+
+Why use SMS marketing?
+
+
+SMS product launch checklist
+1. Create a product launch plan
+2. Generate awareness and engagement before the launch
+3. Make an impression on launch day
+4. Keep the excitement going post-launch
+New product launch message samples
+Conclusions
+
+
+ Try our fully featured business texting platform today Grow revenue and improve engagement rates by sending personalized, action-driven texts to your customers, staff, and suppliers.
+
+Start free trial
+View pricing
+
+
+
+Start free trial
+View pricing
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[email protected] 
+
+
+
+
+(844) 600-0669 
+
+
+
+
+0808 168 1030 
+
+
+
+
+1800 531 865 
+
+
+
+
+640 6446 
+
+
+
+
+Top blog articles
+Text message templates
+How to recover deleted texts
+What is SMS
+How to charge phone battery
+How to request feedback
+How scammers get your number
+Improve hiring with texting
+Use texting for debt collection
+ 
+
+
+
+
+
+
+
+Features
+Mass texting
+Toll-free texting
+10DLC texting
+SMS chat
+SMS numbers
+Sender ID
+Integrations
+Automations
+SMS API
+Click-to-text
+Contacts & Lists
+SMS surveys
+Carrier lookup
+Reporting
+ 
+
+Channels
+SMS
+Voice
+Email marketing
+Whatsapp
+Messenger by Meta
+ 
+
+Account
+Pricing
+Sub-accounts
+SSO SAML
+Enterprise
+Secure texting
+ 
+
+Help
+How to articles
+Video tutorials
+FAQ
+Changelog
+Contact us
+ 
+
+Apps
+Web app
+iOS app
+Android app
+ 
+
+free tools
+Carrier lookup
+SMS length calculator
+Texting speed challenge
+RRULE generator
+URL encoder & URL decoder
+Billing address validation
+Text transliteration
+Timestamp converter
+ 
+
+
+
+Resources
+Free tools
+About Textmagic
+API documentation
+Blog
+Reviews
+Case studies
+Testimonials
+ 
+
+Help
+How to articles
+Video tutorials
+FAQ
+Changelog
+Contact us
+ 
+
+Channels
+SMS
+Voice
+Email marketing
+Whatsapp
+Messenger by Meta
+ 
+
+Account
+Pricing
+Sub-accounts
+SSO SAML
+Enterprise
+Secure texting
+ 
+
+Apps
+Web app
+iOS app
+Android app
+ 
+
+USE CASES
+Service & support
+Alerts & reminders
+Marketing & promotions
+Sales
+HR & Recruiting
+Internal communications
+Dispatch & Logistics
+Feedback & surveys
+ 
+
+free tools
+Carrier lookup
+SMS length calculator
+Texting speed challenge
+RRULE generator
+URL encoder & URL decoder
+Billing address validation
+Text transliteration
+Timestamp converter
+ 
+
+
+
+Resources
+Free tools
+About Textmagic
+API documentation
+Blog
+Reviews
+Case studies
+Testimonials
+ 
+
+Help
+How to articles
+Video tutorials
+FAQ
+Changelog
+Contact us
+ 
+
+USE CASES
+Service & support
+Alerts & reminders
+Marketing & promotions
+Sales
+HR & Recruiting
+Internal communications
+Dispatch & Logistics
+Feedback & surveys
+ 
+
+free tools
+Carrier lookup
+SMS length calculator
+Texting speed challenge
+RRULE generator
+URL encoder & URL decoder
+Billing address validation
+Text transliteration
+Timestamp converter
+ 
+
+
+
+USE CASES
+Service & support
+Alerts & reminders
+Marketing & promotions
+Sales
+HR & Recruiting
+Internal communications
+Dispatch & Logistics
+Feedback & surveys
+ 
+
+free tools
+Carrier lookup
+SMS length calculator
+Texting speed challenge
+RRULE generator
+URL encoder & URL decoder
+Billing address validation
+Text transliteration
+Timestamp converter
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[email protected] 
+
+
+
+
+(844) 600-0669 
+
+
+
+
+0808 168 1030 
+
+
+
+
+1800 531 865 
+
+
+
+
+640 6446 
+
+
+
+
+
+
+Features
+
+Mass texting
+Toll-free texting
+10DLC texting
+SMS chat
+SMS numbers
+Sender ID
+Integrations
+Automations
+SMS API
+Click-to-text
+Contacts & Lists
+SMS surveys
+Carrier lookup
+Reporting
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Channels
+
+SMS
+Voice
+Email marketing
+Whatsapp
+Messenger by Meta
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Account
+
+Pricing
+Sub-accounts
+SSO SAML
+Enterprise
+Secure texting
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Apps
+
+Web app
+iOS app
+Android app
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Resources
+
+Free tools
+About Textmagic
+API documentation
+Blog
+Reviews
+Case studies
+Testimonials
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Help
+
+How to articles
+Video tutorials
+FAQ
+Changelog
+Contact us
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Use cases
+
+Service & support
+Alerts & reminders
+Marketing & promotions
+Sales
+HR & Recruiting
+Internal communications
+Dispatch & Logistics
+Feedback & surveys
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Top blog articles
+
+Text message templates
+How to recover deleted texts
+What is SMS
+How to charge phone battery
+How to request feedback
+How scammers get your number
+Improve hiring with texting
+Use texting for debt collection
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+free tools
+
+Carrier lookup
+SMS length calculator
+Texting speed challenge
+RRULE generator
+URL encoder & URL decoder
+Billing address validation
+Text transliteration
+Timestamp converter
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Follow us:
+
+
+
+
+
+
+
+
+
+
+
+
+
+Careers 
+
+|
+
+
+Privacy policy 
+
+|
+
+
+Terms of service 
+
+|
+
+
+GDPR 
+
+|
+
+
+Sitemap 
+
+|
+
+
+Status 
+
+|
+
+
+Investors 
+
+
+
+
+
+© Textmagic. All rights reserved. 
+
+
+548 Market St #27442,
+San Francisco,
+CA 94104-5401,
+United States
+
+
+
+
+
+
+
+
+
+
+
+© Textmagic. All rights reserved. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[email protected] 
+
+
+
+
+(844) 600-0669 
+
+
+
+
+0808 168 1030 
+
+
+
+
+1800 531 865 
+
+
+
+
+640 6446 
+
+
+
+
+Top blog articles
+Text message templates
+How to recover deleted texts
+What is SMS
+How to charge phone battery
+How to request feedback
+How scammers get your number
+Improve hiring with texting
+Use texting for debt collection
+ 
+
+
+
+
+
+
+
+Features
+Mass texting
+Toll-free texting
+10DLC texting
+SMS chat
+SMS numbers
+Sender ID
+Integrations
+Automations
+SMS API
+Click-to-text
+Contacts & Lists
+SMS surveys
+Carrier lookup
+Reporting
+ 
+
+Channels
+SMS
+Voice
+Email marketing
+Whatsapp
+Messenger by Meta
+ 
+
+Account
+Pricing
+Sub-accounts
+SSO SAML
+Enterprise
+Secure texting
+ 
+
+Help
+How to articles
+Video tutorials
+FAQ
+Changelog
+Contact us
+ 
+
+Apps
+Web app
+iOS app
+Android app
+ 
+
+free tools
+Carrier lookup
+SMS length calculator
+Texting speed challenge
+RRULE generator
+URL encoder & URL decoder
+Billing address validation
+Text transliteration
+Timestamp converter
+ 
+
+
+
+Resources
+Free tools
+About Textmagic
+API documentation
+Blog
+Reviews
+Case studies
+Testimonials
+ 
+
+Help
+How to articles
+Video tutorials
+FAQ
+Changelog
+Contact us
+ 
+
+Channels
+SMS
+Voice
+Email marketing
+Whatsapp
+Messenger by Meta
+ 
+
+Account
+Pricing
+Sub-accounts
+SSO SAML
+Enterprise
+Secure texting
+ 
+
+Apps
+Web app
+iOS app
+Android app
+ 
+
+USE CASES
+Service & support
+Alerts & reminders
+Marketing & promotions
+Sales
+HR & Recruiting
+Internal communications
+Dispatch & Logistics
+Feedback & surveys
+ 
+
+free tools
+Carrier lookup
+SMS length calculator
+Texting speed challenge
+RRULE generator
+URL encoder & URL decoder
+Billing address validation
+Text transliteration
+Timestamp converter
+ 
+
+
+
+Resources
+Free tools
+About Textmagic
+API documentation
+Blog
+Reviews
+Case studies
+Testimonials
+ 
+
+Help
+How to articles
+Video tutorials
+FAQ
+Changelog
+Contact us
+ 
+
+USE CASES
+Service & support
+Alerts & reminders
+Marketing & promotions
+Sales
+HR & Recruiting
+Internal communications
+Dispatch & Logistics
+Feedback & surveys
+ 
+
+free tools
+Carrier lookup
+SMS length calculator
+Texting speed challenge
+RRULE generator
+URL encoder & URL decoder
+Billing address validation
+Text transliteration
+Timestamp converter
+ 
+
+
+
+USE CASES
+Service & support
+Alerts & reminders
+Marketing & promotions
+Sales
+HR & Recruiting
+Internal communications
+Dispatch & Logistics
+Feedback & surveys
+ 
+
+free tools
+Carrier lookup
+SMS length calculator
+Texting speed challenge
+RRULE generator
+URL encoder & URL decoder
+Billing address validation
+Text transliteration
+Timestamp converter
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[email protected] 
+
+
+
+
+(844) 600-0669 
+
+
+
+
+0808 168 1030 
+
+
+
+
+1800 531 865 
+
+
+
+
+640 6446 
+
+
+
+
+Top blog articles
+Text message templates
+How to recover deleted texts
+What is SMS
+How to charge phone battery
+How to request feedback
+How scammers get your number
+Improve hiring with texting
+Use texting for debt collection
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[email protected] 
+
+
+
+
+(844) 600-0669 
+
+
+
+
+0808 168 1030 
+
+
+
+
+1800 531 865 
+
+
+
+
+640 6446 
+
+
+
+
+Top blog articles
+Text message templates
+How to recover deleted texts
+What is SMS
+How to charge phone battery
+How to request feedback
+How scammers get your number
+Improve hiring with texting
+Use texting for debt collection
+ 
+
+
+
+
+
+
+Features
+Mass texting
+Toll-free texting
+10DLC texting
+SMS chat
+SMS numbers
+Sender ID
+Integrations
+Automations
+SMS API
+Click-to-text
+Contacts & Lists
+SMS surveys
+Carrier lookup
+Reporting
+ 
+
+Channels
+SMS
+Voice
+Email marketing
+Whatsapp
+Messenger by Meta
+ 
+
+Account
+Pricing
+Sub-accounts
+SSO SAML
+Enterprise
+Secure texting
+ 
+
+Help
+How to articles
+Video tutorials
+FAQ
+Changelog
+Contact us
+ 
+
+Apps
+Web app
+iOS app
+Android app
+ 
+
+free tools
+Carrier lookup
+SMS length calculator
+Texting speed challenge
+RRULE generator
+URL encoder & URL decoder
+Billing address validation
+Text transliteration
+Timestamp converter
+ 
+
+
+Features
+Mass texting
+Toll-free texting
+10DLC texting
+SMS chat
+SMS numbers
+Sender ID
+Integrations
+Automations
+SMS API
+Click-to-text
+Contacts & Lists
+SMS surveys
+Carrier lookup
+Reporting
+ 
+
+Channels
+SMS
+Voice
+Email marketing
+Whatsapp
+Messenger by Meta
+ 
+
+Account
+Pricing
+Sub-accounts
+SSO SAML
+Enterprise
+Secure texting
+ 
+
+Help
+How to articles
+Video tutorials
+FAQ
+Changelog
+Contact us
+ 
+
+Apps
+Web app
+iOS app
+Android app
+ 
+
+free tools
+Carrier lookup
+SMS length calculator
+Texting speed challenge
+RRULE generator
+URL encoder & URL decoder
+Billing address validation
+Text transliteration
+Timestamp converter
+ 
+
+
+Resources
+Free tools
+About Textmagic
+API documentation
+Blog
+Reviews
+Case studies
+Testimonials
+ 
+
+Help
+How to articles
+Video tutorials
+FAQ
+Changelog
+Contact us
+ 
+
+Channels
+SMS
+Voice
+Email marketing
+Whatsapp
+Messenger by Meta
+ 
+
+Account
+Pricing
+Sub-accounts
+SSO SAML
+Enterprise
+Secure texting
+ 
+
+Apps
+Web app
+iOS app
+Android app
+ 
+
+USE CASES
+Service & support
+Alerts & reminders
+Marketing & promotions
+Sales
+HR & Recruiting
+Internal communications
+Dispatch & Logistics
+Feedback & surveys
+ 
+
+free tools
+Carrier lookup
+SMS length calculator
+Texting speed challenge
+RRULE generator
+URL encoder & URL decoder
+Billing address validation
+Text transliteration
+Timestamp converter
+ 
+
+
+Resources
+Free tools
+About Textmagic
+API documentation
+Blog
+Reviews
+Case studies
+Testimonials
+ 
+
+Help
+How to articles
+Video tutorials
+FAQ
+Changelog
+Contact us
+ 
+
+Channels
+SMS
+Voice
+Email marketing
+Whatsapp
+Messenger by Meta
+ 
+
+Account
+Pricing
+Sub-accounts
+SSO SAML
+Enterprise
+Secure texting
+ 
+
+Apps
+Web app
+iOS app
+Android app
+ 
+
+USE CASES
+Service & support
+Alerts & reminders
+Marketing & promotions
+Sales
+HR & Recruiting
+Internal communications
+Dispatch & Logistics
+Feedback & surveys
+ 
+
+free tools
+Carrier lookup
+SMS length calculator
+Texting speed challenge
+RRULE generator
+URL encoder & URL decoder
+Billing address validation
+Text transliteration
+Timestamp converter
+ 
+
+
+Resources
+Free tools
+About Textmagic
+API documentation
+Blog
+Reviews
+Case studies
+Testimonials
+ 
+
+Help
+How to articles
+Video tutorials
+FAQ
+Changelog
+Contact us
+ 
+
+USE CASES
+Service & support
+Alerts & reminders
+Marketing & promotions
+Sales
+HR & Recruiting
+Internal communications
+Dispatch & Logistics
+Feedback & surveys
+ 
+
+free tools
+Carrier lookup
+SMS length calculator
+Texting speed challenge
+RRULE generator
+URL encoder & URL decoder
+Billing address validation
+Text transliteration
+Timestamp converter
+ 
+
+
+Resources
+Free tools
+About Textmagic
+API documentation
+Blog
+Reviews
+Case studies
+Testimonials
+ 
+
+Help
+How to articles
+Video tutorials
+FAQ
+Changelog
+Contact us
+ 
+
+USE CASES
+Service & support
+Alerts & reminders
+Marketing & promotions
+Sales
+HR & Recruiting
+Internal communications
+Dispatch & Logistics
+Feedback & surveys
+ 
+
+free tools
+Carrier lookup
+SMS length calculator
+Texting speed challenge
+RRULE generator
+URL encoder & URL decoder
+Billing address validation
+Text transliteration
+Timestamp converter
+ 
+
+
+USE CASES
+Service & support
+Alerts & reminders
+Marketing & promotions
+Sales
+HR & Recruiting
+Internal communications
+Dispatch & Logistics
+Feedback & surveys
+ 
+
+free tools
+Carrier lookup
+SMS length calculator
+Texting speed challenge
+RRULE generator
+URL encoder & URL decoder
+Billing address validation
+Text transliteration
+Timestamp converter
+ 
+
+
+USE CASES
+Service & support
+Alerts & reminders
+Marketing & promotions
+Sales
+HR & Recruiting
+Internal communications
+Dispatch & Logistics
+Feedback & surveys
+ 
+
+free tools
+Carrier lookup
+SMS length calculator
+Texting speed challenge
+RRULE generator
+URL encoder & URL decoder
+Billing address validation
+Text transliteration
+Timestamp converter
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[email protected] 
+
+
+
+
+(844) 600-0669 
+
+
+
+
+0808 168 1030 
+
+
+
+
+1800 531 865 
+
+
+
+
+640 6446 
+
+
+
+
+
+
+Features
+
+Mass texting
+Toll-free texting
+10DLC texting
+SMS chat
+SMS numbers
+Sender ID
+Integrations
+Automations
+SMS API
+Click-to-text
+Contacts & Lists
+SMS surveys
+Carrier lookup
+Reporting
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Channels
+
+SMS
+Voice
+Email marketing
+Whatsapp
+Messenger by Meta
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Account
+
+Pricing
+Sub-accounts
+SSO SAML
+Enterprise
+Secure texting
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Apps
+
+Web app
+iOS app
+Android app
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Resources
+
+Free tools
+About Textmagic
+API documentation
+Blog
+Reviews
+Case studies
+Testimonials
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Help
+
+How to articles
+Video tutorials
+FAQ
+Changelog
+Contact us
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Use cases
+
+Service & support
+Alerts & reminders
+Marketing & promotions
+Sales
+HR & Recruiting
+Internal communications
+Dispatch & Logistics
+Feedback & surveys
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Top blog articles
+
+Text message templates
+How to recover deleted texts
+What is SMS
+How to charge phone battery
+How to request feedback
+How scammers get your number
+Improve hiring with texting
+Use texting for debt collection
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+free tools
+
+Carrier lookup
+SMS length calculator
+Texting speed challenge
+RRULE generator
+URL encoder & URL decoder
+Billing address validation
+Text transliteration
+Timestamp converter
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[email protected] 
+
+
+
+
+(844) 600-0669 
+
+
+
+
+0808 168 1030 
+
+
+
+
+1800 531 865 
+
+
+
+
+640 6446 
+
+
+
+
+
+
+Features
+
+Mass texting
+Toll-free texting
+10DLC texting
+SMS chat
+SMS numbers
+Sender ID
+Integrations
+Automations
+SMS API
+Click-to-text
+Contacts & Lists
+SMS surveys
+Carrier lookup
+Reporting
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Channels
+
+SMS
+Voice
+Email marketing
+Whatsapp
+Messenger by Meta
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Account
+
+Pricing
+Sub-accounts
+SSO SAML
+Enterprise
+Secure texting
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Apps
+
+Web app
+iOS app
+Android app
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Resources
+
+Free tools
+About Textmagic
+API documentation
+Blog
+Reviews
+Case studies
+Testimonials
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Help
+
+How to articles
+Video tutorials
+FAQ
+Changelog
+Contact us
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Use cases
+
+Service & support
+Alerts & reminders
+Marketing & promotions
+Sales
+HR & Recruiting
+Internal communications
+Dispatch & Logistics
+Feedback & surveys
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Top blog articles
+
+Text message templates
+How to recover deleted texts
+What is SMS
+How to charge phone battery
+How to request feedback
+How scammers get your number
+Improve hiring with texting
+Use texting for debt collection
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+free tools
+
+Carrier lookup
+SMS length calculator
+Texting speed challenge
+RRULE generator
+URL encoder & URL decoder
+Billing address validation
+Text transliteration
+Timestamp converter
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Features
+
+Mass texting
+Toll-free texting
+10DLC texting
+SMS chat
+SMS numbers
+Sender ID
+Integrations
+Automations
+SMS API
+Click-to-text
+Contacts & Lists
+SMS surveys
+Carrier lookup
+Reporting
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Features
+
+Mass texting
+Toll-free texting
+10DLC texting
+SMS chat
+SMS numbers
+Sender ID
+Integrations
+Automations
+SMS API
+Click-to-text
+Contacts & Lists
+SMS surveys
+Carrier lookup
+Reporting
+ 
+
+
+Mass texting
+Toll-free texting
+10DLC texting
+SMS chat
+SMS numbers
+Sender ID
+Integrations
+Automations
+SMS API
+Click-to-text
+Contacts & Lists
+SMS surveys
+Carrier lookup
+Reporting
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Channels
+
+SMS
+Voice
+Email marketing
+Whatsapp
+Messenger by Meta
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Channels
+
+SMS
+Voice
+Email marketing
+Whatsapp
+Messenger by Meta
+ 
+
+
+SMS
+Voice
+Email marketing
+Whatsapp
+Messenger by Meta
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Account
+
+Pricing
+Sub-accounts
+SSO SAML
+Enterprise
+Secure texting
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Account
+
+Pricing
+Sub-accounts
+SSO SAML
+Enterprise
+Secure texting
+ 
+
+
+Pricing
+Sub-accounts
+SSO SAML
+Enterprise
+Secure texting
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Apps
+
+Web app
+iOS app
+Android app
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Apps
+
+Web app
+iOS app
+Android app
+ 
+
+
+Web app
+iOS app
+Android app
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Resources
+
+Free tools
+About Textmagic
+API documentation
+Blog
+Reviews
+Case studies
+Testimonials
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Resources
+
+Free tools
+About Textmagic
+API documentation
+Blog
+Reviews
+Case studies
+Testimonials
+ 
+
+
+Free tools
+About Textmagic
+API documentation
+Blog
+Reviews
+Case studies
+Testimonials
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Help
+
+How to articles
+Video tutorials
+FAQ
+Changelog
+Contact us
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Help
+
+How to articles
+Video tutorials
+FAQ
+Changelog
+Contact us
+ 
+
+
+How to articles
+Video tutorials
+FAQ
+Changelog
+Contact us
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Use cases
+
+Service & support
+Alerts & reminders
+Marketing & promotions
+Sales
+HR & Recruiting
+Internal communications
+Dispatch & Logistics
+Feedback & surveys
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Use cases
+
+Service & support
+Alerts & reminders
+Marketing & promotions
+Sales
+HR & Recruiting
+Internal communications
+Dispatch & Logistics
+Feedback & surveys
+ 
+
+
+Service & support
+Alerts & reminders
+Marketing & promotions
+Sales
+HR & Recruiting
+Internal communications
+Dispatch & Logistics
+Feedback & surveys
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Top blog articles
+
+Text message templates
+How to recover deleted texts
+What is SMS
+How to charge phone battery
+How to request feedback
+How scammers get your number
+Improve hiring with texting
+Use texting for debt collection
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Top blog articles
+
+Text message templates
+How to recover deleted texts
+What is SMS
+How to charge phone battery
+How to request feedback
+How scammers get your number
+Improve hiring with texting
+Use texting for debt collection
+ 
+
+
+Text message templates
+How to recover deleted texts
+What is SMS
+How to charge phone battery
+How to request feedback
+How scammers get your number
+Improve hiring with texting
+Use texting for debt collection
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+free tools
+
+Carrier lookup
+SMS length calculator
+Texting speed challenge
+RRULE generator
+URL encoder & URL decoder
+Billing address validation
+Text transliteration
+Timestamp converter
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+free tools
+
+Carrier lookup
+SMS length calculator
+Texting speed challenge
+RRULE generator
+URL encoder & URL decoder
+Billing address validation
+Text transliteration
+Timestamp converter
+ 
+
+
+Carrier lookup
+SMS length calculator
+Texting speed challenge
+RRULE generator
+URL encoder & URL decoder
+Billing address validation
+Text transliteration
+Timestamp converter
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Follow us:
+
+
+
+
+
+
+
+
+
+
+
+
+
+Careers 
+
+|
+
+
+Privacy policy 
+
+|
+
+
+Terms of service 
+
+|
+
+
+GDPR 
+
+|
+
+
+Sitemap 
+
+|
+
+
+Status 
+
+|
+
+
+Investors 
+
+
+
+
+
+© Textmagic. All rights reserved. 
+
+
+548 Market St #27442,
+San Francisco,
+CA 94104-5401,
+United States
+
+
+
+
+
+
+
+
+
+
+
+© Textmagic. All rights reserved. 
+
+
+
+
+Follow us:
+
+
+
+
+
+
+
+
+
+
+
+
+
+Careers 
+
+|
+
+
+Privacy policy 
+
+|
+
+
+Terms of service 
+
+|
+
+
+GDPR 
+
+|
+
+
+Sitemap 
+
+|
+
+
+Status 
+
+|
+
+
+Investors 
+
+
+
+
+Follow us:
+
+
+
+
+
+
+
+
+
+
+
+
+
+Careers 
+
+|
+
+
+Privacy policy 
+
+|
+
+
+Terms of service 
+
+|
+
+
+GDPR 
+
+|
+
+
+Sitemap 
+
+|
+
+
+Status 
+
+|
+
+
+Investors 
+
+
+
+
+© Textmagic. All rights reserved. 
+
+
+548 Market St #27442,
+San Francisco,
+CA 94104-5401,
+United States
+
+
+
+
+
+
+
+
+
+
+
+© Textmagic. All rights reserved. 
+
+
+© Textmagic. All rights reserved. 
+
+
+548 Market St #27442,
+San Francisco,
+CA 94104-5401,
+United States
+
+
+
+
+
+
+
+
+
+
+
+© Textmagic. All rights reserved. 
+This website is GDPR compliant and uses cookies to ensure you get the best experience on our website. Learn more about "Privacy Policy"Close
+
+This website is GDPR compliant and uses cookies to ensure you get the best experience on our website. Learn more about "Privacy Policy"Close
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Scam Texts: Tips to Spot and Avoid Fraudulent Messages
+
+Text message scams: How to spot and report suspicious messages 
+
+As text message scams proliferate, both individuals and businesses face increasing risks. We offer vital guidance for identifying and reporting suspicious texts to safeguard your digital security.
+
+Text message scams, also known as SMS scams or text message fraud, refer to deceptive and fraudulent schemes conducted through text messages sent to individuals’ mobile devices. These scams typically involve tricking recipients into divulging sensitive personal information, financial details, or clicking on malicious links that can lead to identity theft, financial loss, or unauthorized access to personal accounts.
+SMS scams exploit the ubiquity of texting to manipulate recipients into taking actions that benefit the scammers, often under the guise of legitimate organizations or urgent situations. Unfortunately, despite the advancements in the mobile communications industry, they are not ending anytime soon. 
+Hence, it is important to arm yourself against these scams engineered through text messages. This article focuses on the different types of scam text messages and how to identify them. We will also highlight practical ways to protect yourself and your business from being a victim of SMS scams.
+Scam text messaging comes in various forms and tones, but the intent is always to steal money or sensitive information.
+Here are 10 examples of such messages so you can identify them at a glance:
+SMS phishing scams (smishing) are fraudulent and deceptive messages sent via SMS to trick recipients into divulging sensitive personal information, financial details, or clicking on malicious links. These messages often impersonate legitimate entities, such as banks or government agencies, aiming to steal data, credentials, or money through manipulated text communications.
+Smishing attacks exploit the immediacy of text messages to exploit recipients’ trust and prompt them to take actions that benefit the attackers. Scammers do this by including specific features of companies or products you know in their text messages so you don’t have to doubt their authenticity but do their bidding.
+Furthermore, they are accompanied by a sense of urgency, persuading you to click on malicious links and share sensitive information. So, whenever you receive any message that resembles the one in the image above, it is most likely a SMS scam.
+In this type of scam, fraudsters pose as government agencies like the IRS and send text messages to individuals, claiming that they are eligible for a tax refund. The message often includes enticing phrases like “You are owed a tax refund” or “Claim your refund now”. To proceed, recipients are typically instructed to click on a link or reply to the message.
+Once recipients engage, scammers may request sensitive personal information, such as Social Security numbers, bank account details, or credit card information, under the guise of verifying their identity for the refund process. Alternatively, they might demand a processing fee upfront before the supposed refund can be released.
+These tactics play on recipients’ desire to receive a refund and their trust in government agencies, making them more susceptible to sharing confidential information or making payments. It’s important to remember that legitimate government agencies would never request sensitive information or fees through unsolicited text messages. To stay safe, you should avoid clicking on links, sharing personal information, or making any payments in response to such messages.
+Prize and lottery scam messages make you believe you have won a contest or lottery, then demand that you pay or provide your data to claim your winnings. Scammers understand the excitement of randomly winning a prize. Hence, they use it to lure you into their trap with fake winning notifications.
+Like SMS spoofing, this type of scam text message is used to impersonate reputable companies like Amazon and USPS. They claim to have your package and may ask you to provide specific details to prove ownership or resend a delivery code sent to your device. Other times, they may ask you to click a link to track or reschedule your delivery that was halted due to some issues. 
+Scammers are leveraging the financial prosperity trend to rip people off their hard-earned money via SMS. They promise substantial—albeit fraudulent—investment opportunities, enticing recipients with returns that are, in reality, too good to be true. 
+They also persuade you to take immediate action, claiming the opportunity is time-sensitive. 
+Moreover, unlike legit investments, most financial scam messages do not contain credible information and data to assess their validity. 
+Charity text message scams exploit people's goodwill. They are often from individuals or groups who pose as legitimate charity organizations to deceive people into donating to their malicious cause. 
+Scammers using this type of SMS scam may request you directly transfer to a specific account or input your credit card details on their website. Furthermore, charity scam messages are accompanied by emotional blackmail and a tone of urgency and pressure to win your sympathy and prompt you to act swiftly. 
+The typical job search journey is a wild-goose chase. Scammers know this and use it to exploit job seekers, especially since many are desperate for a job. Many scam job-offer messages trick you into paying a specific amount to land a job. 
+They may also persuade you to contact a number, click a link to accept a job offer, or read about their other employment opportunities. At first glance, it may seem harmless, but it is most likely a scam job. Authentic recruiters will not request money or ask you to click a link to land a job. 
+This is one of the popular SMS scams that is difficult to identify due to the peculiarity of the subject matters – love and companionship. Fake romance messages are often accompanied by guilt, emotional blackmail, and fear. Here, scammers create fake online personas as potential love interests to manipulate and exploit unsuspecting people emotionally and financially. 
+Also, as you progress into the conversation, they may seek financial assistance through wire transfers, gift cards, or online payments. They might even promise to repay the money, creating false hope. 
+Government impersonation is an SMS scam where cyberattackers send fraudulent text messages pretending to be government officials or agencies. They use an official tone, logo, and language to appear legitimate. Furthermore, these messages are designed to deceive you into clicking a link or sharing sensitive personal information. 
+The goal is to exploit individuals’ trust in government entities and extract sensitive information or money for illicit purposes.
+This SMS scam is a cybercrime where scammers pretend to be real tech support representatives from well-known companies. They highlight a problem, offer unsolicited support, and create a sense of fear and urgency so you can respond almost immediately. They may also use real technical terms and provide case numbers and IDs to appear more legitimate. 
+In addition, as you engage them, they may guide you into providing them with remote access to your device. One way to do that is to persuade you to download a tool they can use to steal your personal and financial information.
+Irrespective of how real they may appear, it is possible to identify scam text messages. Here are a few ways or signs to look out for to know a text message is fraudulent:
+Scam texts are often from unknown numbers not in your contact list. Sometimes, they don’t correspond with your country’s mobile number code. The reason is that scammers like to remain anonymous to avoid identification. 
+By using unknown numbers, you won’t be able to trace their messages to a particular individual or organization. As such, any text message sent out of the blue from an unknown number is most likely from scammers.
+Scammers seldom have the patience to carry out their malicious activities because they fear being caught. Thus, their messages always have a tone of urgency and pressure. They try not to give you time to think, cross-check the message content, or ask relevant questions before taking necessary actions.  
+In a bid to mimic the real ones, most scammers often end up misplacing words and punctuation. They also misuse capitalization, especially for names and common nouns. Furthermore, most scam text messages use short or broken, incoherent links. Some of them also have extra words and misspellings. For example, apetworld.com may appear as apettworld.com
+Reputable organizations have sophisticated databases, portals, and systems for securely collecting and storing customer information. Consequently, they do not need to request your social security number, passwords, or credit card information via SMS. Thus, pay no attention to messages requesting your personal or financial information, sensitive or not. 
+Genuine charitable organizations prioritize ethical fundraising practices and maintain decorum when approaching donors via SMS or other means. That is, they do not initiate requests for payment or donations to individuals who have not permitted them to contact them. So any unsolicited request to donate to a charity project via SMS indicates potential fraudulent activity. 
+While both unwanted, there’s a crucial distinction between SMS scams and SMS spam that users should recognize. SMS scams, particularly smishing, are deceptive maneuvers with malicious intent. They aim to trick recipients into divulging sensitive information, posing a significant threat to personal security and privacy. For instance, a scam text might pose as a bank, prompting the recipient to verify their account details through a fraudulent link.
+In contrast, SMS spam refers to bulk, unsolicited messages that promote products or services. To help users distinguish between malicious content and unwanted advertisements, a variety of spam text messages examples are provided on cybersecurity websites and platforms. For instance – receiving a text message promoting a sale at a store you’ve never shopped at or announcing you’ve won a contest you never entered. While spam messages can be annoying and potentially incur charges, they are not inherently malicious.
+Understanding the difference between SMS scams and SMS spam is vital, as it informs the appropriate response—whether actively protecting oneself against a potential security breach or simply deleting an unwanted promotional message.
+As scammers devise increasingly sophisticated tactics, it’s crucial to arm yourself with knowledge and awareness to avoid falling victim.
+Below are some surefire tips to protect yourself from scam text messages:
+Never click on links from unknown sources until you have confirmed their authenticity.
+Exercise restraint and caution when providing your personal information.
+Verify requests through official channels before taking any action.
+Install security software from a reputable site and update your devices regularly.
+Clear your browsing history, downloads, and cache to remove any malware that may have entered your phone while you surfed the web.
+Use tools like https://haveibeenpwned.com/ to identify, thwart, and sidestep SMS scams, preserving your personal and financial security.
+Here are three effective ways to report scam text messages when you receive one:
+Contact your mobile carrier: Email, text, or call your mobile network carrier, informing them of every scam message you receive. 
+Report scams to regulatory authorities: In the UK, you can report to Action Fraud. Conversely, you can submit a report in the US via the FTC Complaints page.
+Forward scam messages to anti-fraud organizations: Forward all scam text messages to 7726, available for all mobile operators in the UK and the US, except Vodafone, which uses 87726.
+As the digital space keeps expanding, scammers will continue to use scam text messages to exploit people's ignorance and vulnerability. Hence, you must stay vigilant and protect yourself. Furthermore, as a business owner, you are not exempted—endeavor to prioritize your customers' safety. Your bulk messages may come off as SMS phishing scams to most people, irrespective of your genuineness.
+Therefore, activating our SMS STOP Command is essential to enable customers to opt out of your SMS list anytime. This saves your company money and potentially its reputation too.
+When facing unfortunate circumstances, having a reli...
+Optimizing the best time to send marketing emails is...
+What is SMS? SMS has been in our lives for decades n...
+Within the time you took to check this article, over...
+Recent trends in business and consumer behavior have...
+
+548 Market St #27442,
+San Francisco,
+CA 94104-5401,
+United States
+
+ Log in
+Free trial
+
+Common types of scam text messages1. Smishing2. Tax refund scams3. Prize and lottery scams4. Fake package delivery scams5. Financial scams6. Charity scams7. Job offer scams8. Romance scams9. Government impersonation10. Tech support scamsHow to identify scam text messages1. Unexpected messages from unknown numbers2. Urgent or threatening language3. Misspellings, grammatical errors, or suspicious links4. Requests for personal or financial information5. Unsolicited requests for payment or donationsDrawing the line: SMS scams vs. SMS spamTips to protect yourself from SMS scamsReporting text messaging scamsStay vigilant
+1. Smishing2. Tax refund scams3. Prize and lottery scams4. Fake package delivery scams5. Financial scams6. Charity scams7. Job offer scams8. Romance scams9. Government impersonation10. Tech support scams
+1. Unexpected messages from unknown numbers2. Urgent or threatening language3. Misspellings, grammatical errors, or suspicious links4. Requests for personal or financial information5. Unsolicited requests for payment or donations
+
+
+
+
+Never click on links from unknown sources until you have confirmed their authenticity.
+
+
+Exercise restraint and caution when providing your personal information.
+
+
+Verify requests through official channels before taking any action.
+
+
+Install security software from a reputable site and update your devices regularly.
+
+
+Clear your browsing history, downloads, and cache to remove any malware that may have entered your phone while you surfed the web.
+
+
+Use tools like https://haveibeenpwned.com/ to identify, thwart, and sidestep SMS scams, preserving your personal and financial security.
+
+
+
+
+Contact your mobile carrier: Email, text, or call your mobile network carrier, informing them of every scam message you receive. 
+
+
+Report scams to regulatory authorities: In the UK, you can report to Action Fraud. Conversely, you can submit a report in the US via the FTC Complaints page.
+
+
+Forward scam messages to anti-fraud organizations: Forward all scam text messages to 7726, available for all mobile operators in the UK and the US, except Vodafone, which uses 87726.
+
+
+
+SMS product launch checklist
+1. Create a product launch plan
+2. Generate awareness and engagement before the launch
+3. Make an impression on launch day
+4. Keep the excitement going post-launch
+New product launch message samples
+Conclusions
+
+
+
+
+
+
+
+[email protected] 
+
+
+
+
+(844) 600-0669 
+
+
+
+
+0808 168 1030 
+
+
+
+
+1800 531 865 
+
+
+
+
+640 6446 
+
+
+Text message templates
+How to recover deleted texts
+What is SMS
+How to charge phone battery
+How to request feedback
+How scammers get your number
+Improve hiring with texting
+Use texting for debt collection
+
+Mass texting
+Toll-free texting
+10DLC texting
+SMS chat
+SMS numbers
+Sender ID
+Integrations
+Automations
+SMS API
+Click-to-text
+Contacts & Lists
+SMS surveys
+Carrier lookup
+Reporting
+
+SMS
+Voice
+Email marketing
+Whatsapp
+Messenger by Meta
+
+Pricing
+Sub-accounts
+SSO SAML
+Enterprise
+Secure texting
+
+How to articles
+Video tutorials
+FAQ
+Changelog
+Contact us
+
+Web app
+iOS app
+Android app
+
+Carrier lookup
+SMS length calculator
+Texting speed challenge
+RRULE generator
+URL encoder & URL decoder
+Billing address validation
+Text transliteration
+Timestamp converter
+
+Free tools
+About Textmagic
+API documentation
+Blog
+Reviews
+Case studies
+Testimonials
+
+How to articles
+Video tutorials
+FAQ
+Changelog
+Contact us
+
+SMS
+Voice
+Email marketing
+Whatsapp
+Messenger by Meta
+
+Pricing
+Sub-accounts
+SSO SAML
+Enterprise
+Secure texting
+
+Web app
+iOS app
+Android app
+
+Service & support
+Alerts & reminders
+Marketing & promotions
+Sales
+HR & Recruiting
+Internal communications
+Dispatch & Logistics
+Feedback & surveys
+
+Carrier lookup
+SMS length calculator
+Texting speed challenge
+RRULE generator
+URL encoder & URL decoder
+Billing address validation
+Text transliteration
+Timestamp converter
+
+Free tools
+About Textmagic
+API documentation
+Blog
+Reviews
+Case studies
+Testimonials
+
+How to articles
+Video tutorials
+FAQ
+Changelog
+Contact us
+
+Service & support
+Alerts & reminders
+Marketing & promotions
+Sales
+HR & Recruiting
+Internal communications
+Dispatch & Logistics
+Feedback & surveys
+
+Carrier lookup
+SMS length calculator
+Texting speed challenge
+RRULE generator
+URL encoder & URL decoder
+Billing address validation
+Text transliteration
+Timestamp converter
+
+Service & support
+Alerts & reminders
+Marketing & promotions
+Sales
+HR & Recruiting
+Internal communications
+Dispatch & Logistics
+Feedback & surveys
+
+Carrier lookup
+SMS length calculator
+Texting speed challenge
+RRULE generator
+URL encoder & URL decoder
+Billing address validation
+Text transliteration
+Timestamp converter
+
+
+
+
+
+
+
+[email protected] 
+
+
+
+
+(844) 600-0669 
+
+
+
+
+0808 168 1030 
+
+
+
+
+1800 531 865 
+
+
+
+
+640 6446 
+
+
+Mass texting
+Toll-free texting
+10DLC texting
+SMS chat
+SMS numbers
+Sender ID
+Integrations
+Automations
+SMS API
+Click-to-text
+Contacts & Lists
+SMS surveys
+Carrier lookup
+Reporting
+
+SMS
+Voice
+Email marketing
+Whatsapp
+Messenger by Meta
+
+Pricing
+Sub-accounts
+SSO SAML
+Enterprise
+Secure texting
+
+Web app
+iOS app
+Android app
+
+Free tools
+About Textmagic
+API documentation
+Blog
+Reviews
+Case studies
+Testimonials
+
+How to articles
+Video tutorials
+FAQ
+Changelog
+Contact us
+
+Service & support
+Alerts & reminders
+Marketing & promotions
+Sales
+HR & Recruiting
+Internal communications
+Dispatch & Logistics
+Feedback & surveys
+
+Text message templates
+How to recover deleted texts
+What is SMS
+How to charge phone battery
+How to request feedback
+How scammers get your number
+Improve hiring with texting
+Use texting for debt collection
+
+Carrier lookup
+SMS length calculator
+Texting speed challenge
+RRULE generator
+URL encoder & URL decoder
+Billing address validation
+Text transliteration
+Timestamp converter
+
+
+
+Careers 
+
+|
+
+
+Privacy policy 
+
+|
+
+
+Terms of service 
+
+|
+
+
+GDPR 
+
+|
+
+
+Sitemap 
+
+|
+
+
+Status 
+
+|
+
+
+Investors 
+
+Features
+SMS
+Chat
+Collaboration
+Integrations
+Channels
+Contacts
+Email
+Numbers
+Voice
+
+All Features 
+
+Send texts online 
+
+Schedule text messages 
+
+Two-way SMS chat 
+
+Import mobile numbers 
+
+10DLC texting 
+
+Toll-free texting 
+
+SMS marketing campaigns 
+
+Mail merge SMS and templates 
+
+Bring your own CPaaS 
+
+Two-way SMS chat 
+
+Receive SMS online 
+
+Click to text widget 
+
+Email to SMS 
+
+Virtual mobile numbers 
+
+Incoming messages automation 
+
+WhatsApp 
+Soon
+
+Messenger by Meta 
+Soon
+
+Two-way SMS chat 
+
+Sub-accounts for team members 
+
+Enterprise SMS solutions 
+
+Single Sign-On (SSO) 
+
+SMS API gateway 
+
+Zapier integrations 
+
+Email to SMS 
+
+Incoming messages automation 
+
+SMS distribution lists 
+
+Single Sign-On (SSO) 
+
+Bring your own CPaaS 
+
+Send texts online 
+
+Voice calls and forwarding 
+
+Bring your own CPaaS 
+
+Email marketing 
+Soon
+
+Shared inboxes for teams 
+Soon
+
+WhatsApp 
+Soon
+
+Messenger by Meta 
+Soon
+
+Import mobile numbers 
+
+Text marketing lists 
+
+SMS opt-out management 
+
+List building and subscribe forms 
+
+Click to text widget 
+
+Email to SMS 
+
+Email lookup and validation 
+
+SMS distribution lists 
+
+Email marketing 
+Soon
+
+Shared inboxes for teams 
+Soon
+
+Virtual mobile numbers 
+
+SMS sender ID 
+
+10DLC texting 
+
+Toll-free texting 
+
+Bring your own CPaaS 
+
+Voice calls and forwarding 
+View all features
+
+Help 
+
+How to articles 
+
+Video tutorials 
+
+FAQ 
+
+Changelog 
+
+Contact us 
+
+ Log in
+Free trial
+ 
+
+Features 
+
+All features 
+
+SMS 
+
+Chat 
+
+Collaboration 
+
+Integrations 
+
+Channels 
+
+Contacts 
+
+Email 
+
+Numbers 
+
+Voice 
+
+Help 
+
+How to articles 
+
+Video tutorials 
+
+FAQ 
+
+Changelog 
+
+Contact us 
+•
+
+Cezarina Dinu 
+•
+
+August 31, 2023 
+
+
+
+
+
+
+contents
+
+
+Cezarina Dinu 
+
+Content Marketing Manager at Textmagic, seamlessly integrating SEO strategies, UX, and data analysis for maximum audience reach. 
+Get the latest news from us
+Subscribe to our newsletter to get all updates to your inbox.
+Marketing
+•
+March 29, 2024
+Marketing
+•
+July 19, 2021
+Marketing
+•
+February 28, 2020
+Marketing
+•
+July 12, 2023
+Marketing
+•
+December 27, 2023
+
+Cezarina Dinu
+
+
+Content Marketing Manager at Textmagic, seamlessly integrating SEO strategies, UX, and data analysis for maximum audience reach. 
+
+Get the latest news
+
+
+contents
+
+
+Why use SMS marketing?
+
+[email protected]
+[email protected]
+This website is GDPR compliant and uses cookies to ensure you get the best experience on our website. Learn more about "Privacy Policy"
+Close
+ Log in
+Free trial
+Common types of scam text messages1. Smishing2. Tax refund scams3. Prize and lottery scams4. Fake package delivery scams5. Financial scams6. Charity scams7. Job offer scams8. Romance scams9. Government impersonation10. Tech support scams
+1. Smishing
+2. Tax refund scams
+3. Prize and lottery scams
+4. Fake package delivery scams
+5. Financial scams
+6. Charity scams
+7. Job offer scams
+8. Romance scams
+9. Government impersonation
+10. Tech support scams
+How to identify scam text messages1. Unexpected messages from unknown numbers2. Urgent or threatening language3. Misspellings, grammatical errors, or suspicious links4. Requests for personal or financial information5. Unsolicited requests for payment or donations
+1. Unexpected messages from unknown numbers
+2. Urgent or threatening language
+3. Misspellings, grammatical errors, or suspicious links
+4. Requests for personal or financial information
+5. Unsolicited requests for payment or donations
+Drawing the line: SMS scams vs. SMS spam
+Tips to protect yourself from SMS scams
+Reporting text messaging scams
+Stay vigilant
+
+Never click on links from unknown sources until you have confirmed their authenticity.
+
+
+Exercise restraint and caution when providing your personal information.
+
+
+Verify requests through official channels before taking any action.
+
+
+Install security software from a reputable site and update your devices regularly.
+
+
+Clear your browsing history, downloads, and cache to remove any malware that may have entered your phone while you surfed the web.
+
+
+Use tools like https://haveibeenpwned.com/ to identify, thwart, and sidestep SMS scams, preserving your personal and financial security.
+
+
+Contact your mobile carrier: Email, text, or call your mobile network carrier, informing them of every scam message you receive. 
+
+
+Report scams to regulatory authorities: In the UK, you can report to Action Fraud. Conversely, you can submit a report in the US via the FTC Complaints page.
+
+
+Forward scam messages to anti-fraud organizations: Forward all scam text messages to 7726, available for all mobile operators in the UK and the US, except Vodafone, which uses 87726.
+
+SMS product launch checklist
+1. Create a product launch plan
+2. Generate awareness and engagement before the launch
+3. Make an impression on launch day
+4. Keep the excitement going post-launch
+New product launch message samples
+Conclusions
+
+
+
+
+
+[email protected] 
+
+
+
+
+(844) 600-0669 
+
+
+
+
+0808 168 1030 
+
+
+
+
+1800 531 865 
+
+
+
+
+640 6446 
+
+Text message templates
+How to recover deleted texts
+What is SMS
+How to charge phone battery
+How to request feedback
+How scammers get your number
+Improve hiring with texting
+Use texting for debt collection
+Mass texting
+Toll-free texting
+10DLC texting
+SMS chat
+SMS numbers
+Sender ID
+Integrations
+Automations
+SMS API
+Click-to-text
+Contacts & Lists
+SMS surveys
+Carrier lookup
+Reporting
+SMS
+Voice
+Email marketing
+Whatsapp
+Messenger by Meta
+Pricing
+Sub-accounts
+SSO SAML
+Enterprise
+Secure texting
+How to articles
+Video tutorials
+FAQ
+Changelog
+Contact us
+Web app
+iOS app
+Android app
+Carrier lookup
+SMS length calculator
+Texting speed challenge
+RRULE generator
+URL encoder & URL decoder
+Billing address validation
+Text transliteration
+Timestamp converter
+Free tools
+About Textmagic
+API documentation
+Blog
+Reviews
+Case studies
+Testimonials
+How to articles
+Video tutorials
+FAQ
+Changelog
+Contact us
+SMS
+Voice
+Email marketing
+Whatsapp
+Messenger by Meta
+Pricing
+Sub-accounts
+SSO SAML
+Enterprise
+Secure texting
+Web app
+iOS app
+Android app
+Service & support
+Alerts & reminders
+Marketing & promotions
+Sales
+HR & Recruiting
+Internal communications
+Dispatch & Logistics
+Feedback & surveys
+Carrier lookup
+SMS length calculator
+Texting speed challenge
+RRULE generator
+URL encoder & URL decoder
+Billing address validation
+Text transliteration
+Timestamp converter
+Free tools
+About Textmagic
+API documentation
+Blog
+Reviews
+Case studies
+Testimonials
+How to articles
+Video tutorials
+FAQ
+Changelog
+Contact us
+Service & support
+Alerts & reminders
+Marketing & promotions
+Sales
+HR & Recruiting
+Internal communications
+Dispatch & Logistics
+Feedback & surveys
+Carrier lookup
+SMS length calculator
+Texting speed challenge
+RRULE generator
+URL encoder & URL decoder
+Billing address validation
+Text transliteration
+Timestamp converter
+Service & support
+Alerts & reminders
+Marketing & promotions
+Sales
+HR & Recruiting
+Internal communications
+Dispatch & Logistics
+Feedback & surveys
+Carrier lookup
+SMS length calculator
+Texting speed challenge
+RRULE generator
+URL encoder & URL decoder
+Billing address validation
+Text transliteration
+Timestamp converter
+
+
+
+
+
+[email protected] 
+
+
+
+
+(844) 600-0669 
+
+
+
+
+0808 168 1030 
+
+
+
+
+1800 531 865 
+
+
+
+
+640 6446 
+
+Mass texting
+Toll-free texting
+10DLC texting
+SMS chat
+SMS numbers
+Sender ID
+Integrations
+Automations
+SMS API
+Click-to-text
+Contacts & Lists
+SMS surveys
+Carrier lookup
+Reporting
+SMS
+Voice
+Email marketing
+Whatsapp
+Messenger by Meta
+Pricing
+Sub-accounts
+SSO SAML
+Enterprise
+Secure texting
+Web app
+iOS app
+Android app
+Free tools
+About Textmagic
+API documentation
+Blog
+Reviews
+Case studies
+Testimonials
+How to articles
+Video tutorials
+FAQ
+Changelog
+Contact us
+Service & support
+Alerts & reminders
+Marketing & promotions
+Sales
+HR & Recruiting
+Internal communications
+Dispatch & Logistics
+Feedback & surveys
+Text message templates
+How to recover deleted texts
+What is SMS
+How to charge phone battery
+How to request feedback
+How scammers get your number
+Improve hiring with texting
+Use texting for debt collection
+Carrier lookup
+SMS length calculator
+Texting speed challenge
+RRULE generator
+URL encoder & URL decoder
+Billing address validation
+Text transliteration
+Timestamp converter
+
+Careers 
+
+|
+
+
+Privacy policy 
+
+|
+
+
+Terms of service 
+
+|
+
+
+GDPR 
+
+|
+
+
+Sitemap 
+
+|
+
+
+Status 
+
+|
+
+
+Investors 
+We’ve emailed a one-time link to your primary email address
+Sign inStay updated on your professional worldEmail or PhonePasswordshowForgot password?Sign inorBy clicking Continue, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.Sign in with AppleSign in with a one-time linkSign in with a passkeyWe’ve emailed a one-time link to your primary email addressClick on the link to sign in instantly to your LinkedIn account.If you don't see the email in your inbox, check your spam folder.Resend emailBackNew to LinkedIn? Join nowAgree & Join LinkedInBy clicking Continue, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.LinkedIn© 2024User AgreementPrivacy PolicyCommunity GuidelinesCookie PolicyCopyright PolicySend Feedbackالعربية (Arabic)Čeština (Czech)Dansk (Danish)Deutsch (German)English (English)Español (Spanish)Français (French)हिंदी (Hindi)Bahasa Indonesia (Indonesian)Italiano (Italian)日本語 (Japanese)한국어 (Korean)Bahasa Malaysia (Malay)Nederlands (Dutch)Norsk (Norwegian)Polski (Polish)Português (Portuguese)Română (Romanian)Русский (Russian)Svenska (Swedish)ภาษาไทย (Thai)Tagalog (Tagalog)Türkçe (Turkish)Українська (Ukrainian)简体中文 (Chinese (Simplified))正體中文 (Chinese (Traditional))Language
+Sign inStay updated on your professional worldEmail or PhonePasswordshowForgot password?Sign inorBy clicking Continue, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.Sign in with AppleSign in with a one-time linkSign in with a passkeyWe’ve emailed a one-time link to your primary email addressClick on the link to sign in instantly to your LinkedIn account.If you don't see the email in your inbox, check your spam folder.Resend emailBack
+Sign inStay updated on your professional worldEmail or PhonePasswordshowForgot password?Sign inorBy clicking Continue, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.Sign in with AppleSign in with a one-time linkSign in with a passkey
+Sign inStay updated on your professional world
+Email or Phone
+Passwordshow
+Sign in
+orBy clicking Continue, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.Sign in with AppleSign in with a one-time linkSign in with a passkey
+or
+We’ve emailed a one-time link to your primary email addressClick on the link to sign in instantly to your LinkedIn account.If you don't see the email in your inbox, check your spam folder.Resend emailBack
+We’ve emailed a one-time link to your primary email addressClick on the link to sign in instantly to your LinkedIn account.If you don't see the email in your inbox, check your spam folder.Resend emailBack
+New to LinkedIn? Join now
+Agree & Join LinkedInBy clicking Continue, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.
+Agree & Join LinkedInBy clicking Continue, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.
+Agree & Join LinkedInBy clicking Continue, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.
+LinkedIn© 2024User AgreementPrivacy PolicyCommunity GuidelinesCookie PolicyCopyright PolicySend Feedbackالعربية (Arabic)Čeština (Czech)Dansk (Danish)Deutsch (German)English (English)Español (Spanish)Français (French)हिंदी (Hindi)Bahasa Indonesia (Indonesian)Italiano (Italian)日本語 (Japanese)한국어 (Korean)Bahasa Malaysia (Malay)Nederlands (Dutch)Norsk (Norwegian)Polski (Polish)Português (Portuguese)Română (Romanian)Русский (Russian)Svenska (Swedish)ภาษาไทย (Thai)Tagalog (Tagalog)Türkçe (Turkish)Українська (Ukrainian)简体中文 (Chinese (Simplified))正體中文 (Chinese (Traditional))Language
+User AgreementPrivacy PolicyCommunity GuidelinesCookie PolicyCopyright PolicySend Feedbackالعربية (Arabic)Čeština (Czech)Dansk (Danish)Deutsch (German)English (English)Español (Spanish)Français (French)हिंदी (Hindi)Bahasa Indonesia (Indonesian)Italiano (Italian)日本語 (Japanese)한국어 (Korean)Bahasa Malaysia (Malay)Nederlands (Dutch)Norsk (Norwegian)Polski (Polish)Português (Portuguese)Română (Romanian)Русский (Russian)Svenska (Swedish)ภาษาไทย (Thai)Tagalog (Tagalog)Türkçe (Turkish)Українська (Ukrainian)简体中文 (Chinese (Simplified))正體中文 (Chinese (Traditional))Language
+العربية (Arabic)Čeština (Czech)Dansk (Danish)Deutsch (German)English (English)Español (Spanish)Français (French)हिंदी (Hindi)Bahasa Indonesia (Indonesian)Italiano (Italian)日本語 (Japanese)한국어 (Korean)Bahasa Malaysia (Malay)Nederlands (Dutch)Norsk (Norwegian)Polski (Polish)Português (Portuguese)Română (Romanian)Русский (Russian)Svenska (Swedish)ภาษาไทย (Thai)Tagalog (Tagalog)Türkçe (Turkish)Українська (Ukrainian)简体中文 (Chinese (Simplified))正體中文 (Chinese (Traditional))Language
+العربية (Arabic)Čeština (Czech)Dansk (Danish)Deutsch (German)English (English)Español (Spanish)Français (French)हिंदी (Hindi)Bahasa Indonesia (Indonesian)Italiano (Italian)日本語 (Japanese)한국어 (Korean)Bahasa Malaysia (Malay)Nederlands (Dutch)Norsk (Norwegian)Polski (Polish)Português (Portuguese)Română (Romanian)Русский (Russian)Svenska (Swedish)ภาษาไทย (Thai)Tagalog (Tagalog)Türkçe (Turkish)Українська (Ukrainian)简体中文 (Chinese (Simplified))正體中文 (Chinese (Traditional))
+LinkedIn Login, Sign in | LinkedIn
+Sign in
+Stay updated on your professional world
+By clicking Continue, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.
+Click on the link to sign in instantly to your LinkedIn account.
+If you don't see the email in your inbox, check your spam folder.
+Agree & Join LinkedIn
+By clicking Continue, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.
+LinkedIn© 2024
+User AgreementPrivacy PolicyCommunity GuidelinesCookie PolicyCopyright PolicySend Feedbackالعربية (Arabic)Čeština (Czech)Dansk (Danish)Deutsch (German)English (English)Español (Spanish)Français (French)हिंदी (Hindi)Bahasa Indonesia (Indonesian)Italiano (Italian)日本語 (Japanese)한국어 (Korean)Bahasa Malaysia (Malay)Nederlands (Dutch)Norsk (Norwegian)Polski (Polish)Português (Portuguese)Română (Romanian)Русский (Russian)Svenska (Swedish)ภาษาไทย (Thai)Tagalog (Tagalog)Türkçe (Turkish)Українська (Ukrainian)简体中文 (Chinese (Simplified))正體中文 (Chinese (Traditional))Language
+العربية (Arabic)Čeština (Czech)Dansk (Danish)Deutsch (German)English (English)Español (Spanish)Français (French)हिंदी (Hindi)Bahasa Indonesia (Indonesian)Italiano (Italian)日本語 (Japanese)한국어 (Korean)Bahasa Malaysia (Malay)Nederlands (Dutch)Norsk (Norwegian)Polski (Polish)Português (Portuguese)Română (Romanian)Русский (Russian)Svenska (Swedish)ภาษาไทย (Thai)Tagalog (Tagalog)Türkçe (Turkish)Українська (Ukrainian)简体中文 (Chinese (Simplified))正體中文 (Chinese (Traditional))
+show
+or
+Sign in with Apple
+Sign in with a one-time link
+LinkedIn
+Language
+User Agreement
+Privacy Policy
+Community Guidelines
+Cookie Policy
+Copyright Policy
+Send Feedback
+العربية (Arabic)Čeština (Czech)Dansk (Danish)Deutsch (German)English (English)Español (Spanish)Français (French)हिंदी (Hindi)Bahasa Indonesia (Indonesian)Italiano (Italian)日本語 (Japanese)한국어 (Korean)Bahasa Malaysia (Malay)Nederlands (Dutch)Norsk (Norwegian)Polski (Polish)Português (Portuguese)Română (Romanian)Русский (Russian)Svenska (Swedish)ภาษาไทย (Thai)Tagalog (Tagalog)Türkçe (Turkish)Українська (Ukrainian)简体中文 (Chinese (Simplified))正體中文 (Chinese (Traditional))Language
+العربية (Arabic)
+Čeština (Czech)
+Dansk (Danish)
+Deutsch (German)
+English (English)
+Español (Spanish)
+Français (French)
+हिंदी (Hindi)
+Bahasa Indonesia (Indonesian)
+Italiano (Italian)
+日本語 (Japanese)
+한국어 (Korean)
+Bahasa Malaysia (Malay)
+Nederlands (Dutch)
+Norsk (Norwegian)
+Polski (Polish)
+Português (Portuguese)
+Română (Romanian)
+Русский (Russian)
+Svenska (Swedish)
+ภาษาไทย (Thai)
+Tagalog (Tagalog)
+Türkçe (Turkish)
+Українська (Ukrainian)
+简体中文 (Chinese (Simplified))
+正體中文 (Chinese (Traditional))
+FacebookLog in to your Facebook account to share.Phone number or email addressPasswordorForgotten password?English (UK) + Meta © 2024
+FacebookLog in to your Facebook account to share.Phone number or email addressPasswordorForgotten password?English (UK) + Meta © 2024
+Facebook
+Log in to your Facebook account to share.Phone number or email addressPasswordorForgotten password?
+Log in to your Facebook account to share.Phone number or email addressPasswordorForgotten password?
+Log in to your Facebook account to share.
+Log in to your Facebook account to share.
+Phone number or email addressPasswordorForgotten password?
+Phone number or email addressPasswordorForgotten password?
+Phone number or email addressPasswordorForgotten password?
+Password
+or
+or
+Forgotten password?
+Forgotten password?
+Forgotten password?
+English (UK) + Meta © 2024
+English (UK) + Meta © 2024
+English (UK) + 
+ + 
+Log in to your Facebook account to share.Phone number or email addressPasswordorForgotten password?
+English (UK) + 
+Log in to Facebook | Facebook
+Facebook
+Phone number or email addressPassword
+Phone number or email address
+Password
+or
+Meta © 2024
+Phone number or email address
+Password
+We’ve emailed a one-time link to your primary email address
+Sign inStay updated on your professional worldEmail or PhonePasswordshowForgot password?Sign inorBy clicking Continue, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.Sign in with AppleSign in with a one-time linkSign in with a passkeyWe’ve emailed a one-time link to your primary email addressClick on the link to sign in instantly to your LinkedIn account.If you don't see the email in your inbox, check your spam folder.Resend emailBackNew to LinkedIn? Join nowAgree & Join LinkedInBy clicking Continue, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.LinkedIn© 2024User AgreementPrivacy PolicyCommunity GuidelinesCookie PolicyCopyright PolicySend Feedbackالعربية (Arabic)Čeština (Czech)Dansk (Danish)Deutsch (German)English (English)Español (Spanish)Français (French)हिंदी (Hindi)Bahasa Indonesia (Indonesian)Italiano (Italian)日本語 (Japanese)한국어 (Korean)Bahasa Malaysia (Malay)Nederlands (Dutch)Norsk (Norwegian)Polski (Polish)Português (Portuguese)Română (Romanian)Русский (Russian)Svenska (Swedish)ภาษาไทย (Thai)Tagalog (Tagalog)Türkçe (Turkish)Українська (Ukrainian)简体中文 (Chinese (Simplified))正體中文 (Chinese (Traditional))Language
+Sign inStay updated on your professional worldEmail or PhonePasswordshowForgot password?Sign inorBy clicking Continue, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.Sign in with AppleSign in with a one-time linkSign in with a passkeyWe’ve emailed a one-time link to your primary email addressClick on the link to sign in instantly to your LinkedIn account.If you don't see the email in your inbox, check your spam folder.Resend emailBack
+Sign inStay updated on your professional worldEmail or PhonePasswordshowForgot password?Sign inorBy clicking Continue, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.Sign in with AppleSign in with a one-time linkSign in with a passkey
+Sign inStay updated on your professional world
+Email or Phone
+Passwordshow
+Sign in
+orBy clicking Continue, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.Sign in with AppleSign in with a one-time linkSign in with a passkey
+or
+We’ve emailed a one-time link to your primary email addressClick on the link to sign in instantly to your LinkedIn account.If you don't see the email in your inbox, check your spam folder.Resend emailBack
+We’ve emailed a one-time link to your primary email addressClick on the link to sign in instantly to your LinkedIn account.If you don't see the email in your inbox, check your spam folder.Resend emailBack
+New to LinkedIn? Join now
+Agree & Join LinkedInBy clicking Continue, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.
+Agree & Join LinkedInBy clicking Continue, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.
+Agree & Join LinkedInBy clicking Continue, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.
+LinkedIn© 2024User AgreementPrivacy PolicyCommunity GuidelinesCookie PolicyCopyright PolicySend Feedbackالعربية (Arabic)Čeština (Czech)Dansk (Danish)Deutsch (German)English (English)Español (Spanish)Français (French)हिंदी (Hindi)Bahasa Indonesia (Indonesian)Italiano (Italian)日本語 (Japanese)한국어 (Korean)Bahasa Malaysia (Malay)Nederlands (Dutch)Norsk (Norwegian)Polski (Polish)Português (Portuguese)Română (Romanian)Русский (Russian)Svenska (Swedish)ภาษาไทย (Thai)Tagalog (Tagalog)Türkçe (Turkish)Українська (Ukrainian)简体中文 (Chinese (Simplified))正體中文 (Chinese (Traditional))Language
+User AgreementPrivacy PolicyCommunity GuidelinesCookie PolicyCopyright PolicySend Feedbackالعربية (Arabic)Čeština (Czech)Dansk (Danish)Deutsch (German)English (English)Español (Spanish)Français (French)हिंदी (Hindi)Bahasa Indonesia (Indonesian)Italiano (Italian)日本語 (Japanese)한국어 (Korean)Bahasa Malaysia (Malay)Nederlands (Dutch)Norsk (Norwegian)Polski (Polish)Português (Portuguese)Română (Romanian)Русский (Russian)Svenska (Swedish)ภาษาไทย (Thai)Tagalog (Tagalog)Türkçe (Turkish)Українська (Ukrainian)简体中文 (Chinese (Simplified))正體中文 (Chinese (Traditional))Language
+العربية (Arabic)Čeština (Czech)Dansk (Danish)Deutsch (German)English (English)Español (Spanish)Français (French)हिंदी (Hindi)Bahasa Indonesia (Indonesian)Italiano (Italian)日本語 (Japanese)한국어 (Korean)Bahasa Malaysia (Malay)Nederlands (Dutch)Norsk (Norwegian)Polski (Polish)Português (Portuguese)Română (Romanian)Русский (Russian)Svenska (Swedish)ภาษาไทย (Thai)Tagalog (Tagalog)Türkçe (Turkish)Українська (Ukrainian)简体中文 (Chinese (Simplified))正體中文 (Chinese (Traditional))Language
+العربية (Arabic)Čeština (Czech)Dansk (Danish)Deutsch (German)English (English)Español (Spanish)Français (French)हिंदी (Hindi)Bahasa Indonesia (Indonesian)Italiano (Italian)日本語 (Japanese)한국어 (Korean)Bahasa Malaysia (Malay)Nederlands (Dutch)Norsk (Norwegian)Polski (Polish)Português (Portuguese)Română (Romanian)Русский (Russian)Svenska (Swedish)ภาษาไทย (Thai)Tagalog (Tagalog)Türkçe (Turkish)Українська (Ukrainian)简体中文 (Chinese (Simplified))正體中文 (Chinese (Traditional))
+LinkedIn Login, Sign in | LinkedIn
+Sign in
+Stay updated on your professional world
+By clicking Continue, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.
+Click on the link to sign in instantly to your LinkedIn account.
+If you don't see the email in your inbox, check your spam folder.
+Agree & Join LinkedIn
+By clicking Continue, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.
+LinkedIn© 2024
+User AgreementPrivacy PolicyCommunity GuidelinesCookie PolicyCopyright PolicySend Feedbackالعربية (Arabic)Čeština (Czech)Dansk (Danish)Deutsch (German)English (English)Español (Spanish)Français (French)हिंदी (Hindi)Bahasa Indonesia (Indonesian)Italiano (Italian)日本語 (Japanese)한국어 (Korean)Bahasa Malaysia (Malay)Nederlands (Dutch)Norsk (Norwegian)Polski (Polish)Português (Portuguese)Română (Romanian)Русский (Russian)Svenska (Swedish)ภาษาไทย (Thai)Tagalog (Tagalog)Türkçe (Turkish)Українська (Ukrainian)简体中文 (Chinese (Simplified))正體中文 (Chinese (Traditional))Language
+العربية (Arabic)Čeština (Czech)Dansk (Danish)Deutsch (German)English (English)Español (Spanish)Français (French)हिंदी (Hindi)Bahasa Indonesia (Indonesian)Italiano (Italian)日本語 (Japanese)한국어 (Korean)Bahasa Malaysia (Malay)Nederlands (Dutch)Norsk (Norwegian)Polski (Polish)Português (Portuguese)Română (Romanian)Русский (Russian)Svenska (Swedish)ภาษาไทย (Thai)Tagalog (Tagalog)Türkçe (Turkish)Українська (Ukrainian)简体中文 (Chinese (Simplified))正體中文 (Chinese (Traditional))
+show
+or
+Sign in with Apple
+Sign in with a one-time link
+LinkedIn
+Language
+User Agreement
+Privacy Policy
+Community Guidelines
+Cookie Policy
+Copyright Policy
+Send Feedback
+العربية (Arabic)Čeština (Czech)Dansk (Danish)Deutsch (German)English (English)Español (Spanish)Français (French)हिंदी (Hindi)Bahasa Indonesia (Indonesian)Italiano (Italian)日本語 (Japanese)한국어 (Korean)Bahasa Malaysia (Malay)Nederlands (Dutch)Norsk (Norwegian)Polski (Polish)Português (Portuguese)Română (Romanian)Русский (Russian)Svenska (Swedish)ภาษาไทย (Thai)Tagalog (Tagalog)Türkçe (Turkish)Українська (Ukrainian)简体中文 (Chinese (Simplified))正體中文 (Chinese (Traditional))Language
+العربية (Arabic)
+Čeština (Czech)
+Dansk (Danish)
+Deutsch (German)
+English (English)
+Español (Spanish)
+Français (French)
+हिंदी (Hindi)
+Bahasa Indonesia (Indonesian)
+Italiano (Italian)
+日本語 (Japanese)
+한국어 (Korean)
+Bahasa Malaysia (Malay)
+Nederlands (Dutch)
+Norsk (Norwegian)
+Polski (Polish)
+Português (Portuguese)
+Română (Romanian)
+Русский (Russian)
+Svenska (Swedish)
+ภาษาไทย (Thai)
+Tagalog (Tagalog)
+Türkçe (Turkish)
+Українська (Ukrainian)
+简体中文 (Chinese (Simplified))
+正體中文 (Chinese (Traditional))
+FacebookLog in to your Facebook account to share.Phone number or email addressPasswordorForgotten password?English (UK) + Meta © 2024
+FacebookLog in to your Facebook account to share.Phone number or email addressPasswordorForgotten password?English (UK) + Meta © 2024
+Facebook
+Log in to your Facebook account to share.Phone number or email addressPasswordorForgotten password?
+Log in to your Facebook account to share.Phone number or email addressPasswordorForgotten password?
+Log in to your Facebook account to share.
+Log in to your Facebook account to share.
+Phone number or email addressPasswordorForgotten password?
+Phone number or email addressPasswordorForgotten password?
+Phone number or email addressPasswordorForgotten password?
+Password
+or
+or
+Forgotten password?
+Forgotten password?
+Forgotten password?
+English (UK) + Meta © 2024
+English (UK) + Meta © 2024
+English (UK) + 
+ + 
+Log in to your Facebook account to share.Phone number or email addressPasswordorForgotten password?
+English (UK) + 
+Log in to Facebook | Facebook
+Facebook
+Phone number or email addressPassword
+Phone number or email address
+Password
+or
+Meta © 2024
+Phone number or email address
+Password

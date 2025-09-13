@@ -1,0 +1,5993 @@
+SMS Marketing Simplified
+14 Examples of Spam Messages
+How to Block and Report Spam Text Messages
+Don’t Appear Spammy With Texting Base
+Read This Next...
+
+				GET STARTED TEXTING TODAY
+			
+
+Skip to content
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Features
+Industries
+
+
+
+Nonprofits
+Hotels
+Restaurants & Bars
+Spas & Salons
+Retail Stores
+Real Estate
+Insurance
+Political
+Travel Agency
+Fundraising
+
+
+
+Churches
+Radio Stations
+Gyms & Fitness
+Pizza
+School SMS
+College & University
+Finance
+eCommerce
+Doctors
+Conference & Events
+
+
+
+Dentists
+Auto Dealerships
+Healthcare
+Hotel Booking
+Dispatch & Logistics
+Sports & Coaches
+Cryptocurrency
+Loans & Banking
+Community Management
+Delivery Service
+
+
+Pricing
+Solutions
+
+Group Texting
+Automated Text Messages
+Long Text Messages
+Online Phone Texting 
+
+Resources
+
+
+
+SMS messagingSend mass SMS text messages for alerts, support, sales, and notifications.
+MMS messagingUse videos or images to market your business via multimedia messaging.
+International MessagingTap into new markets and reach out to prospective leads across the globe.
+IntegrationsIntegrate Texting Base with all of your existing productivity and workflow apps.
+
+
+
+SMS marketing guideWith this comprehensive guide, learn everything you need to know about SMS marketing.
+BlogKeep up with the world of text marketing and our services on the Texting Base blog.
+TextingBase.orgYour texts with Texting Base make a real impact in children’s lives. Learn more.
+Company InfoGet to know the Texting Base team and what we’re all about and what we do everyday.
+
+
+
+
+
+
+
+
+
+
+Sign In
+Start Free
+
+
+
+
+
+
+
+
+
+SMS Marketing Simplified
+
+
+
+
+                    Search Blog 
+                    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Stop Scammers! 14 Examples of Spam Text Messages
+
+
+
+								Robert Smith
+							
+
+
+
+						Mar 09, 2023  						
+						
+
+			              	// 
+			                
+			                  TCPA Compliance
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Have you ever received a text message from yourself? If so, you’re not crazy – and you’re not alone. 
+
+Spam text messages – or phishing texts – are unsolicited messages meant to scam you into revealing personal data. These texts appear to be sent by a trusted organization, business or even a family member, so it can be tricky to know when you receive one. 
+Spam texts are typically computer-generated and sent to your phone via email or an instant messaging account. Sometimes, scammers even “spoof” your phone’s Caller ID to make it seem like a text is coming from a local or government-associated number. 
+These texts can look so real that they commonly trick mobile users into sharing personal information (like credit card information or Social Security numbers) or clicking on malware links. 
+Here are some common indicators of spam or phishing texts:
+
+It’s from an email address or untraceable phone number
+It includes suspicious links
+It contains obvious spelling errors
+It extends an offer that is too good to be true
+It requests personal information
+
+To protect yourself—and your finances—from the wrath of spam texts, it’s essential to know how to identify them. This blog will share 14 common examples of spam messages and provide some tips for dealing with text-based scams.
+14 Examples of Spam Messages
+Here are 14 common text message scams to look out for:
+
+Free Prizes, Gift Cards or Coupons
+Bank Account Verifications
+Texts from Government Agencies
+Order Deliveries
+Texts From Your Own Number
+Credit Card Offers
+Unexpected Job Offers
+Issues With Your Payment Information
+“We’ve Noticed Suspicious Activity”
+Family Emergencies
+Two-Factor Authentications (2FA)
+Texts From Your Boss
+Refunds and Overpayments
+Suspicious Group Texts
+
+
+
+1. Free Prizes, Gift Cards or Coupons
+Free prizes are quite uncommon. So if you get a text about free gifts, think twice before taking action!
+Example: Congratulations! You’ve won a $500 Amazon gift card. Claim it here [Link]. 
+ 
+
+2. Account Verifications 
+Banks rarely text their customers with important information or updates. Scammers frequently pose as banks to trick customers into revealing valuable information.
+Example: ACTION REQUIRED. Please verify your Bank of America account information to avoid a hold on your account. Click here to confirm: [Link]
+ 
+
+3. Texts from Government Agencies
+Like banks, government agencies like the Internal Revenue Service will not text you regarding important information. This is another common scam technique used to steal money.
+Example: You’ve been overcharged for your 2021 taxes. Get your IRS tax refund here: [Link]
+ 
+ 
+
+ 
+
+4. Order Deliveries
+If you receive a text regarding an order, double-check the confirmation number before following any suspicious links. Since online orders are common, it’s easy for scammers to convince mobile users that they have made a recent order that must be tracked. 
+Example: Get delivery updates on your USPS order [Number] here: [Link] 
+ 
+
+5. Texts From Your Own Number
+Getting a text from your own number is super weird. Spammers manipulate phone networks to get you to click on something that seems familiar and safe, but don’t fall for it! This fairly new scam will often impersonate your phone carrier to lend more legitimacy.
+Example: Thank you for paying last month’s bill. We’re rewarding our very best customers with a gift for their loyalty. Click here! [Link]
+ 
+
+6. Credit Card Offers
+Texts about low- or no-interest credit cards are a common way to get you to click on malware links.
+Example: Congratulations! Your credit score entitles you to a no-interest Visa credit card. Click here to claim: [Link]
+ 
+
+7. Unexpected Job Offers
+When you haven’t applied for a job, receiving a job offer can initially seem flattering. Employment-related scams lure you into clicking a link to learn more about a job offer or sometimes provide a phone number to call for more information. 
+Not only are texts like these (if they were legitimate) a violation of TCPA laws, employers and recruiters would never “roll the dice” and extend a job opportunity randomly.
+Example: We’ve received your resume and would love to set up an online interview. Click here [Link] or call us at [Phone Number] at your earliest convenience.
+ 
+
+8. Issues With Your Payment Information
+Requesting payment information details is another way scammers steal credit card information. Call your credit card company directly if you’re in doubt about a suspicious text.
+Example: There’s an issue with your payment information from your recent order [Order Number]. Take action now: [Link]
+ 
+
+ 
+
+9. “We’ve Noticed Suspicious Activity”
+A text about suspicious activity from a scammer seems hypocritical, right? Unfortunately, this common spam text message example targets many mobile users. To eradicate any suspicious activity, users frequently take action on text messages like these. 
+Example: We have detected suspicious activity on your Wells Fargo account. Log in at [Link] to update your account preferences and protect your information.
+ 
+
+10. Family Emergencies
+Scammers often use fake family emergencies to trick people into clicking on a scam text message. For example, they may claim that a family member has been involved in an accident, is in the hospital, or needs money immediately. 
+By creating a sense of urgency and tapping into people's emotions, scammers hope to exploit their targets' goodwill and compassion, prompting them to respond quickly without verifying the message's authenticity. 
+Example: Hi Grandpa, it’s me – I’ve been in a car accident, and my parents aren’t around. Can you please send me money so I can get home? You can wire funds to me here: [Link]
+ 
+
+11. Two-Factor Authentication (2FA)
+Two-factor authentication, or 2FA, is commonly used as a security step by banks and financial institutions as an extra security layer. Scammers may send a message claiming an issue with your 2FA settings and instruct you to click a link to resolve the issue. 
+Once you click the link, they may prompt you to enter your login credentials or other sensitive information, which the scammers use fraudulently. 
+Example: "Your 2FA settings are not up to date. To avoid account suspension, please click the following link to update your settings: [Link]."
+ 
+
+12. Texts From Your Boss
+Scammers may impersonate your boss or another company executive to get you to carry out a task, such as buying gift cards, transferring funds or providing sensitive information. However, the message is likely to be fraudulent, and any action taken could result in financial loss or data theft. 
+Example: "Hey, it's [Boss Name]. I'm in a meeting now and need your help with something urgent. Can you transfer $5,000 to this account ASAP? I'll explain everything later. Please keep this confidential."
+ 
+
+13. Refunds and Overpayments
+Who isn’t intrigued by the promise of free money? Scammers send texts claiming that you’re owed a refund due to an overpayment on an account. Unfortunately, clicking on a phishing link is the only way to get paid.
+Example: “We’re happy to inform you that you’re entitled to a refund for overpayment on your AMEX account. Click on this link [Link] below to claim your refund.”
+ 
+
+ 
+
+14. Suspicious Group Texts
+In recent years, there has been a significant rise in spam group texts, unsolicited text messages sent to a large group of people. A tip-off to spam group texts is that the other numbers in the group aren’t in your contacts list. These scams contain phishing scams, malware links, and other fraudulent offers.
+Example: Congratulations! You have all been selected to receive a free gift card worth $1000. Click on this link [Link] to claim your reward now. Limited time offer, so act fast! Don't miss out on this amazing opportunity.
+How to Block and Report Spam Text Messages
+Fed up with receiving unwanted spam text messages? Here’s how to block and report annoying or dangerous spam messages.
+ 
+How to Block Spam Text Messages
+ 
+On Your Phone
+Blocking spam text messages is a simple way to avoid receiving unwanted messages. 
+ 
+To block spam texts on an iPhone:Go to Settings > Messages > Message Filtering and turn on the "Filter Unknown Senders" option. This setting will move all messages from unknown senders to a separate list, where you can review them at your leisure. 
+You can also add specific phone numbers or contacts to your "Blocked Contacts" list by going to Settings > Phone > Blocked Contacts.
+ 
+To block spam texts on an Android:
+On Android, the steps may vary slightly depending on your device and version of Android. Still, generally, you can block spam messages by long-pressing on the message and selecting "Block number" or "Report as spam."
+You can also go to your messaging app's settings and look for options related to blocking and filtering messages. Additionally, many Android phones have built-in spam-blocking features, which you can access by going to Settings > Messages > Spam Protection or something similar.
+ 
+Through Your Phone Service Provider
+Check with your phone service provider about their solutions for flagging or blocking unwanted messages. There is always more than one way to stop spam texts on your phone!
+ 
+With Downloadable Apps
+Several apps downloadable for Apple and Android mobile phones detect and block spam text messages. These apps will do the work for you so that you don’t have to manually block each number that sends you a phishing text. While some apps require a paid subscription, many are free to use.
+Free apps we recommend that are downloadable for iPhone and Android users:
+
+Hiya Caller ID and Block 
+Mr. Number 
+Nomorobo
+
+How to Report Spam Text Messages
+Reporting spam text messages can help your carrier and messaging apps identify and block spam messages, reducing the number of unwanted messages you receive.
+
+Copy the message and send it to 7726 (SPAM).
+Report it on the messaging app you use.
+
+On iPhone: If you receive a spam text message on your iPhone, tap and hold on the message and select "Report Junk" from the pop-up menu.
+On Android: If you receive a spam text message on your Android phone, long-press on the message and select "Report Spam" or "Report Junk." This action will notify your messaging app that the message is unwanted.
+
+Report it to the Federal Trade Commission at ReportFraud.ftc.gov.
+
+Don’t Appear Spammy With Texting Base
+Mobile users are increasingly aware of spam text messages. If you run a business, you must ensure that your customers recognize your SMS marketing campaigns as professional and legitimate before they delete or block your number.
+Texting Base offers streamlined, easy-to-use SMS solutions that you (and your customers) can trust. Find out just how much SMS marketing can do for your business by starting your free trial of Texting Base today!
+
+
+
+
+
+
+
+
+
+
+
+
+
+Read This Next...
+
+
+
+
+
+
+
+Mastering TCPA for SMS: A Complete Compliance Checklist
+
+
+Sep 20, 2023
+
+                                  //  TCPA Compliance
+
+
+
+
+
+
+
+
+
+
+The 10DLC Registration Shift & What It Means for Your Business
+
+
+May 31, 2023
+
+                                  //  TCPA Compliance
+
+
+
+
+
+
+
+
+
+
+Political Campaign Text Messaging: Practicing Compliance
+
+
+Nov 29, 2022
+
+                                  //  TCPA Compliance
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+				GET STARTED TEXTING TODAY
+			
+
+Start free
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Solutions
+
+Group texting
+Automated texting
+Long text massages
+Online phone texting
+
+Products
+
+SMS messaging
+MMS messaging
+International messaging
+Texting Base features
+Industries
+App integrations
+
+Resources
+
+SMS marketing guide
+SMS marketing help center
+Patent information
+Sitemap
+SMS pricing
+
+Texting Base
+
+Contact us
+Privacy policy
+Terms of service
+Anti-spam policy
+About Texting Base
+TextingBase.org
+Blog
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+							© Copyright 2024, Texting Base
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Skip to content
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Features
+Industries
+
+
+
+Nonprofits
+Hotels
+Restaurants & Bars
+Spas & Salons
+Retail Stores
+Real Estate
+Insurance
+Political
+Travel Agency
+Fundraising
+
+
+
+Churches
+Radio Stations
+Gyms & Fitness
+Pizza
+School SMS
+College & University
+Finance
+eCommerce
+Doctors
+Conference & Events
+
+
+
+Dentists
+Auto Dealerships
+Healthcare
+Hotel Booking
+Dispatch & Logistics
+Sports & Coaches
+Cryptocurrency
+Loans & Banking
+Community Management
+Delivery Service
+
+
+Pricing
+Solutions
+
+Group Texting
+Automated Text Messages
+Long Text Messages
+Online Phone Texting 
+
+Resources
+
+
+
+SMS messagingSend mass SMS text messages for alerts, support, sales, and notifications.
+MMS messagingUse videos or images to market your business via multimedia messaging.
+International MessagingTap into new markets and reach out to prospective leads across the globe.
+IntegrationsIntegrate Texting Base with all of your existing productivity and workflow apps.
+
+
+
+SMS marketing guideWith this comprehensive guide, learn everything you need to know about SMS marketing.
+BlogKeep up with the world of text marketing and our services on the Texting Base blog.
+TextingBase.orgYour texts with Texting Base make a real impact in children’s lives. Learn more.
+Company InfoGet to know the Texting Base team and what we’re all about and what we do everyday.
+
+
+
+
+
+
+
+
+
+
+Sign In
+Start Free
+
+
+
+
+
+
+
+
+
+SMS Marketing Simplified
+
+
+
+
+                    Search Blog 
+                    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Features
+Industries
+
+
+
+Nonprofits
+Hotels
+Restaurants & Bars
+Spas & Salons
+Retail Stores
+Real Estate
+Insurance
+Political
+Travel Agency
+Fundraising
+
+
+
+Churches
+Radio Stations
+Gyms & Fitness
+Pizza
+School SMS
+College & University
+Finance
+eCommerce
+Doctors
+Conference & Events
+
+
+
+Dentists
+Auto Dealerships
+Healthcare
+Hotel Booking
+Dispatch & Logistics
+Sports & Coaches
+Cryptocurrency
+Loans & Banking
+Community Management
+Delivery Service
+
+
+Pricing
+Solutions
+
+Group Texting
+Automated Text Messages
+Long Text Messages
+Online Phone Texting 
+
+Resources
+
+
+
+SMS messagingSend mass SMS text messages for alerts, support, sales, and notifications.
+MMS messagingUse videos or images to market your business via multimedia messaging.
+International MessagingTap into new markets and reach out to prospective leads across the globe.
+IntegrationsIntegrate Texting Base with all of your existing productivity and workflow apps.
+
+
+
+SMS marketing guideWith this comprehensive guide, learn everything you need to know about SMS marketing.
+BlogKeep up with the world of text marketing and our services on the Texting Base blog.
+TextingBase.orgYour texts with Texting Base make a real impact in children’s lives. Learn more.
+Company InfoGet to know the Texting Base team and what we’re all about and what we do everyday.
+
+
+
+
+
+
+
+
+
+
+Sign In
+Start Free
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Features
+Industries
+
+
+
+Nonprofits
+Hotels
+Restaurants & Bars
+Spas & Salons
+Retail Stores
+Real Estate
+Insurance
+Political
+Travel Agency
+Fundraising
+
+
+
+Churches
+Radio Stations
+Gyms & Fitness
+Pizza
+School SMS
+College & University
+Finance
+eCommerce
+Doctors
+Conference & Events
+
+
+
+Dentists
+Auto Dealerships
+Healthcare
+Hotel Booking
+Dispatch & Logistics
+Sports & Coaches
+Cryptocurrency
+Loans & Banking
+Community Management
+Delivery Service
+
+
+Pricing
+Solutions
+
+Group Texting
+Automated Text Messages
+Long Text Messages
+Online Phone Texting 
+
+Resources
+
+
+
+SMS messagingSend mass SMS text messages for alerts, support, sales, and notifications.
+MMS messagingUse videos or images to market your business via multimedia messaging.
+International MessagingTap into new markets and reach out to prospective leads across the globe.
+IntegrationsIntegrate Texting Base with all of your existing productivity and workflow apps.
+
+
+
+SMS marketing guideWith this comprehensive guide, learn everything you need to know about SMS marketing.
+BlogKeep up with the world of text marketing and our services on the Texting Base blog.
+TextingBase.orgYour texts with Texting Base make a real impact in children’s lives. Learn more.
+Company InfoGet to know the Texting Base team and what we’re all about and what we do everyday.
+
+
+
+
+
+
+
+
+
+
+
+
+
+Features
+Industries
+
+
+
+Nonprofits
+Hotels
+Restaurants & Bars
+Spas & Salons
+Retail Stores
+Real Estate
+Insurance
+Political
+Travel Agency
+Fundraising
+
+
+
+Churches
+Radio Stations
+Gyms & Fitness
+Pizza
+School SMS
+College & University
+Finance
+eCommerce
+Doctors
+Conference & Events
+
+
+
+Dentists
+Auto Dealerships
+Healthcare
+Hotel Booking
+Dispatch & Logistics
+Sports & Coaches
+Cryptocurrency
+Loans & Banking
+Community Management
+Delivery Service
+
+
+Pricing
+Solutions
+
+Group Texting
+Automated Text Messages
+Long Text Messages
+Online Phone Texting 
+
+Resources
+
+
+
+SMS messagingSend mass SMS text messages for alerts, support, sales, and notifications.
+MMS messagingUse videos or images to market your business via multimedia messaging.
+International MessagingTap into new markets and reach out to prospective leads across the globe.
+IntegrationsIntegrate Texting Base with all of your existing productivity and workflow apps.
+
+
+
+SMS marketing guideWith this comprehensive guide, learn everything you need to know about SMS marketing.
+BlogKeep up with the world of text marketing and our services on the Texting Base blog.
+TextingBase.orgYour texts with Texting Base make a real impact in children’s lives. Learn more.
+Company InfoGet to know the Texting Base team and what we’re all about and what we do everyday.
+
+
+
+
+
+
+
+
+
+
+
+Features
+Industries
+
+
+
+Nonprofits
+Hotels
+Restaurants & Bars
+Spas & Salons
+Retail Stores
+Real Estate
+Insurance
+Political
+Travel Agency
+Fundraising
+
+
+
+Churches
+Radio Stations
+Gyms & Fitness
+Pizza
+School SMS
+College & University
+Finance
+eCommerce
+Doctors
+Conference & Events
+
+
+
+Dentists
+Auto Dealerships
+Healthcare
+Hotel Booking
+Dispatch & Logistics
+Sports & Coaches
+Cryptocurrency
+Loans & Banking
+Community Management
+Delivery Service
+
+
+Pricing
+Solutions
+
+Group Texting
+Automated Text Messages
+Long Text Messages
+Online Phone Texting 
+
+Resources
+
+
+
+SMS messagingSend mass SMS text messages for alerts, support, sales, and notifications.
+MMS messagingUse videos or images to market your business via multimedia messaging.
+International MessagingTap into new markets and reach out to prospective leads across the globe.
+IntegrationsIntegrate Texting Base with all of your existing productivity and workflow apps.
+
+
+
+SMS marketing guideWith this comprehensive guide, learn everything you need to know about SMS marketing.
+BlogKeep up with the world of text marketing and our services on the Texting Base blog.
+TextingBase.orgYour texts with Texting Base make a real impact in children’s lives. Learn more.
+Company InfoGet to know the Texting Base team and what we’re all about and what we do everyday.
+
+
+
+
+
+
+
+
+
+Features
+Industries
+
+
+
+Nonprofits
+Hotels
+Restaurants & Bars
+Spas & Salons
+Retail Stores
+Real Estate
+Insurance
+Political
+Travel Agency
+Fundraising
+
+
+
+Churches
+Radio Stations
+Gyms & Fitness
+Pizza
+School SMS
+College & University
+Finance
+eCommerce
+Doctors
+Conference & Events
+
+
+
+Dentists
+Auto Dealerships
+Healthcare
+Hotel Booking
+Dispatch & Logistics
+Sports & Coaches
+Cryptocurrency
+Loans & Banking
+Community Management
+Delivery Service
+
+
+Pricing
+Solutions
+
+Group Texting
+Automated Text Messages
+Long Text Messages
+Online Phone Texting 
+
+Resources
+
+
+
+SMS messagingSend mass SMS text messages for alerts, support, sales, and notifications.
+MMS messagingUse videos or images to market your business via multimedia messaging.
+International MessagingTap into new markets and reach out to prospective leads across the globe.
+IntegrationsIntegrate Texting Base with all of your existing productivity and workflow apps.
+
+
+
+SMS marketing guideWith this comprehensive guide, learn everything you need to know about SMS marketing.
+BlogKeep up with the world of text marketing and our services on the Texting Base blog.
+TextingBase.orgYour texts with Texting Base make a real impact in children’s lives. Learn more.
+Company InfoGet to know the Texting Base team and what we’re all about and what we do everyday.
+
+
+
+
+
+
+
+Features
+Industries
+
+
+
+Nonprofits
+Hotels
+Restaurants & Bars
+Spas & Salons
+Retail Stores
+Real Estate
+Insurance
+Political
+Travel Agency
+Fundraising
+
+
+
+Churches
+Radio Stations
+Gyms & Fitness
+Pizza
+School SMS
+College & University
+Finance
+eCommerce
+Doctors
+Conference & Events
+
+
+
+Dentists
+Auto Dealerships
+Healthcare
+Hotel Booking
+Dispatch & Logistics
+Sports & Coaches
+Cryptocurrency
+Loans & Banking
+Community Management
+Delivery Service
+
+
+Pricing
+Solutions
+
+Group Texting
+Automated Text Messages
+Long Text Messages
+Online Phone Texting 
+
+Resources
+
+
+
+SMS messagingSend mass SMS text messages for alerts, support, sales, and notifications.
+MMS messagingUse videos or images to market your business via multimedia messaging.
+International MessagingTap into new markets and reach out to prospective leads across the globe.
+IntegrationsIntegrate Texting Base with all of your existing productivity and workflow apps.
+
+
+
+SMS marketing guideWith this comprehensive guide, learn everything you need to know about SMS marketing.
+BlogKeep up with the world of text marketing and our services on the Texting Base blog.
+TextingBase.orgYour texts with Texting Base make a real impact in children’s lives. Learn more.
+Company InfoGet to know the Texting Base team and what we’re all about and what we do everyday.
+
+
+
+
+
+
+Sign In
+Start Free
+
+
+
+
+Sign In
+Start Free
+
+
+
+
+
+SMS Marketing Simplified
+
+
+
+
+                    Search Blog 
+                    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+SMS Marketing Simplified
+
+
+
+
+                    Search Blog 
+                    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+SMS Marketing Simplified
+
+
+
+
+                    Search Blog 
+                    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+SMS Marketing Simplified
+
+
+
+
+                    Search Blog 
+                    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    Search Blog 
+                    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Stop Scammers! 14 Examples of Spam Text Messages
+
+
+
+								Robert Smith
+							
+
+
+
+						Mar 09, 2023  						
+						
+
+			              	// 
+			                
+			                  TCPA Compliance
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Have you ever received a text message from yourself? If so, you’re not crazy – and you’re not alone. 
+
+Spam text messages – or phishing texts – are unsolicited messages meant to scam you into revealing personal data. These texts appear to be sent by a trusted organization, business or even a family member, so it can be tricky to know when you receive one. 
+Spam texts are typically computer-generated and sent to your phone via email or an instant messaging account. Sometimes, scammers even “spoof” your phone’s Caller ID to make it seem like a text is coming from a local or government-associated number. 
+These texts can look so real that they commonly trick mobile users into sharing personal information (like credit card information or Social Security numbers) or clicking on malware links. 
+Here are some common indicators of spam or phishing texts:
+
+It’s from an email address or untraceable phone number
+It includes suspicious links
+It contains obvious spelling errors
+It extends an offer that is too good to be true
+It requests personal information
+
+To protect yourself—and your finances—from the wrath of spam texts, it’s essential to know how to identify them. This blog will share 14 common examples of spam messages and provide some tips for dealing with text-based scams.
+14 Examples of Spam Messages
+Here are 14 common text message scams to look out for:
+
+Free Prizes, Gift Cards or Coupons
+Bank Account Verifications
+Texts from Government Agencies
+Order Deliveries
+Texts From Your Own Number
+Credit Card Offers
+Unexpected Job Offers
+Issues With Your Payment Information
+“We’ve Noticed Suspicious Activity”
+Family Emergencies
+Two-Factor Authentications (2FA)
+Texts From Your Boss
+Refunds and Overpayments
+Suspicious Group Texts
+
+
+
+1. Free Prizes, Gift Cards or Coupons
+Free prizes are quite uncommon. So if you get a text about free gifts, think twice before taking action!
+Example: Congratulations! You’ve won a $500 Amazon gift card. Claim it here [Link]. 
+ 
+
+2. Account Verifications 
+Banks rarely text their customers with important information or updates. Scammers frequently pose as banks to trick customers into revealing valuable information.
+Example: ACTION REQUIRED. Please verify your Bank of America account information to avoid a hold on your account. Click here to confirm: [Link]
+ 
+
+3. Texts from Government Agencies
+Like banks, government agencies like the Internal Revenue Service will not text you regarding important information. This is another common scam technique used to steal money.
+Example: You’ve been overcharged for your 2021 taxes. Get your IRS tax refund here: [Link]
+ 
+ 
+
+ 
+
+4. Order Deliveries
+If you receive a text regarding an order, double-check the confirmation number before following any suspicious links. Since online orders are common, it’s easy for scammers to convince mobile users that they have made a recent order that must be tracked. 
+Example: Get delivery updates on your USPS order [Number] here: [Link] 
+ 
+
+5. Texts From Your Own Number
+Getting a text from your own number is super weird. Spammers manipulate phone networks to get you to click on something that seems familiar and safe, but don’t fall for it! This fairly new scam will often impersonate your phone carrier to lend more legitimacy.
+Example: Thank you for paying last month’s bill. We’re rewarding our very best customers with a gift for their loyalty. Click here! [Link]
+ 
+
+6. Credit Card Offers
+Texts about low- or no-interest credit cards are a common way to get you to click on malware links.
+Example: Congratulations! Your credit score entitles you to a no-interest Visa credit card. Click here to claim: [Link]
+ 
+
+7. Unexpected Job Offers
+When you haven’t applied for a job, receiving a job offer can initially seem flattering. Employment-related scams lure you into clicking a link to learn more about a job offer or sometimes provide a phone number to call for more information. 
+Not only are texts like these (if they were legitimate) a violation of TCPA laws, employers and recruiters would never “roll the dice” and extend a job opportunity randomly.
+Example: We’ve received your resume and would love to set up an online interview. Click here [Link] or call us at [Phone Number] at your earliest convenience.
+ 
+
+8. Issues With Your Payment Information
+Requesting payment information details is another way scammers steal credit card information. Call your credit card company directly if you’re in doubt about a suspicious text.
+Example: There’s an issue with your payment information from your recent order [Order Number]. Take action now: [Link]
+ 
+
+ 
+
+9. “We’ve Noticed Suspicious Activity”
+A text about suspicious activity from a scammer seems hypocritical, right? Unfortunately, this common spam text message example targets many mobile users. To eradicate any suspicious activity, users frequently take action on text messages like these. 
+Example: We have detected suspicious activity on your Wells Fargo account. Log in at [Link] to update your account preferences and protect your information.
+ 
+
+10. Family Emergencies
+Scammers often use fake family emergencies to trick people into clicking on a scam text message. For example, they may claim that a family member has been involved in an accident, is in the hospital, or needs money immediately. 
+By creating a sense of urgency and tapping into people's emotions, scammers hope to exploit their targets' goodwill and compassion, prompting them to respond quickly without verifying the message's authenticity. 
+Example: Hi Grandpa, it’s me – I’ve been in a car accident, and my parents aren’t around. Can you please send me money so I can get home? You can wire funds to me here: [Link]
+ 
+
+11. Two-Factor Authentication (2FA)
+Two-factor authentication, or 2FA, is commonly used as a security step by banks and financial institutions as an extra security layer. Scammers may send a message claiming an issue with your 2FA settings and instruct you to click a link to resolve the issue. 
+Once you click the link, they may prompt you to enter your login credentials or other sensitive information, which the scammers use fraudulently. 
+Example: "Your 2FA settings are not up to date. To avoid account suspension, please click the following link to update your settings: [Link]."
+ 
+
+12. Texts From Your Boss
+Scammers may impersonate your boss or another company executive to get you to carry out a task, such as buying gift cards, transferring funds or providing sensitive information. However, the message is likely to be fraudulent, and any action taken could result in financial loss or data theft. 
+Example: "Hey, it's [Boss Name]. I'm in a meeting now and need your help with something urgent. Can you transfer $5,000 to this account ASAP? I'll explain everything later. Please keep this confidential."
+ 
+
+13. Refunds and Overpayments
+Who isn’t intrigued by the promise of free money? Scammers send texts claiming that you’re owed a refund due to an overpayment on an account. Unfortunately, clicking on a phishing link is the only way to get paid.
+Example: “We’re happy to inform you that you’re entitled to a refund for overpayment on your AMEX account. Click on this link [Link] below to claim your refund.”
+ 
+
+ 
+
+14. Suspicious Group Texts
+In recent years, there has been a significant rise in spam group texts, unsolicited text messages sent to a large group of people. A tip-off to spam group texts is that the other numbers in the group aren’t in your contacts list. These scams contain phishing scams, malware links, and other fraudulent offers.
+Example: Congratulations! You have all been selected to receive a free gift card worth $1000. Click on this link [Link] to claim your reward now. Limited time offer, so act fast! Don't miss out on this amazing opportunity.
+How to Block and Report Spam Text Messages
+Fed up with receiving unwanted spam text messages? Here’s how to block and report annoying or dangerous spam messages.
+ 
+How to Block Spam Text Messages
+ 
+On Your Phone
+Blocking spam text messages is a simple way to avoid receiving unwanted messages. 
+ 
+To block spam texts on an iPhone:Go to Settings > Messages > Message Filtering and turn on the "Filter Unknown Senders" option. This setting will move all messages from unknown senders to a separate list, where you can review them at your leisure. 
+You can also add specific phone numbers or contacts to your "Blocked Contacts" list by going to Settings > Phone > Blocked Contacts.
+ 
+To block spam texts on an Android:
+On Android, the steps may vary slightly depending on your device and version of Android. Still, generally, you can block spam messages by long-pressing on the message and selecting "Block number" or "Report as spam."
+You can also go to your messaging app's settings and look for options related to blocking and filtering messages. Additionally, many Android phones have built-in spam-blocking features, which you can access by going to Settings > Messages > Spam Protection or something similar.
+ 
+Through Your Phone Service Provider
+Check with your phone service provider about their solutions for flagging or blocking unwanted messages. There is always more than one way to stop spam texts on your phone!
+ 
+With Downloadable Apps
+Several apps downloadable for Apple and Android mobile phones detect and block spam text messages. These apps will do the work for you so that you don’t have to manually block each number that sends you a phishing text. While some apps require a paid subscription, many are free to use.
+Free apps we recommend that are downloadable for iPhone and Android users:
+
+Hiya Caller ID and Block 
+Mr. Number 
+Nomorobo
+
+How to Report Spam Text Messages
+Reporting spam text messages can help your carrier and messaging apps identify and block spam messages, reducing the number of unwanted messages you receive.
+
+Copy the message and send it to 7726 (SPAM).
+Report it on the messaging app you use.
+
+On iPhone: If you receive a spam text message on your iPhone, tap and hold on the message and select "Report Junk" from the pop-up menu.
+On Android: If you receive a spam text message on your Android phone, long-press on the message and select "Report Spam" or "Report Junk." This action will notify your messaging app that the message is unwanted.
+
+Report it to the Federal Trade Commission at ReportFraud.ftc.gov.
+
+Don’t Appear Spammy With Texting Base
+Mobile users are increasingly aware of spam text messages. If you run a business, you must ensure that your customers recognize your SMS marketing campaigns as professional and legitimate before they delete or block your number.
+Texting Base offers streamlined, easy-to-use SMS solutions that you (and your customers) can trust. Find out just how much SMS marketing can do for your business by starting your free trial of Texting Base today!
+
+
+
+
+
+
+
+
+
+
+
+
+
+Read This Next...
+
+
+
+
+
+
+
+Mastering TCPA for SMS: A Complete Compliance Checklist
+
+
+Sep 20, 2023
+
+                                  //  TCPA Compliance
+
+
+
+
+
+
+
+
+
+
+The 10DLC Registration Shift & What It Means for Your Business
+
+
+May 31, 2023
+
+                                  //  TCPA Compliance
+
+
+
+
+
+
+
+
+
+
+Political Campaign Text Messaging: Practicing Compliance
+
+
+Nov 29, 2022
+
+                                  //  TCPA Compliance
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+				GET STARTED TEXTING TODAY
+			
+
+Start free
+
+
+
+
+
+
+
+
+
+
+
+Stop Scammers! 14 Examples of Spam Text Messages
+
+
+
+								Robert Smith
+							
+
+
+
+						Mar 09, 2023  						
+						
+
+			              	// 
+			                
+			                  TCPA Compliance
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Have you ever received a text message from yourself? If so, you’re not crazy – and you’re not alone. 
+
+Spam text messages – or phishing texts – are unsolicited messages meant to scam you into revealing personal data. These texts appear to be sent by a trusted organization, business or even a family member, so it can be tricky to know when you receive one. 
+Spam texts are typically computer-generated and sent to your phone via email or an instant messaging account. Sometimes, scammers even “spoof” your phone’s Caller ID to make it seem like a text is coming from a local or government-associated number. 
+These texts can look so real that they commonly trick mobile users into sharing personal information (like credit card information or Social Security numbers) or clicking on malware links. 
+Here are some common indicators of spam or phishing texts:
+
+It’s from an email address or untraceable phone number
+It includes suspicious links
+It contains obvious spelling errors
+It extends an offer that is too good to be true
+It requests personal information
+
+To protect yourself—and your finances—from the wrath of spam texts, it’s essential to know how to identify them. This blog will share 14 common examples of spam messages and provide some tips for dealing with text-based scams.
+14 Examples of Spam Messages
+Here are 14 common text message scams to look out for:
+
+Free Prizes, Gift Cards or Coupons
+Bank Account Verifications
+Texts from Government Agencies
+Order Deliveries
+Texts From Your Own Number
+Credit Card Offers
+Unexpected Job Offers
+Issues With Your Payment Information
+“We’ve Noticed Suspicious Activity”
+Family Emergencies
+Two-Factor Authentications (2FA)
+Texts From Your Boss
+Refunds and Overpayments
+Suspicious Group Texts
+
+
+
+1. Free Prizes, Gift Cards or Coupons
+Free prizes are quite uncommon. So if you get a text about free gifts, think twice before taking action!
+Example: Congratulations! You’ve won a $500 Amazon gift card. Claim it here [Link]. 
+ 
+
+2. Account Verifications 
+Banks rarely text their customers with important information or updates. Scammers frequently pose as banks to trick customers into revealing valuable information.
+Example: ACTION REQUIRED. Please verify your Bank of America account information to avoid a hold on your account. Click here to confirm: [Link]
+ 
+
+3. Texts from Government Agencies
+Like banks, government agencies like the Internal Revenue Service will not text you regarding important information. This is another common scam technique used to steal money.
+Example: You’ve been overcharged for your 2021 taxes. Get your IRS tax refund here: [Link]
+ 
+ 
+
+ 
+
+4. Order Deliveries
+If you receive a text regarding an order, double-check the confirmation number before following any suspicious links. Since online orders are common, it’s easy for scammers to convince mobile users that they have made a recent order that must be tracked. 
+Example: Get delivery updates on your USPS order [Number] here: [Link] 
+ 
+
+5. Texts From Your Own Number
+Getting a text from your own number is super weird. Spammers manipulate phone networks to get you to click on something that seems familiar and safe, but don’t fall for it! This fairly new scam will often impersonate your phone carrier to lend more legitimacy.
+Example: Thank you for paying last month’s bill. We’re rewarding our very best customers with a gift for their loyalty. Click here! [Link]
+ 
+
+6. Credit Card Offers
+Texts about low- or no-interest credit cards are a common way to get you to click on malware links.
+Example: Congratulations! Your credit score entitles you to a no-interest Visa credit card. Click here to claim: [Link]
+ 
+
+7. Unexpected Job Offers
+When you haven’t applied for a job, receiving a job offer can initially seem flattering. Employment-related scams lure you into clicking a link to learn more about a job offer or sometimes provide a phone number to call for more information. 
+Not only are texts like these (if they were legitimate) a violation of TCPA laws, employers and recruiters would never “roll the dice” and extend a job opportunity randomly.
+Example: We’ve received your resume and would love to set up an online interview. Click here [Link] or call us at [Phone Number] at your earliest convenience.
+ 
+
+8. Issues With Your Payment Information
+Requesting payment information details is another way scammers steal credit card information. Call your credit card company directly if you’re in doubt about a suspicious text.
+Example: There’s an issue with your payment information from your recent order [Order Number]. Take action now: [Link]
+ 
+
+ 
+
+9. “We’ve Noticed Suspicious Activity”
+A text about suspicious activity from a scammer seems hypocritical, right? Unfortunately, this common spam text message example targets many mobile users. To eradicate any suspicious activity, users frequently take action on text messages like these. 
+Example: We have detected suspicious activity on your Wells Fargo account. Log in at [Link] to update your account preferences and protect your information.
+ 
+
+10. Family Emergencies
+Scammers often use fake family emergencies to trick people into clicking on a scam text message. For example, they may claim that a family member has been involved in an accident, is in the hospital, or needs money immediately. 
+By creating a sense of urgency and tapping into people's emotions, scammers hope to exploit their targets' goodwill and compassion, prompting them to respond quickly without verifying the message's authenticity. 
+Example: Hi Grandpa, it’s me – I’ve been in a car accident, and my parents aren’t around. Can you please send me money so I can get home? You can wire funds to me here: [Link]
+ 
+
+11. Two-Factor Authentication (2FA)
+Two-factor authentication, or 2FA, is commonly used as a security step by banks and financial institutions as an extra security layer. Scammers may send a message claiming an issue with your 2FA settings and instruct you to click a link to resolve the issue. 
+Once you click the link, they may prompt you to enter your login credentials or other sensitive information, which the scammers use fraudulently. 
+Example: "Your 2FA settings are not up to date. To avoid account suspension, please click the following link to update your settings: [Link]."
+ 
+
+12. Texts From Your Boss
+Scammers may impersonate your boss or another company executive to get you to carry out a task, such as buying gift cards, transferring funds or providing sensitive information. However, the message is likely to be fraudulent, and any action taken could result in financial loss or data theft. 
+Example: "Hey, it's [Boss Name]. I'm in a meeting now and need your help with something urgent. Can you transfer $5,000 to this account ASAP? I'll explain everything later. Please keep this confidential."
+ 
+
+13. Refunds and Overpayments
+Who isn’t intrigued by the promise of free money? Scammers send texts claiming that you’re owed a refund due to an overpayment on an account. Unfortunately, clicking on a phishing link is the only way to get paid.
+Example: “We’re happy to inform you that you’re entitled to a refund for overpayment on your AMEX account. Click on this link [Link] below to claim your refund.”
+ 
+
+ 
+
+14. Suspicious Group Texts
+In recent years, there has been a significant rise in spam group texts, unsolicited text messages sent to a large group of people. A tip-off to spam group texts is that the other numbers in the group aren’t in your contacts list. These scams contain phishing scams, malware links, and other fraudulent offers.
+Example: Congratulations! You have all been selected to receive a free gift card worth $1000. Click on this link [Link] to claim your reward now. Limited time offer, so act fast! Don't miss out on this amazing opportunity.
+How to Block and Report Spam Text Messages
+Fed up with receiving unwanted spam text messages? Here’s how to block and report annoying or dangerous spam messages.
+ 
+How to Block Spam Text Messages
+ 
+On Your Phone
+Blocking spam text messages is a simple way to avoid receiving unwanted messages. 
+ 
+To block spam texts on an iPhone:Go to Settings > Messages > Message Filtering and turn on the "Filter Unknown Senders" option. This setting will move all messages from unknown senders to a separate list, where you can review them at your leisure. 
+You can also add specific phone numbers or contacts to your "Blocked Contacts" list by going to Settings > Phone > Blocked Contacts.
+ 
+To block spam texts on an Android:
+On Android, the steps may vary slightly depending on your device and version of Android. Still, generally, you can block spam messages by long-pressing on the message and selecting "Block number" or "Report as spam."
+You can also go to your messaging app's settings and look for options related to blocking and filtering messages. Additionally, many Android phones have built-in spam-blocking features, which you can access by going to Settings > Messages > Spam Protection or something similar.
+ 
+Through Your Phone Service Provider
+Check with your phone service provider about their solutions for flagging or blocking unwanted messages. There is always more than one way to stop spam texts on your phone!
+ 
+With Downloadable Apps
+Several apps downloadable for Apple and Android mobile phones detect and block spam text messages. These apps will do the work for you so that you don’t have to manually block each number that sends you a phishing text. While some apps require a paid subscription, many are free to use.
+Free apps we recommend that are downloadable for iPhone and Android users:
+
+Hiya Caller ID and Block 
+Mr. Number 
+Nomorobo
+
+How to Report Spam Text Messages
+Reporting spam text messages can help your carrier and messaging apps identify and block spam messages, reducing the number of unwanted messages you receive.
+
+Copy the message and send it to 7726 (SPAM).
+Report it on the messaging app you use.
+
+On iPhone: If you receive a spam text message on your iPhone, tap and hold on the message and select "Report Junk" from the pop-up menu.
+On Android: If you receive a spam text message on your Android phone, long-press on the message and select "Report Spam" or "Report Junk." This action will notify your messaging app that the message is unwanted.
+
+Report it to the Federal Trade Commission at ReportFraud.ftc.gov.
+
+Don’t Appear Spammy With Texting Base
+Mobile users are increasingly aware of spam text messages. If you run a business, you must ensure that your customers recognize your SMS marketing campaigns as professional and legitimate before they delete or block your number.
+Texting Base offers streamlined, easy-to-use SMS solutions that you (and your customers) can trust. Find out just how much SMS marketing can do for your business by starting your free trial of Texting Base today!
+
+
+
+
+
+
+
+
+
+
+
+
+
+Read This Next...
+
+
+
+
+
+
+
+Mastering TCPA for SMS: A Complete Compliance Checklist
+
+
+Sep 20, 2023
+
+                                  //  TCPA Compliance
+
+
+
+
+
+
+
+
+
+
+The 10DLC Registration Shift & What It Means for Your Business
+
+
+May 31, 2023
+
+                                  //  TCPA Compliance
+
+
+
+
+
+
+
+
+
+
+Political Campaign Text Messaging: Practicing Compliance
+
+
+Nov 29, 2022
+
+                                  //  TCPA Compliance
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+				GET STARTED TEXTING TODAY
+			
+
+Start free
+
+
+
+
+
+
+
+
+
+Stop Scammers! 14 Examples of Spam Text Messages
+
+
+
+								Robert Smith
+							
+
+
+
+						Mar 09, 2023  						
+						
+
+			              	// 
+			                
+			                  TCPA Compliance
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Have you ever received a text message from yourself? If so, you’re not crazy – and you’re not alone. 
+
+Spam text messages – or phishing texts – are unsolicited messages meant to scam you into revealing personal data. These texts appear to be sent by a trusted organization, business or even a family member, so it can be tricky to know when you receive one. 
+Spam texts are typically computer-generated and sent to your phone via email or an instant messaging account. Sometimes, scammers even “spoof” your phone’s Caller ID to make it seem like a text is coming from a local or government-associated number. 
+These texts can look so real that they commonly trick mobile users into sharing personal information (like credit card information or Social Security numbers) or clicking on malware links. 
+Here are some common indicators of spam or phishing texts:
+
+It’s from an email address or untraceable phone number
+It includes suspicious links
+It contains obvious spelling errors
+It extends an offer that is too good to be true
+It requests personal information
+
+To protect yourself—and your finances—from the wrath of spam texts, it’s essential to know how to identify them. This blog will share 14 common examples of spam messages and provide some tips for dealing with text-based scams.
+14 Examples of Spam Messages
+Here are 14 common text message scams to look out for:
+
+Free Prizes, Gift Cards or Coupons
+Bank Account Verifications
+Texts from Government Agencies
+Order Deliveries
+Texts From Your Own Number
+Credit Card Offers
+Unexpected Job Offers
+Issues With Your Payment Information
+“We’ve Noticed Suspicious Activity”
+Family Emergencies
+Two-Factor Authentications (2FA)
+Texts From Your Boss
+Refunds and Overpayments
+Suspicious Group Texts
+
+
+
+1. Free Prizes, Gift Cards or Coupons
+Free prizes are quite uncommon. So if you get a text about free gifts, think twice before taking action!
+Example: Congratulations! You’ve won a $500 Amazon gift card. Claim it here [Link]. 
+ 
+
+2. Account Verifications 
+Banks rarely text their customers with important information or updates. Scammers frequently pose as banks to trick customers into revealing valuable information.
+Example: ACTION REQUIRED. Please verify your Bank of America account information to avoid a hold on your account. Click here to confirm: [Link]
+ 
+
+3. Texts from Government Agencies
+Like banks, government agencies like the Internal Revenue Service will not text you regarding important information. This is another common scam technique used to steal money.
+Example: You’ve been overcharged for your 2021 taxes. Get your IRS tax refund here: [Link]
+ 
+ 
+
+ 
+
+4. Order Deliveries
+If you receive a text regarding an order, double-check the confirmation number before following any suspicious links. Since online orders are common, it’s easy for scammers to convince mobile users that they have made a recent order that must be tracked. 
+Example: Get delivery updates on your USPS order [Number] here: [Link] 
+ 
+
+5. Texts From Your Own Number
+Getting a text from your own number is super weird. Spammers manipulate phone networks to get you to click on something that seems familiar and safe, but don’t fall for it! This fairly new scam will often impersonate your phone carrier to lend more legitimacy.
+Example: Thank you for paying last month’s bill. We’re rewarding our very best customers with a gift for their loyalty. Click here! [Link]
+ 
+
+6. Credit Card Offers
+Texts about low- or no-interest credit cards are a common way to get you to click on malware links.
+Example: Congratulations! Your credit score entitles you to a no-interest Visa credit card. Click here to claim: [Link]
+ 
+
+7. Unexpected Job Offers
+When you haven’t applied for a job, receiving a job offer can initially seem flattering. Employment-related scams lure you into clicking a link to learn more about a job offer or sometimes provide a phone number to call for more information. 
+Not only are texts like these (if they were legitimate) a violation of TCPA laws, employers and recruiters would never “roll the dice” and extend a job opportunity randomly.
+Example: We’ve received your resume and would love to set up an online interview. Click here [Link] or call us at [Phone Number] at your earliest convenience.
+ 
+
+8. Issues With Your Payment Information
+Requesting payment information details is another way scammers steal credit card information. Call your credit card company directly if you’re in doubt about a suspicious text.
+Example: There’s an issue with your payment information from your recent order [Order Number]. Take action now: [Link]
+ 
+
+ 
+
+9. “We’ve Noticed Suspicious Activity”
+A text about suspicious activity from a scammer seems hypocritical, right? Unfortunately, this common spam text message example targets many mobile users. To eradicate any suspicious activity, users frequently take action on text messages like these. 
+Example: We have detected suspicious activity on your Wells Fargo account. Log in at [Link] to update your account preferences and protect your information.
+ 
+
+10. Family Emergencies
+Scammers often use fake family emergencies to trick people into clicking on a scam text message. For example, they may claim that a family member has been involved in an accident, is in the hospital, or needs money immediately. 
+By creating a sense of urgency and tapping into people's emotions, scammers hope to exploit their targets' goodwill and compassion, prompting them to respond quickly without verifying the message's authenticity. 
+Example: Hi Grandpa, it’s me – I’ve been in a car accident, and my parents aren’t around. Can you please send me money so I can get home? You can wire funds to me here: [Link]
+ 
+
+11. Two-Factor Authentication (2FA)
+Two-factor authentication, or 2FA, is commonly used as a security step by banks and financial institutions as an extra security layer. Scammers may send a message claiming an issue with your 2FA settings and instruct you to click a link to resolve the issue. 
+Once you click the link, they may prompt you to enter your login credentials or other sensitive information, which the scammers use fraudulently. 
+Example: "Your 2FA settings are not up to date. To avoid account suspension, please click the following link to update your settings: [Link]."
+ 
+
+12. Texts From Your Boss
+Scammers may impersonate your boss or another company executive to get you to carry out a task, such as buying gift cards, transferring funds or providing sensitive information. However, the message is likely to be fraudulent, and any action taken could result in financial loss or data theft. 
+Example: "Hey, it's [Boss Name]. I'm in a meeting now and need your help with something urgent. Can you transfer $5,000 to this account ASAP? I'll explain everything later. Please keep this confidential."
+ 
+
+13. Refunds and Overpayments
+Who isn’t intrigued by the promise of free money? Scammers send texts claiming that you’re owed a refund due to an overpayment on an account. Unfortunately, clicking on a phishing link is the only way to get paid.
+Example: “We’re happy to inform you that you’re entitled to a refund for overpayment on your AMEX account. Click on this link [Link] below to claim your refund.”
+ 
+
+ 
+
+14. Suspicious Group Texts
+In recent years, there has been a significant rise in spam group texts, unsolicited text messages sent to a large group of people. A tip-off to spam group texts is that the other numbers in the group aren’t in your contacts list. These scams contain phishing scams, malware links, and other fraudulent offers.
+Example: Congratulations! You have all been selected to receive a free gift card worth $1000. Click on this link [Link] to claim your reward now. Limited time offer, so act fast! Don't miss out on this amazing opportunity.
+How to Block and Report Spam Text Messages
+Fed up with receiving unwanted spam text messages? Here’s how to block and report annoying or dangerous spam messages.
+ 
+How to Block Spam Text Messages
+ 
+On Your Phone
+Blocking spam text messages is a simple way to avoid receiving unwanted messages. 
+ 
+To block spam texts on an iPhone:Go to Settings > Messages > Message Filtering and turn on the "Filter Unknown Senders" option. This setting will move all messages from unknown senders to a separate list, where you can review them at your leisure. 
+You can also add specific phone numbers or contacts to your "Blocked Contacts" list by going to Settings > Phone > Blocked Contacts.
+ 
+To block spam texts on an Android:
+On Android, the steps may vary slightly depending on your device and version of Android. Still, generally, you can block spam messages by long-pressing on the message and selecting "Block number" or "Report as spam."
+You can also go to your messaging app's settings and look for options related to blocking and filtering messages. Additionally, many Android phones have built-in spam-blocking features, which you can access by going to Settings > Messages > Spam Protection or something similar.
+ 
+Through Your Phone Service Provider
+Check with your phone service provider about their solutions for flagging or blocking unwanted messages. There is always more than one way to stop spam texts on your phone!
+ 
+With Downloadable Apps
+Several apps downloadable for Apple and Android mobile phones detect and block spam text messages. These apps will do the work for you so that you don’t have to manually block each number that sends you a phishing text. While some apps require a paid subscription, many are free to use.
+Free apps we recommend that are downloadable for iPhone and Android users:
+
+Hiya Caller ID and Block 
+Mr. Number 
+Nomorobo
+
+How to Report Spam Text Messages
+Reporting spam text messages can help your carrier and messaging apps identify and block spam messages, reducing the number of unwanted messages you receive.
+
+Copy the message and send it to 7726 (SPAM).
+Report it on the messaging app you use.
+
+On iPhone: If you receive a spam text message on your iPhone, tap and hold on the message and select "Report Junk" from the pop-up menu.
+On Android: If you receive a spam text message on your Android phone, long-press on the message and select "Report Spam" or "Report Junk." This action will notify your messaging app that the message is unwanted.
+
+Report it to the Federal Trade Commission at ReportFraud.ftc.gov.
+
+Don’t Appear Spammy With Texting Base
+Mobile users are increasingly aware of spam text messages. If you run a business, you must ensure that your customers recognize your SMS marketing campaigns as professional and legitimate before they delete or block your number.
+Texting Base offers streamlined, easy-to-use SMS solutions that you (and your customers) can trust. Find out just how much SMS marketing can do for your business by starting your free trial of Texting Base today!
+
+
+
+
+
+
+
+
+Stop Scammers! 14 Examples of Spam Text Messages
+
+
+
+								Robert Smith
+							
+
+
+
+						Mar 09, 2023  						
+						
+
+			              	// 
+			                
+			                  TCPA Compliance
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Stop Scammers! 14 Examples of Spam Text Messages
+
+
+
+								Robert Smith
+							
+
+
+
+						Mar 09, 2023  						
+						
+
+			              	// 
+			                
+			                  TCPA Compliance
+
+
+
+
+
+
+
+								Robert Smith
+							
+
+
+
+						Mar 09, 2023  						
+						
+
+			              	// 
+			                
+			                  TCPA Compliance
+
+
+
+
+
+								Robert Smith
+							
+
+
+
+						Mar 09, 2023  						
+						
+
+			              	// 
+			                
+			                  TCPA Compliance
+
+
+
+						Mar 09, 2023  						
+						
+
+			              	// 
+			                
+			                  TCPA Compliance
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Have you ever received a text message from yourself? If so, you’re not crazy – and you’re not alone. 
+
+Spam text messages – or phishing texts – are unsolicited messages meant to scam you into revealing personal data. These texts appear to be sent by a trusted organization, business or even a family member, so it can be tricky to know when you receive one. 
+Spam texts are typically computer-generated and sent to your phone via email or an instant messaging account. Sometimes, scammers even “spoof” your phone’s Caller ID to make it seem like a text is coming from a local or government-associated number. 
+These texts can look so real that they commonly trick mobile users into sharing personal information (like credit card information or Social Security numbers) or clicking on malware links. 
+Here are some common indicators of spam or phishing texts:
+
+It’s from an email address or untraceable phone number
+It includes suspicious links
+It contains obvious spelling errors
+It extends an offer that is too good to be true
+It requests personal information
+
+To protect yourself—and your finances—from the wrath of spam texts, it’s essential to know how to identify them. This blog will share 14 common examples of spam messages and provide some tips for dealing with text-based scams.
+14 Examples of Spam Messages
+Here are 14 common text message scams to look out for:
+
+Free Prizes, Gift Cards or Coupons
+Bank Account Verifications
+Texts from Government Agencies
+Order Deliveries
+Texts From Your Own Number
+Credit Card Offers
+Unexpected Job Offers
+Issues With Your Payment Information
+“We’ve Noticed Suspicious Activity”
+Family Emergencies
+Two-Factor Authentications (2FA)
+Texts From Your Boss
+Refunds and Overpayments
+Suspicious Group Texts
+
+
+
+1. Free Prizes, Gift Cards or Coupons
+Free prizes are quite uncommon. So if you get a text about free gifts, think twice before taking action!
+Example: Congratulations! You’ve won a $500 Amazon gift card. Claim it here [Link]. 
+ 
+
+2. Account Verifications 
+Banks rarely text their customers with important information or updates. Scammers frequently pose as banks to trick customers into revealing valuable information.
+Example: ACTION REQUIRED. Please verify your Bank of America account information to avoid a hold on your account. Click here to confirm: [Link]
+ 
+
+3. Texts from Government Agencies
+Like banks, government agencies like the Internal Revenue Service will not text you regarding important information. This is another common scam technique used to steal money.
+Example: You’ve been overcharged for your 2021 taxes. Get your IRS tax refund here: [Link]
+ 
+ 
+
+ 
+
+4. Order Deliveries
+If you receive a text regarding an order, double-check the confirmation number before following any suspicious links. Since online orders are common, it’s easy for scammers to convince mobile users that they have made a recent order that must be tracked. 
+Example: Get delivery updates on your USPS order [Number] here: [Link] 
+ 
+
+5. Texts From Your Own Number
+Getting a text from your own number is super weird. Spammers manipulate phone networks to get you to click on something that seems familiar and safe, but don’t fall for it! This fairly new scam will often impersonate your phone carrier to lend more legitimacy.
+Example: Thank you for paying last month’s bill. We’re rewarding our very best customers with a gift for their loyalty. Click here! [Link]
+ 
+
+6. Credit Card Offers
+Texts about low- or no-interest credit cards are a common way to get you to click on malware links.
+Example: Congratulations! Your credit score entitles you to a no-interest Visa credit card. Click here to claim: [Link]
+ 
+
+7. Unexpected Job Offers
+When you haven’t applied for a job, receiving a job offer can initially seem flattering. Employment-related scams lure you into clicking a link to learn more about a job offer or sometimes provide a phone number to call for more information. 
+Not only are texts like these (if they were legitimate) a violation of TCPA laws, employers and recruiters would never “roll the dice” and extend a job opportunity randomly.
+Example: We’ve received your resume and would love to set up an online interview. Click here [Link] or call us at [Phone Number] at your earliest convenience.
+ 
+
+8. Issues With Your Payment Information
+Requesting payment information details is another way scammers steal credit card information. Call your credit card company directly if you’re in doubt about a suspicious text.
+Example: There’s an issue with your payment information from your recent order [Order Number]. Take action now: [Link]
+ 
+
+ 
+
+9. “We’ve Noticed Suspicious Activity”
+A text about suspicious activity from a scammer seems hypocritical, right? Unfortunately, this common spam text message example targets many mobile users. To eradicate any suspicious activity, users frequently take action on text messages like these. 
+Example: We have detected suspicious activity on your Wells Fargo account. Log in at [Link] to update your account preferences and protect your information.
+ 
+
+10. Family Emergencies
+Scammers often use fake family emergencies to trick people into clicking on a scam text message. For example, they may claim that a family member has been involved in an accident, is in the hospital, or needs money immediately. 
+By creating a sense of urgency and tapping into people's emotions, scammers hope to exploit their targets' goodwill and compassion, prompting them to respond quickly without verifying the message's authenticity. 
+Example: Hi Grandpa, it’s me – I’ve been in a car accident, and my parents aren’t around. Can you please send me money so I can get home? You can wire funds to me here: [Link]
+ 
+
+11. Two-Factor Authentication (2FA)
+Two-factor authentication, or 2FA, is commonly used as a security step by banks and financial institutions as an extra security layer. Scammers may send a message claiming an issue with your 2FA settings and instruct you to click a link to resolve the issue. 
+Once you click the link, they may prompt you to enter your login credentials or other sensitive information, which the scammers use fraudulently. 
+Example: "Your 2FA settings are not up to date. To avoid account suspension, please click the following link to update your settings: [Link]."
+ 
+
+12. Texts From Your Boss
+Scammers may impersonate your boss or another company executive to get you to carry out a task, such as buying gift cards, transferring funds or providing sensitive information. However, the message is likely to be fraudulent, and any action taken could result in financial loss or data theft. 
+Example: "Hey, it's [Boss Name]. I'm in a meeting now and need your help with something urgent. Can you transfer $5,000 to this account ASAP? I'll explain everything later. Please keep this confidential."
+ 
+
+13. Refunds and Overpayments
+Who isn’t intrigued by the promise of free money? Scammers send texts claiming that you’re owed a refund due to an overpayment on an account. Unfortunately, clicking on a phishing link is the only way to get paid.
+Example: “We’re happy to inform you that you’re entitled to a refund for overpayment on your AMEX account. Click on this link [Link] below to claim your refund.”
+ 
+
+ 
+
+14. Suspicious Group Texts
+In recent years, there has been a significant rise in spam group texts, unsolicited text messages sent to a large group of people. A tip-off to spam group texts is that the other numbers in the group aren’t in your contacts list. These scams contain phishing scams, malware links, and other fraudulent offers.
+Example: Congratulations! You have all been selected to receive a free gift card worth $1000. Click on this link [Link] to claim your reward now. Limited time offer, so act fast! Don't miss out on this amazing opportunity.
+How to Block and Report Spam Text Messages
+Fed up with receiving unwanted spam text messages? Here’s how to block and report annoying or dangerous spam messages.
+ 
+How to Block Spam Text Messages
+ 
+On Your Phone
+Blocking spam text messages is a simple way to avoid receiving unwanted messages. 
+ 
+To block spam texts on an iPhone:Go to Settings > Messages > Message Filtering and turn on the "Filter Unknown Senders" option. This setting will move all messages from unknown senders to a separate list, where you can review them at your leisure. 
+You can also add specific phone numbers or contacts to your "Blocked Contacts" list by going to Settings > Phone > Blocked Contacts.
+ 
+To block spam texts on an Android:
+On Android, the steps may vary slightly depending on your device and version of Android. Still, generally, you can block spam messages by long-pressing on the message and selecting "Block number" or "Report as spam."
+You can also go to your messaging app's settings and look for options related to blocking and filtering messages. Additionally, many Android phones have built-in spam-blocking features, which you can access by going to Settings > Messages > Spam Protection or something similar.
+ 
+Through Your Phone Service Provider
+Check with your phone service provider about their solutions for flagging or blocking unwanted messages. There is always more than one way to stop spam texts on your phone!
+ 
+With Downloadable Apps
+Several apps downloadable for Apple and Android mobile phones detect and block spam text messages. These apps will do the work for you so that you don’t have to manually block each number that sends you a phishing text. While some apps require a paid subscription, many are free to use.
+Free apps we recommend that are downloadable for iPhone and Android users:
+
+Hiya Caller ID and Block 
+Mr. Number 
+Nomorobo
+
+How to Report Spam Text Messages
+Reporting spam text messages can help your carrier and messaging apps identify and block spam messages, reducing the number of unwanted messages you receive.
+
+Copy the message and send it to 7726 (SPAM).
+Report it on the messaging app you use.
+
+On iPhone: If you receive a spam text message on your iPhone, tap and hold on the message and select "Report Junk" from the pop-up menu.
+On Android: If you receive a spam text message on your Android phone, long-press on the message and select "Report Spam" or "Report Junk." This action will notify your messaging app that the message is unwanted.
+
+Report it to the Federal Trade Commission at ReportFraud.ftc.gov.
+
+Don’t Appear Spammy With Texting Base
+Mobile users are increasingly aware of spam text messages. If you run a business, you must ensure that your customers recognize your SMS marketing campaigns as professional and legitimate before they delete or block your number.
+Texting Base offers streamlined, easy-to-use SMS solutions that you (and your customers) can trust. Find out just how much SMS marketing can do for your business by starting your free trial of Texting Base today!
+
+
+
+
+
+
+Have you ever received a text message from yourself? If so, you’re not crazy – and you’re not alone. 
+
+Spam text messages – or phishing texts – are unsolicited messages meant to scam you into revealing personal data. These texts appear to be sent by a trusted organization, business or even a family member, so it can be tricky to know when you receive one. 
+Spam texts are typically computer-generated and sent to your phone via email or an instant messaging account. Sometimes, scammers even “spoof” your phone’s Caller ID to make it seem like a text is coming from a local or government-associated number. 
+These texts can look so real that they commonly trick mobile users into sharing personal information (like credit card information or Social Security numbers) or clicking on malware links. 
+Here are some common indicators of spam or phishing texts:
+
+It’s from an email address or untraceable phone number
+It includes suspicious links
+It contains obvious spelling errors
+It extends an offer that is too good to be true
+It requests personal information
+
+To protect yourself—and your finances—from the wrath of spam texts, it’s essential to know how to identify them. This blog will share 14 common examples of spam messages and provide some tips for dealing with text-based scams.
+14 Examples of Spam Messages
+Here are 14 common text message scams to look out for:
+
+Free Prizes, Gift Cards or Coupons
+Bank Account Verifications
+Texts from Government Agencies
+Order Deliveries
+Texts From Your Own Number
+Credit Card Offers
+Unexpected Job Offers
+Issues With Your Payment Information
+“We’ve Noticed Suspicious Activity”
+Family Emergencies
+Two-Factor Authentications (2FA)
+Texts From Your Boss
+Refunds and Overpayments
+Suspicious Group Texts
+
+
+
+1. Free Prizes, Gift Cards or Coupons
+Free prizes are quite uncommon. So if you get a text about free gifts, think twice before taking action!
+Example: Congratulations! You’ve won a $500 Amazon gift card. Claim it here [Link]. 
+ 
+
+2. Account Verifications 
+Banks rarely text their customers with important information or updates. Scammers frequently pose as banks to trick customers into revealing valuable information.
+Example: ACTION REQUIRED. Please verify your Bank of America account information to avoid a hold on your account. Click here to confirm: [Link]
+ 
+
+3. Texts from Government Agencies
+Like banks, government agencies like the Internal Revenue Service will not text you regarding important information. This is another common scam technique used to steal money.
+Example: You’ve been overcharged for your 2021 taxes. Get your IRS tax refund here: [Link]
+ 
+ 
+
+ 
+
+4. Order Deliveries
+If you receive a text regarding an order, double-check the confirmation number before following any suspicious links. Since online orders are common, it’s easy for scammers to convince mobile users that they have made a recent order that must be tracked. 
+Example: Get delivery updates on your USPS order [Number] here: [Link] 
+ 
+
+5. Texts From Your Own Number
+Getting a text from your own number is super weird. Spammers manipulate phone networks to get you to click on something that seems familiar and safe, but don’t fall for it! This fairly new scam will often impersonate your phone carrier to lend more legitimacy.
+Example: Thank you for paying last month’s bill. We’re rewarding our very best customers with a gift for their loyalty. Click here! [Link]
+ 
+
+6. Credit Card Offers
+Texts about low- or no-interest credit cards are a common way to get you to click on malware links.
+Example: Congratulations! Your credit score entitles you to a no-interest Visa credit card. Click here to claim: [Link]
+ 
+
+7. Unexpected Job Offers
+When you haven’t applied for a job, receiving a job offer can initially seem flattering. Employment-related scams lure you into clicking a link to learn more about a job offer or sometimes provide a phone number to call for more information. 
+Not only are texts like these (if they were legitimate) a violation of TCPA laws, employers and recruiters would never “roll the dice” and extend a job opportunity randomly.
+Example: We’ve received your resume and would love to set up an online interview. Click here [Link] or call us at [Phone Number] at your earliest convenience.
+ 
+
+8. Issues With Your Payment Information
+Requesting payment information details is another way scammers steal credit card information. Call your credit card company directly if you’re in doubt about a suspicious text.
+Example: There’s an issue with your payment information from your recent order [Order Number]. Take action now: [Link]
+ 
+
+ 
+
+9. “We’ve Noticed Suspicious Activity”
+A text about suspicious activity from a scammer seems hypocritical, right? Unfortunately, this common spam text message example targets many mobile users. To eradicate any suspicious activity, users frequently take action on text messages like these. 
+Example: We have detected suspicious activity on your Wells Fargo account. Log in at [Link] to update your account preferences and protect your information.
+ 
+
+10. Family Emergencies
+Scammers often use fake family emergencies to trick people into clicking on a scam text message. For example, they may claim that a family member has been involved in an accident, is in the hospital, or needs money immediately. 
+By creating a sense of urgency and tapping into people's emotions, scammers hope to exploit their targets' goodwill and compassion, prompting them to respond quickly without verifying the message's authenticity. 
+Example: Hi Grandpa, it’s me – I’ve been in a car accident, and my parents aren’t around. Can you please send me money so I can get home? You can wire funds to me here: [Link]
+ 
+
+11. Two-Factor Authentication (2FA)
+Two-factor authentication, or 2FA, is commonly used as a security step by banks and financial institutions as an extra security layer. Scammers may send a message claiming an issue with your 2FA settings and instruct you to click a link to resolve the issue. 
+Once you click the link, they may prompt you to enter your login credentials or other sensitive information, which the scammers use fraudulently. 
+Example: "Your 2FA settings are not up to date. To avoid account suspension, please click the following link to update your settings: [Link]."
+ 
+
+12. Texts From Your Boss
+Scammers may impersonate your boss or another company executive to get you to carry out a task, such as buying gift cards, transferring funds or providing sensitive information. However, the message is likely to be fraudulent, and any action taken could result in financial loss or data theft. 
+Example: "Hey, it's [Boss Name]. I'm in a meeting now and need your help with something urgent. Can you transfer $5,000 to this account ASAP? I'll explain everything later. Please keep this confidential."
+ 
+
+13. Refunds and Overpayments
+Who isn’t intrigued by the promise of free money? Scammers send texts claiming that you’re owed a refund due to an overpayment on an account. Unfortunately, clicking on a phishing link is the only way to get paid.
+Example: “We’re happy to inform you that you’re entitled to a refund for overpayment on your AMEX account. Click on this link [Link] below to claim your refund.”
+ 
+
+ 
+
+14. Suspicious Group Texts
+In recent years, there has been a significant rise in spam group texts, unsolicited text messages sent to a large group of people. A tip-off to spam group texts is that the other numbers in the group aren’t in your contacts list. These scams contain phishing scams, malware links, and other fraudulent offers.
+Example: Congratulations! You have all been selected to receive a free gift card worth $1000. Click on this link [Link] to claim your reward now. Limited time offer, so act fast! Don't miss out on this amazing opportunity.
+How to Block and Report Spam Text Messages
+Fed up with receiving unwanted spam text messages? Here’s how to block and report annoying or dangerous spam messages.
+ 
+How to Block Spam Text Messages
+ 
+On Your Phone
+Blocking spam text messages is a simple way to avoid receiving unwanted messages. 
+ 
+To block spam texts on an iPhone:Go to Settings > Messages > Message Filtering and turn on the "Filter Unknown Senders" option. This setting will move all messages from unknown senders to a separate list, where you can review them at your leisure. 
+You can also add specific phone numbers or contacts to your "Blocked Contacts" list by going to Settings > Phone > Blocked Contacts.
+ 
+To block spam texts on an Android:
+On Android, the steps may vary slightly depending on your device and version of Android. Still, generally, you can block spam messages by long-pressing on the message and selecting "Block number" or "Report as spam."
+You can also go to your messaging app's settings and look for options related to blocking and filtering messages. Additionally, many Android phones have built-in spam-blocking features, which you can access by going to Settings > Messages > Spam Protection or something similar.
+ 
+Through Your Phone Service Provider
+Check with your phone service provider about their solutions for flagging or blocking unwanted messages. There is always more than one way to stop spam texts on your phone!
+ 
+With Downloadable Apps
+Several apps downloadable for Apple and Android mobile phones detect and block spam text messages. These apps will do the work for you so that you don’t have to manually block each number that sends you a phishing text. While some apps require a paid subscription, many are free to use.
+Free apps we recommend that are downloadable for iPhone and Android users:
+
+Hiya Caller ID and Block 
+Mr. Number 
+Nomorobo
+
+How to Report Spam Text Messages
+Reporting spam text messages can help your carrier and messaging apps identify and block spam messages, reducing the number of unwanted messages you receive.
+
+Copy the message and send it to 7726 (SPAM).
+Report it on the messaging app you use.
+
+On iPhone: If you receive a spam text message on your iPhone, tap and hold on the message and select "Report Junk" from the pop-up menu.
+On Android: If you receive a spam text message on your Android phone, long-press on the message and select "Report Spam" or "Report Junk." This action will notify your messaging app that the message is unwanted.
+
+Report it to the Federal Trade Commission at ReportFraud.ftc.gov.
+
+Don’t Appear Spammy With Texting Base
+Mobile users are increasingly aware of spam text messages. If you run a business, you must ensure that your customers recognize your SMS marketing campaigns as professional and legitimate before they delete or block your number.
+Texting Base offers streamlined, easy-to-use SMS solutions that you (and your customers) can trust. Find out just how much SMS marketing can do for your business by starting your free trial of Texting Base today!
+
+
+
+
+Have you ever received a text message from yourself? If so, you’re not crazy – and you’re not alone. 
+
+Spam text messages – or phishing texts – are unsolicited messages meant to scam you into revealing personal data. These texts appear to be sent by a trusted organization, business or even a family member, so it can be tricky to know when you receive one. 
+Spam texts are typically computer-generated and sent to your phone via email or an instant messaging account. Sometimes, scammers even “spoof” your phone’s Caller ID to make it seem like a text is coming from a local or government-associated number. 
+These texts can look so real that they commonly trick mobile users into sharing personal information (like credit card information or Social Security numbers) or clicking on malware links. 
+Here are some common indicators of spam or phishing texts:
+
+It’s from an email address or untraceable phone number
+It includes suspicious links
+It contains obvious spelling errors
+It extends an offer that is too good to be true
+It requests personal information
+
+To protect yourself—and your finances—from the wrath of spam texts, it’s essential to know how to identify them. This blog will share 14 common examples of spam messages and provide some tips for dealing with text-based scams.
+14 Examples of Spam Messages
+Here are 14 common text message scams to look out for:
+
+Free Prizes, Gift Cards or Coupons
+Bank Account Verifications
+Texts from Government Agencies
+Order Deliveries
+Texts From Your Own Number
+Credit Card Offers
+Unexpected Job Offers
+Issues With Your Payment Information
+“We’ve Noticed Suspicious Activity”
+Family Emergencies
+Two-Factor Authentications (2FA)
+Texts From Your Boss
+Refunds and Overpayments
+Suspicious Group Texts
+
+
+
+1. Free Prizes, Gift Cards or Coupons
+Free prizes are quite uncommon. So if you get a text about free gifts, think twice before taking action!
+Example: Congratulations! You’ve won a $500 Amazon gift card. Claim it here [Link]. 
+ 
+
+2. Account Verifications 
+Banks rarely text their customers with important information or updates. Scammers frequently pose as banks to trick customers into revealing valuable information.
+Example: ACTION REQUIRED. Please verify your Bank of America account information to avoid a hold on your account. Click here to confirm: [Link]
+ 
+
+3. Texts from Government Agencies
+Like banks, government agencies like the Internal Revenue Service will not text you regarding important information. This is another common scam technique used to steal money.
+Example: You’ve been overcharged for your 2021 taxes. Get your IRS tax refund here: [Link]
+ 
+ 
+
+ 
+
+4. Order Deliveries
+If you receive a text regarding an order, double-check the confirmation number before following any suspicious links. Since online orders are common, it’s easy for scammers to convince mobile users that they have made a recent order that must be tracked. 
+Example: Get delivery updates on your USPS order [Number] here: [Link] 
+ 
+
+5. Texts From Your Own Number
+Getting a text from your own number is super weird. Spammers manipulate phone networks to get you to click on something that seems familiar and safe, but don’t fall for it! This fairly new scam will often impersonate your phone carrier to lend more legitimacy.
+Example: Thank you for paying last month’s bill. We’re rewarding our very best customers with a gift for their loyalty. Click here! [Link]
+ 
+
+6. Credit Card Offers
+Texts about low- or no-interest credit cards are a common way to get you to click on malware links.
+Example: Congratulations! Your credit score entitles you to a no-interest Visa credit card. Click here to claim: [Link]
+ 
+
+7. Unexpected Job Offers
+When you haven’t applied for a job, receiving a job offer can initially seem flattering. Employment-related scams lure you into clicking a link to learn more about a job offer or sometimes provide a phone number to call for more information. 
+Not only are texts like these (if they were legitimate) a violation of TCPA laws, employers and recruiters would never “roll the dice” and extend a job opportunity randomly.
+Example: We’ve received your resume and would love to set up an online interview. Click here [Link] or call us at [Phone Number] at your earliest convenience.
+ 
+
+8. Issues With Your Payment Information
+Requesting payment information details is another way scammers steal credit card information. Call your credit card company directly if you’re in doubt about a suspicious text.
+Example: There’s an issue with your payment information from your recent order [Order Number]. Take action now: [Link]
+ 
+
+ 
+
+9. “We’ve Noticed Suspicious Activity”
+A text about suspicious activity from a scammer seems hypocritical, right? Unfortunately, this common spam text message example targets many mobile users. To eradicate any suspicious activity, users frequently take action on text messages like these. 
+Example: We have detected suspicious activity on your Wells Fargo account. Log in at [Link] to update your account preferences and protect your information.
+ 
+
+10. Family Emergencies
+Scammers often use fake family emergencies to trick people into clicking on a scam text message. For example, they may claim that a family member has been involved in an accident, is in the hospital, or needs money immediately. 
+By creating a sense of urgency and tapping into people's emotions, scammers hope to exploit their targets' goodwill and compassion, prompting them to respond quickly without verifying the message's authenticity. 
+Example: Hi Grandpa, it’s me – I’ve been in a car accident, and my parents aren’t around. Can you please send me money so I can get home? You can wire funds to me here: [Link]
+ 
+
+11. Two-Factor Authentication (2FA)
+Two-factor authentication, or 2FA, is commonly used as a security step by banks and financial institutions as an extra security layer. Scammers may send a message claiming an issue with your 2FA settings and instruct you to click a link to resolve the issue. 
+Once you click the link, they may prompt you to enter your login credentials or other sensitive information, which the scammers use fraudulently. 
+Example: "Your 2FA settings are not up to date. To avoid account suspension, please click the following link to update your settings: [Link]."
+ 
+
+12. Texts From Your Boss
+Scammers may impersonate your boss or another company executive to get you to carry out a task, such as buying gift cards, transferring funds or providing sensitive information. However, the message is likely to be fraudulent, and any action taken could result in financial loss or data theft. 
+Example: "Hey, it's [Boss Name]. I'm in a meeting now and need your help with something urgent. Can you transfer $5,000 to this account ASAP? I'll explain everything later. Please keep this confidential."
+ 
+
+13. Refunds and Overpayments
+Who isn’t intrigued by the promise of free money? Scammers send texts claiming that you’re owed a refund due to an overpayment on an account. Unfortunately, clicking on a phishing link is the only way to get paid.
+Example: “We’re happy to inform you that you’re entitled to a refund for overpayment on your AMEX account. Click on this link [Link] below to claim your refund.”
+ 
+
+ 
+
+14. Suspicious Group Texts
+In recent years, there has been a significant rise in spam group texts, unsolicited text messages sent to a large group of people. A tip-off to spam group texts is that the other numbers in the group aren’t in your contacts list. These scams contain phishing scams, malware links, and other fraudulent offers.
+Example: Congratulations! You have all been selected to receive a free gift card worth $1000. Click on this link [Link] to claim your reward now. Limited time offer, so act fast! Don't miss out on this amazing opportunity.
+How to Block and Report Spam Text Messages
+Fed up with receiving unwanted spam text messages? Here’s how to block and report annoying or dangerous spam messages.
+ 
+How to Block Spam Text Messages
+ 
+On Your Phone
+Blocking spam text messages is a simple way to avoid receiving unwanted messages. 
+ 
+To block spam texts on an iPhone:Go to Settings > Messages > Message Filtering and turn on the "Filter Unknown Senders" option. This setting will move all messages from unknown senders to a separate list, where you can review them at your leisure. 
+You can also add specific phone numbers or contacts to your "Blocked Contacts" list by going to Settings > Phone > Blocked Contacts.
+ 
+To block spam texts on an Android:
+On Android, the steps may vary slightly depending on your device and version of Android. Still, generally, you can block spam messages by long-pressing on the message and selecting "Block number" or "Report as spam."
+You can also go to your messaging app's settings and look for options related to blocking and filtering messages. Additionally, many Android phones have built-in spam-blocking features, which you can access by going to Settings > Messages > Spam Protection or something similar.
+ 
+Through Your Phone Service Provider
+Check with your phone service provider about their solutions for flagging or blocking unwanted messages. There is always more than one way to stop spam texts on your phone!
+ 
+With Downloadable Apps
+Several apps downloadable for Apple and Android mobile phones detect and block spam text messages. These apps will do the work for you so that you don’t have to manually block each number that sends you a phishing text. While some apps require a paid subscription, many are free to use.
+Free apps we recommend that are downloadable for iPhone and Android users:
+
+Hiya Caller ID and Block 
+Mr. Number 
+Nomorobo
+
+How to Report Spam Text Messages
+Reporting spam text messages can help your carrier and messaging apps identify and block spam messages, reducing the number of unwanted messages you receive.
+
+Copy the message and send it to 7726 (SPAM).
+Report it on the messaging app you use.
+
+On iPhone: If you receive a spam text message on your iPhone, tap and hold on the message and select "Report Junk" from the pop-up menu.
+On Android: If you receive a spam text message on your Android phone, long-press on the message and select "Report Spam" or "Report Junk." This action will notify your messaging app that the message is unwanted.
+
+Report it to the Federal Trade Commission at ReportFraud.ftc.gov.
+
+Don’t Appear Spammy With Texting Base
+Mobile users are increasingly aware of spam text messages. If you run a business, you must ensure that your customers recognize your SMS marketing campaigns as professional and legitimate before they delete or block your number.
+Texting Base offers streamlined, easy-to-use SMS solutions that you (and your customers) can trust. Find out just how much SMS marketing can do for your business by starting your free trial of Texting Base today!
+
+
+
+
+
+
+
+
+
+
+Read This Next...
+
+
+
+
+
+
+
+Mastering TCPA for SMS: A Complete Compliance Checklist
+
+
+Sep 20, 2023
+
+                                  //  TCPA Compliance
+
+
+
+
+
+
+
+
+
+
+The 10DLC Registration Shift & What It Means for Your Business
+
+
+May 31, 2023
+
+                                  //  TCPA Compliance
+
+
+
+
+
+
+
+
+
+
+Political Campaign Text Messaging: Practicing Compliance
+
+
+Nov 29, 2022
+
+                                  //  TCPA Compliance
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Read This Next...
+
+
+
+
+
+
+
+Mastering TCPA for SMS: A Complete Compliance Checklist
+
+
+Sep 20, 2023
+
+                                  //  TCPA Compliance
+
+
+
+
+
+
+
+
+
+
+The 10DLC Registration Shift & What It Means for Your Business
+
+
+May 31, 2023
+
+                                  //  TCPA Compliance
+
+
+
+
+
+
+
+
+
+
+Political Campaign Text Messaging: Practicing Compliance
+
+
+Nov 29, 2022
+
+                                  //  TCPA Compliance
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Read This Next...
+
+
+
+
+
+
+
+Mastering TCPA for SMS: A Complete Compliance Checklist
+
+
+Sep 20, 2023
+
+                                  //  TCPA Compliance
+
+
+
+
+
+
+
+
+
+
+The 10DLC Registration Shift & What It Means for Your Business
+
+
+May 31, 2023
+
+                                  //  TCPA Compliance
+
+
+
+
+
+
+
+
+
+
+Political Campaign Text Messaging: Practicing Compliance
+
+
+Nov 29, 2022
+
+                                  //  TCPA Compliance
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Read This Next...
+
+
+
+
+
+
+
+Mastering TCPA for SMS: A Complete Compliance Checklist
+
+
+Sep 20, 2023
+
+                                  //  TCPA Compliance
+
+
+
+
+
+
+
+
+
+
+The 10DLC Registration Shift & What It Means for Your Business
+
+
+May 31, 2023
+
+                                  //  TCPA Compliance
+
+
+
+
+
+
+
+
+
+
+Political Campaign Text Messaging: Practicing Compliance
+
+
+Nov 29, 2022
+
+                                  //  TCPA Compliance
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Read This Next...
+
+
+
+
+
+
+
+Mastering TCPA for SMS: A Complete Compliance Checklist
+
+
+Sep 20, 2023
+
+                                  //  TCPA Compliance
+
+
+
+
+
+
+
+
+
+
+The 10DLC Registration Shift & What It Means for Your Business
+
+
+May 31, 2023
+
+                                  //  TCPA Compliance
+
+
+
+
+
+
+
+
+
+
+Political Campaign Text Messaging: Practicing Compliance
+
+
+Nov 29, 2022
+
+                                  //  TCPA Compliance
+
+
+
+
+
+
+
+
+
+
+
+
+
+Read This Next...
+
+
+
+
+
+
+
+Mastering TCPA for SMS: A Complete Compliance Checklist
+
+
+Sep 20, 2023
+
+                                  //  TCPA Compliance
+
+
+
+
+
+
+
+
+
+
+The 10DLC Registration Shift & What It Means for Your Business
+
+
+May 31, 2023
+
+                                  //  TCPA Compliance
+
+
+
+
+
+
+
+
+
+
+Political Campaign Text Messaging: Practicing Compliance
+
+
+Nov 29, 2022
+
+                                  //  TCPA Compliance
+
+
+
+
+
+
+
+
+
+
+
+
+Read This Next...
+
+
+
+
+
+
+
+Mastering TCPA for SMS: A Complete Compliance Checklist
+
+
+Sep 20, 2023
+
+                                  //  TCPA Compliance
+
+
+
+
+
+
+
+
+
+
+The 10DLC Registration Shift & What It Means for Your Business
+
+
+May 31, 2023
+
+                                  //  TCPA Compliance
+
+
+
+
+
+
+
+
+
+
+Political Campaign Text Messaging: Practicing Compliance
+
+
+Nov 29, 2022
+
+                                  //  TCPA Compliance
+
+
+
+
+
+
+
+
+
+
+Read This Next...
+
+
+
+
+
+
+
+Mastering TCPA for SMS: A Complete Compliance Checklist
+
+
+Sep 20, 2023
+
+                                  //  TCPA Compliance
+
+
+
+
+
+
+
+
+
+
+The 10DLC Registration Shift & What It Means for Your Business
+
+
+May 31, 2023
+
+                                  //  TCPA Compliance
+
+
+
+
+
+
+
+
+
+
+Political Campaign Text Messaging: Practicing Compliance
+
+
+Nov 29, 2022
+
+                                  //  TCPA Compliance
+
+
+
+
+
+
+
+
+Read This Next...
+
+
+
+
+
+
+
+Mastering TCPA for SMS: A Complete Compliance Checklist
+
+
+Sep 20, 2023
+
+                                  //  TCPA Compliance
+
+
+
+
+
+
+
+
+
+
+The 10DLC Registration Shift & What It Means for Your Business
+
+
+May 31, 2023
+
+                                  //  TCPA Compliance
+
+
+
+
+
+
+
+
+
+
+Political Campaign Text Messaging: Practicing Compliance
+
+
+Nov 29, 2022
+
+                                  //  TCPA Compliance
+
+
+
+
+
+
+
+
+
+
+
+
+
+Mastering TCPA for SMS: A Complete Compliance Checklist
+
+
+Sep 20, 2023
+
+                                  //  TCPA Compliance
+
+
+
+
+
+
+
+
+
+
+The 10DLC Registration Shift & What It Means for Your Business
+
+
+May 31, 2023
+
+                                  //  TCPA Compliance
+
+
+
+
+
+
+
+
+
+
+Political Campaign Text Messaging: Practicing Compliance
+
+
+Nov 29, 2022
+
+                                  //  TCPA Compliance
+
+
+
+
+
+
+
+
+
+
+
+Mastering TCPA for SMS: A Complete Compliance Checklist
+
+
+Sep 20, 2023
+
+                                  //  TCPA Compliance
+
+
+
+
+
+
+
+
+Mastering TCPA for SMS: A Complete Compliance Checklist
+
+
+
+
+Mastering TCPA for SMS: A Complete Compliance Checklist
+
+Sep 20, 2023
+
+                                  //  TCPA Compliance
+
+
+Sep 20, 2023
+
+
+
+
+
+
+The 10DLC Registration Shift & What It Means for Your Business
+
+
+May 31, 2023
+
+                                  //  TCPA Compliance
+
+
+
+
+
+
+
+
+The 10DLC Registration Shift & What It Means for Your Business
+
+
+
+
+The 10DLC Registration Shift & What It Means for Your Business
+
+May 31, 2023
+
+                                  //  TCPA Compliance
+
+
+May 31, 2023
+
+
+
+
+
+
+Political Campaign Text Messaging: Practicing Compliance
+
+
+Nov 29, 2022
+
+                                  //  TCPA Compliance
+
+
+
+
+
+
+
+
+Political Campaign Text Messaging: Practicing Compliance
+
+
+
+
+Political Campaign Text Messaging: Practicing Compliance
+
+Nov 29, 2022
+
+                                  //  TCPA Compliance
+
+
+Nov 29, 2022
+
+
+
+
+				GET STARTED TEXTING TODAY
+			
+
+Start free
+
+
+
+
+
+
+
+				GET STARTED TEXTING TODAY
+			
+
+Start free
+
+
+
+
+
+				GET STARTED TEXTING TODAY
+			
+
+Start free
+
+
+
+Start free
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Solutions
+
+Group texting
+Automated texting
+Long text massages
+Online phone texting
+
+Products
+
+SMS messaging
+MMS messaging
+International messaging
+Texting Base features
+Industries
+App integrations
+
+Resources
+
+SMS marketing guide
+SMS marketing help center
+Patent information
+Sitemap
+SMS pricing
+
+Texting Base
+
+Contact us
+Privacy policy
+Terms of service
+Anti-spam policy
+About Texting Base
+TextingBase.org
+Blog
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+							© Copyright 2024, Texting Base
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Solutions
+
+Group texting
+Automated texting
+Long text massages
+Online phone texting
+
+Products
+
+SMS messaging
+MMS messaging
+International messaging
+Texting Base features
+Industries
+App integrations
+
+Resources
+
+SMS marketing guide
+SMS marketing help center
+Patent information
+Sitemap
+SMS pricing
+
+Texting Base
+
+Contact us
+Privacy policy
+Terms of service
+Anti-spam policy
+About Texting Base
+TextingBase.org
+Blog
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+							© Copyright 2024, Texting Base
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Solutions
+
+Group texting
+Automated texting
+Long text massages
+Online phone texting
+
+Products
+
+SMS messaging
+MMS messaging
+International messaging
+Texting Base features
+Industries
+App integrations
+
+Resources
+
+SMS marketing guide
+SMS marketing help center
+Patent information
+Sitemap
+SMS pricing
+
+Texting Base
+
+Contact us
+Privacy policy
+Terms of service
+Anti-spam policy
+About Texting Base
+TextingBase.org
+Blog
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+							© Copyright 2024, Texting Base
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Solutions
+
+Group texting
+Automated texting
+Long text massages
+Online phone texting
+
+Products
+
+SMS messaging
+MMS messaging
+International messaging
+Texting Base features
+Industries
+App integrations
+
+Resources
+
+SMS marketing guide
+SMS marketing help center
+Patent information
+Sitemap
+SMS pricing
+
+Texting Base
+
+Contact us
+Privacy policy
+Terms of service
+Anti-spam policy
+About Texting Base
+TextingBase.org
+Blog
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+							© Copyright 2024, Texting Base
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Solutions
+
+Group texting
+Automated texting
+Long text massages
+Online phone texting
+
+Products
+
+SMS messaging
+MMS messaging
+International messaging
+Texting Base features
+Industries
+App integrations
+
+Resources
+
+SMS marketing guide
+SMS marketing help center
+Patent information
+Sitemap
+SMS pricing
+
+Texting Base
+
+Contact us
+Privacy policy
+Terms of service
+Anti-spam policy
+About Texting Base
+TextingBase.org
+Blog
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+							© Copyright 2024, Texting Base
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Solutions
+
+Group texting
+Automated texting
+Long text massages
+Online phone texting
+
+Products
+
+SMS messaging
+MMS messaging
+International messaging
+Texting Base features
+Industries
+App integrations
+
+Resources
+
+SMS marketing guide
+SMS marketing help center
+Patent information
+Sitemap
+SMS pricing
+
+Texting Base
+
+Contact us
+Privacy policy
+Terms of service
+Anti-spam policy
+About Texting Base
+TextingBase.org
+Blog
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+							© Copyright 2024, Texting Base
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Solutions
+
+Group texting
+Automated texting
+Long text massages
+Online phone texting
+
+Products
+
+SMS messaging
+MMS messaging
+International messaging
+Texting Base features
+Industries
+App integrations
+
+Resources
+
+SMS marketing guide
+SMS marketing help center
+Patent information
+Sitemap
+SMS pricing
+
+Texting Base
+
+Contact us
+Privacy policy
+Terms of service
+Anti-spam policy
+About Texting Base
+TextingBase.org
+Blog
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+							© Copyright 2024, Texting Base
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Solutions
+
+Group texting
+Automated texting
+Long text massages
+Online phone texting
+
+Products
+
+SMS messaging
+MMS messaging
+International messaging
+Texting Base features
+Industries
+App integrations
+
+Resources
+
+SMS marketing guide
+SMS marketing help center
+Patent information
+Sitemap
+SMS pricing
+
+Texting Base
+
+Contact us
+Privacy policy
+Terms of service
+Anti-spam policy
+About Texting Base
+TextingBase.org
+Blog
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+							© Copyright 2024, Texting Base
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Solutions
+
+Group texting
+Automated texting
+Long text massages
+Online phone texting
+
+Products
+
+SMS messaging
+MMS messaging
+International messaging
+Texting Base features
+Industries
+App integrations
+
+Resources
+
+SMS marketing guide
+SMS marketing help center
+Patent information
+Sitemap
+SMS pricing
+
+Texting Base
+
+Contact us
+Privacy policy
+Terms of service
+Anti-spam policy
+About Texting Base
+TextingBase.org
+Blog
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+							© Copyright 2024, Texting Base
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Solutions
+
+Group texting
+Automated texting
+Long text massages
+Online phone texting
+
+Products
+
+SMS messaging
+MMS messaging
+International messaging
+Texting Base features
+Industries
+App integrations
+
+Resources
+
+SMS marketing guide
+SMS marketing help center
+Patent information
+Sitemap
+SMS pricing
+
+Texting Base
+
+Contact us
+Privacy policy
+Terms of service
+Anti-spam policy
+About Texting Base
+TextingBase.org
+Blog
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Solutions
+
+Group texting
+Automated texting
+Long text massages
+Online phone texting
+
+Products
+
+SMS messaging
+MMS messaging
+International messaging
+Texting Base features
+Industries
+App integrations
+
+Resources
+
+SMS marketing guide
+SMS marketing help center
+Patent information
+Sitemap
+SMS pricing
+
+Texting Base
+
+Contact us
+Privacy policy
+Terms of service
+Anti-spam policy
+About Texting Base
+TextingBase.org
+Blog
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Solutions
+
+Group texting
+Automated texting
+Long text massages
+Online phone texting
+
+Products
+
+SMS messaging
+MMS messaging
+International messaging
+Texting Base features
+Industries
+App integrations
+
+Resources
+
+SMS marketing guide
+SMS marketing help center
+Patent information
+Sitemap
+SMS pricing
+
+Texting Base
+
+Contact us
+Privacy policy
+Terms of service
+Anti-spam policy
+About Texting Base
+TextingBase.org
+Blog
+
+
+
+
+
+
+
+
+Solutions
+
+Group texting
+Automated texting
+Long text massages
+Online phone texting
+
+Products
+
+SMS messaging
+MMS messaging
+International messaging
+Texting Base features
+Industries
+App integrations
+
+Resources
+
+SMS marketing guide
+SMS marketing help center
+Patent information
+Sitemap
+SMS pricing
+
+Texting Base
+
+Contact us
+Privacy policy
+Terms of service
+Anti-spam policy
+About Texting Base
+TextingBase.org
+Blog
+
+
+
+
+
+
+Solutions
+
+Group texting
+Automated texting
+Long text massages
+Online phone texting
+
+Products
+
+SMS messaging
+MMS messaging
+International messaging
+Texting Base features
+Industries
+App integrations
+
+Resources
+
+SMS marketing guide
+SMS marketing help center
+Patent information
+Sitemap
+SMS pricing
+
+Texting Base
+
+Contact us
+Privacy policy
+Terms of service
+Anti-spam policy
+About Texting Base
+TextingBase.org
+Blog
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+							© Copyright 2024, Texting Base
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+							© Copyright 2024, Texting Base
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+							© Copyright 2024, Texting Base
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+							© Copyright 2024, Texting Base
+
+
+
+							© Copyright 2024, Texting Base
+
+Stop Scammers! 14 Examples of Spam Text Messages
+Stop Scammers! 14 Examples of Spam Text Messages
+Have you ever received a text message from yourself? If so, you’re not crazy – and you’re not alone. 
+Spam text messages – or phishing texts – are unsolicited messages meant to scam you into revealing personal data. These texts appear to be sent by a trusted organization, business or even a family member, so it can be tricky to know when you receive one. 
+Spam texts are typically computer-generated and sent to your phone via email or an instant messaging account. Sometimes, scammers even “spoof” your phone’s Caller ID to make it seem like a text is coming from a local or government-associated number. 
+These texts can look so real that they commonly trick mobile users into sharing personal information (like credit card information or Social Security numbers) or clicking on malware links. 
+Here are some common indicators of spam or phishing texts:
+To protect yourself—and your finances—from the wrath of spam texts, it’s essential to know how to identify them. This blog will share 14 common examples of spam messages and provide some tips for dealing with text-based scams.
+Here are 14 common text message scams to look out for:
+Free prizes are quite uncommon. So if you get a text about free gifts, think twice before taking action!
+Example: Congratulations! You’ve won a $500 Amazon gift card. Claim it here [Link]. 
+ 
+Banks rarely text their customers with important information or updates. Scammers frequently pose as banks to trick customers into revealing valuable information.
+Example: ACTION REQUIRED. Please verify your Bank of America account information to avoid a hold on your account. Click here to confirm: [Link]
+ 
+Like banks, government agencies like the Internal Revenue Service will not text you regarding important information. This is another common scam technique used to steal money.
+Example: You’ve been overcharged for your 2021 taxes. Get your IRS tax refund here: [Link]
+ 
+ 
+ 
+If you receive a text regarding an order, double-check the confirmation number before following any suspicious links. Since online orders are common, it’s easy for scammers to convince mobile users that they have made a recent order that must be tracked. 
+Example: Get delivery updates on your USPS order [Number] here: [Link] 
+ 
+Getting a text from your own number is super weird. Spammers manipulate phone networks to get you to click on something that seems familiar and safe, but don’t fall for it! This fairly new scam will often impersonate your phone carrier to lend more legitimacy.
+Example: Thank you for paying last month’s bill. We’re rewarding our very best customers with a gift for their loyalty. Click here! [Link]
+ 
+Texts about low- or no-interest credit cards are a common way to get you to click on malware links.
+Example: Congratulations! Your credit score entitles you to a no-interest Visa credit card. Click here to claim: [Link]
+ 
+When you haven’t applied for a job, receiving a job offer can initially seem flattering. Employment-related scams lure you into clicking a link to learn more about a job offer or sometimes provide a phone number to call for more information. 
+Not only are texts like these (if they were legitimate) a violation of TCPA laws, employers and recruiters would never “roll the dice” and extend a job opportunity randomly.
+Example: We’ve received your resume and would love to set up an online interview. Click here [Link] or call us at [Phone Number] at your earliest convenience.
+ 
+Requesting payment information details is another way scammers steal credit card information. Call your credit card company directly if you’re in doubt about a suspicious text.
+Example: There’s an issue with your payment information from your recent order [Order Number]. Take action now: [Link]
+ 
+ 
+A text about suspicious activity from a scammer seems hypocritical, right? Unfortunately, this common spam text message example targets many mobile users. To eradicate any suspicious activity, users frequently take action on text messages like these. 
+Example: We have detected suspicious activity on your Wells Fargo account. Log in at [Link] to update your account preferences and protect your information.
+ 
+Scammers often use fake family emergencies to trick people into clicking on a scam text message. For example, they may claim that a family member has been involved in an accident, is in the hospital, or needs money immediately. 
+By creating a sense of urgency and tapping into people's emotions, scammers hope to exploit their targets' goodwill and compassion, prompting them to respond quickly without verifying the message's authenticity. 
+Example: Hi Grandpa, it’s me – I’ve been in a car accident, and my parents aren’t around. Can you please send me money so I can get home? You can wire funds to me here: [Link]
+ 
+Two-factor authentication, or 2FA, is commonly used as a security step by banks and financial institutions as an extra security layer. Scammers may send a message claiming an issue with your 2FA settings and instruct you to click a link to resolve the issue. 
+Once you click the link, they may prompt you to enter your login credentials or other sensitive information, which the scammers use fraudulently. 
+Example: "Your 2FA settings are not up to date. To avoid account suspension, please click the following link to update your settings: [Link]."
+ 
+Scammers may impersonate your boss or another company executive to get you to carry out a task, such as buying gift cards, transferring funds or providing sensitive information. However, the message is likely to be fraudulent, and any action taken could result in financial loss or data theft. 
+Example: "Hey, it's [Boss Name]. I'm in a meeting now and need your help with something urgent. Can you transfer $5,000 to this account ASAP? I'll explain everything later. Please keep this confidential."
+ 
+Who isn’t intrigued by the promise of free money? Scammers send texts claiming that you’re owed a refund due to an overpayment on an account. Unfortunately, clicking on a phishing link is the only way to get paid.
+Example: “We’re happy to inform you that you’re entitled to a refund for overpayment on your AMEX account. Click on this link [Link] below to claim your refund.”
+ 
+ 
+In recent years, there has been a significant rise in spam group texts, unsolicited text messages sent to a large group of people. A tip-off to spam group texts is that the other numbers in the group aren’t in your contacts list. These scams contain phishing scams, malware links, and other fraudulent offers.
+Example: Congratulations! You have all been selected to receive a free gift card worth $1000. Click on this link [Link] to claim your reward now. Limited time offer, so act fast! Don't miss out on this amazing opportunity.
+Fed up with receiving unwanted spam text messages? Here’s how to block and report annoying or dangerous spam messages.
+ 
+ 
+Blocking spam text messages is a simple way to avoid receiving unwanted messages. 
+ 
+To block spam texts on an iPhone:Go to Settings > Messages > Message Filtering and turn on the "Filter Unknown Senders" option. This setting will move all messages from unknown senders to a separate list, where you can review them at your leisure. 
+You can also add specific phone numbers or contacts to your "Blocked Contacts" list by going to Settings > Phone > Blocked Contacts.
+ 
+To block spam texts on an Android:
+On Android, the steps may vary slightly depending on your device and version of Android. Still, generally, you can block spam messages by long-pressing on the message and selecting "Block number" or "Report as spam."
+You can also go to your messaging app's settings and look for options related to blocking and filtering messages. Additionally, many Android phones have built-in spam-blocking features, which you can access by going to Settings > Messages > Spam Protection or something similar.
+ 
+Check with your phone service provider about their solutions for flagging or blocking unwanted messages. There is always more than one way to stop spam texts on your phone!
+ 
+Several apps downloadable for Apple and Android mobile phones detect and block spam text messages. These apps will do the work for you so that you don’t have to manually block each number that sends you a phishing text. While some apps require a paid subscription, many are free to use.
+Free apps we recommend that are downloadable for iPhone and Android users:
+Reporting spam text messages can help your carrier and messaging apps identify and block spam messages, reducing the number of unwanted messages you receive.
+Mobile users are increasingly aware of spam text messages. If you run a business, you must ensure that your customers recognize your SMS marketing campaigns as professional and legitimate before they delete or block your number.
+Texting Base offers streamlined, easy-to-use SMS solutions that you (and your customers) can trust. Find out just how much SMS marketing can do for your business by starting your free trial of Texting Base today!
+
+Features
+Industries
+
+
+
+Nonprofits
+Hotels
+Restaurants & Bars
+Spas & Salons
+Retail Stores
+Real Estate
+Insurance
+Political
+Travel Agency
+Fundraising
+
+
+
+Churches
+Radio Stations
+Gyms & Fitness
+Pizza
+School SMS
+College & University
+Finance
+eCommerce
+Doctors
+Conference & Events
+
+
+
+Dentists
+Auto Dealerships
+Healthcare
+Hotel Booking
+Dispatch & Logistics
+Sports & Coaches
+Cryptocurrency
+Loans & Banking
+Community Management
+Delivery Service
+
+
+Pricing
+Solutions
+
+Group Texting
+Automated Text Messages
+Long Text Messages
+Online Phone Texting 
+
+Resources
+
+
+
+SMS messagingSend mass SMS text messages for alerts, support, sales, and notifications.
+MMS messagingUse videos or images to market your business via multimedia messaging.
+International MessagingTap into new markets and reach out to prospective leads across the globe.
+IntegrationsIntegrate Texting Base with all of your existing productivity and workflow apps.
+
+
+
+SMS marketing guideWith this comprehensive guide, learn everything you need to know about SMS marketing.
+BlogKeep up with the world of text marketing and our services on the Texting Base blog.
+TextingBase.orgYour texts with Texting Base make a real impact in children’s lives. Learn more.
+Company InfoGet to know the Texting Base team and what we’re all about and what we do everyday.
+
+
+
+
+
+
+Nonprofits
+Hotels
+Restaurants & Bars
+Spas & Salons
+Retail Stores
+Real Estate
+Insurance
+Political
+Travel Agency
+Fundraising
+
+
+
+Churches
+Radio Stations
+Gyms & Fitness
+Pizza
+School SMS
+College & University
+Finance
+eCommerce
+Doctors
+Conference & Events
+
+
+
+Dentists
+Auto Dealerships
+Healthcare
+Hotel Booking
+Dispatch & Logistics
+Sports & Coaches
+Cryptocurrency
+Loans & Banking
+Community Management
+Delivery Service
+
+
+
+Nonprofits
+Hotels
+Restaurants & Bars
+Spas & Salons
+Retail Stores
+Real Estate
+Insurance
+Political
+Travel Agency
+Fundraising
+
+
+Churches
+Radio Stations
+Gyms & Fitness
+Pizza
+School SMS
+College & University
+Finance
+eCommerce
+Doctors
+Conference & Events
+
+
+Dentists
+Auto Dealerships
+Healthcare
+Hotel Booking
+Dispatch & Logistics
+Sports & Coaches
+Cryptocurrency
+Loans & Banking
+Community Management
+Delivery Service
+
+
+Group Texting
+Automated Text Messages
+Long Text Messages
+Online Phone Texting 
+
+
+
+
+SMS messagingSend mass SMS text messages for alerts, support, sales, and notifications.
+MMS messagingUse videos or images to market your business via multimedia messaging.
+International MessagingTap into new markets and reach out to prospective leads across the globe.
+IntegrationsIntegrate Texting Base with all of your existing productivity and workflow apps.
+
+
+
+SMS marketing guideWith this comprehensive guide, learn everything you need to know about SMS marketing.
+BlogKeep up with the world of text marketing and our services on the Texting Base blog.
+TextingBase.orgYour texts with Texting Base make a real impact in children’s lives. Learn more.
+Company InfoGet to know the Texting Base team and what we’re all about and what we do everyday.
+
+
+
+SMS messagingSend mass SMS text messages for alerts, support, sales, and notifications.
+MMS messagingUse videos or images to market your business via multimedia messaging.
+International MessagingTap into new markets and reach out to prospective leads across the globe.
+IntegrationsIntegrate Texting Base with all of your existing productivity and workflow apps.
+
+
+SMS marketing guideWith this comprehensive guide, learn everything you need to know about SMS marketing.
+BlogKeep up with the world of text marketing and our services on the Texting Base blog.
+TextingBase.orgYour texts with Texting Base make a real impact in children’s lives. Learn more.
+Company InfoGet to know the Texting Base team and what we’re all about and what we do everyday.
+
+
+It’s from an email address or untraceable phone number
+It includes suspicious links
+It contains obvious spelling errors
+It extends an offer that is too good to be true
+It requests personal information
+
+
+Hiya Caller ID and Block 
+Mr. Number 
+Nomorobo
+
+
+Copy the message and send it to 7726 (SPAM).
+Report it on the messaging app you use.
+
+On iPhone: If you receive a spam text message on your iPhone, tap and hold on the message and select "Report Junk" from the pop-up menu.
+On Android: If you receive a spam text message on your Android phone, long-press on the message and select "Report Spam" or "Report Junk." This action will notify your messaging app that the message is unwanted.
+
+Report it to the Federal Trade Commission at ReportFraud.ftc.gov.
+
+
+On iPhone: If you receive a spam text message on your iPhone, tap and hold on the message and select "Report Junk" from the pop-up menu.
+On Android: If you receive a spam text message on your Android phone, long-press on the message and select "Report Spam" or "Report Junk." This action will notify your messaging app that the message is unwanted.
+
+
+Solutions
+
+Group texting
+Automated texting
+Long text massages
+Online phone texting
+
+Products
+
+SMS messaging
+MMS messaging
+International messaging
+Texting Base features
+Industries
+App integrations
+
+Resources
+
+SMS marketing guide
+SMS marketing help center
+Patent information
+Sitemap
+SMS pricing
+
+Texting Base
+
+Contact us
+Privacy policy
+Terms of service
+Anti-spam policy
+About Texting Base
+TextingBase.org
+Blog
+
+
+
+Group texting
+Automated texting
+Long text massages
+Online phone texting
+
+
+SMS messaging
+MMS messaging
+International messaging
+Texting Base features
+Industries
+App integrations
+
+
+SMS marketing guide
+SMS marketing help center
+Patent information
+Sitemap
+SMS pricing
+
+
+Contact us
+Privacy policy
+Terms of service
+Anti-spam policy
+About Texting Base
+TextingBase.org
+Blog
+
+SMS messaging
+MMS messaging
+International Messaging
+Integrations
+SMS marketing guide
+Blog
+TextingBase.org
+Company Info
+Stop Scammers! 14 Examples of Spam Text Messages
+Have you ever received a text message from yourself? If so, you’re not crazy – and you’re not alone. 
+
+Spam text messages – or phishing texts – are unsolicited messages meant to scam you into revealing personal data. These texts appear to be sent by a trusted organization, business or even a family member, so it can be tricky to know when you receive one. 
+Spam texts are typically computer-generated and sent to your phone via email or an instant messaging account. Sometimes, scammers even “spoof” your phone’s Caller ID to make it seem like a text is coming from a local or government-associated number. 
+These texts can look so real that they commonly trick mobile users into sharing personal information (like credit card information or Social Security numbers) or clicking on malware links. 
+Here are some common indicators of spam or phishing texts:
+
+It’s from an email address or untraceable phone number
+It includes suspicious links
+It contains obvious spelling errors
+It extends an offer that is too good to be true
+It requests personal information
+
+To protect yourself—and your finances—from the wrath of spam texts, it’s essential to know how to identify them. This blog will share 14 common examples of spam messages and provide some tips for dealing with text-based scams.
+14 Examples of Spam Messages
+Here are 14 common text message scams to look out for:
+
+Free Prizes, Gift Cards or Coupons
+Bank Account Verifications
+Texts from Government Agencies
+Order Deliveries
+Texts From Your Own Number
+Credit Card Offers
+Unexpected Job Offers
+Issues With Your Payment Information
+“We’ve Noticed Suspicious Activity”
+Family Emergencies
+Two-Factor Authentications (2FA)
+Texts From Your Boss
+Refunds and Overpayments
+Suspicious Group Texts
+
+
+
+1. Free Prizes, Gift Cards or Coupons
+Free prizes are quite uncommon. So if you get a text about free gifts, think twice before taking action!
+Example: Congratulations! You’ve won a $500 Amazon gift card. Claim it here [Link]. 
+ 
+
+2. Account Verifications 
+Banks rarely text their customers with important information or updates. Scammers frequently pose as banks to trick customers into revealing valuable information.
+Example: ACTION REQUIRED. Please verify your Bank of America account information to avoid a hold on your account. Click here to confirm: [Link]
+ 
+
+3. Texts from Government Agencies
+Like banks, government agencies like the Internal Revenue Service will not text you regarding important information. This is another common scam technique used to steal money.
+Example: You’ve been overcharged for your 2021 taxes. Get your IRS tax refund here: [Link]
+ 
+ 
+
+ 
+
+4. Order Deliveries
+If you receive a text regarding an order, double-check the confirmation number before following any suspicious links. Since online orders are common, it’s easy for scammers to convince mobile users that they have made a recent order that must be tracked. 
+Example: Get delivery updates on your USPS order [Number] here: [Link] 
+ 
+
+5. Texts From Your Own Number
+Getting a text from your own number is super weird. Spammers manipulate phone networks to get you to click on something that seems familiar and safe, but don’t fall for it! This fairly new scam will often impersonate your phone carrier to lend more legitimacy.
+Example: Thank you for paying last month’s bill. We’re rewarding our very best customers with a gift for their loyalty. Click here! [Link]
+ 
+
+6. Credit Card Offers
+Texts about low- or no-interest credit cards are a common way to get you to click on malware links.
+Example: Congratulations! Your credit score entitles you to a no-interest Visa credit card. Click here to claim: [Link]
+ 
+
+7. Unexpected Job Offers
+When you haven’t applied for a job, receiving a job offer can initially seem flattering. Employment-related scams lure you into clicking a link to learn more about a job offer or sometimes provide a phone number to call for more information. 
+Not only are texts like these (if they were legitimate) a violation of TCPA laws, employers and recruiters would never “roll the dice” and extend a job opportunity randomly.
+Example: We’ve received your resume and would love to set up an online interview. Click here [Link] or call us at [Phone Number] at your earliest convenience.
+ 
+
+8. Issues With Your Payment Information
+Requesting payment information details is another way scammers steal credit card information. Call your credit card company directly if you’re in doubt about a suspicious text.
+Example: There’s an issue with your payment information from your recent order [Order Number]. Take action now: [Link]
+ 
+
+ 
+
+9. “We’ve Noticed Suspicious Activity”
+A text about suspicious activity from a scammer seems hypocritical, right? Unfortunately, this common spam text message example targets many mobile users. To eradicate any suspicious activity, users frequently take action on text messages like these. 
+Example: We have detected suspicious activity on your Wells Fargo account. Log in at [Link] to update your account preferences and protect your information.
+ 
+
+10. Family Emergencies
+Scammers often use fake family emergencies to trick people into clicking on a scam text message. For example, they may claim that a family member has been involved in an accident, is in the hospital, or needs money immediately. 
+By creating a sense of urgency and tapping into people's emotions, scammers hope to exploit their targets' goodwill and compassion, prompting them to respond quickly without verifying the message's authenticity. 
+Example: Hi Grandpa, it’s me – I’ve been in a car accident, and my parents aren’t around. Can you please send me money so I can get home? You can wire funds to me here: [Link]
+ 
+
+11. Two-Factor Authentication (2FA)
+Two-factor authentication, or 2FA, is commonly used as a security step by banks and financial institutions as an extra security layer. Scammers may send a message claiming an issue with your 2FA settings and instruct you to click a link to resolve the issue. 
+Once you click the link, they may prompt you to enter your login credentials or other sensitive information, which the scammers use fraudulently. 
+Example: "Your 2FA settings are not up to date. To avoid account suspension, please click the following link to update your settings: [Link]."
+ 
+
+12. Texts From Your Boss
+Scammers may impersonate your boss or another company executive to get you to carry out a task, such as buying gift cards, transferring funds or providing sensitive information. However, the message is likely to be fraudulent, and any action taken could result in financial loss or data theft. 
+Example: "Hey, it's [Boss Name]. I'm in a meeting now and need your help with something urgent. Can you transfer $5,000 to this account ASAP? I'll explain everything later. Please keep this confidential."
+ 
+
+13. Refunds and Overpayments
+Who isn’t intrigued by the promise of free money? Scammers send texts claiming that you’re owed a refund due to an overpayment on an account. Unfortunately, clicking on a phishing link is the only way to get paid.
+Example: “We’re happy to inform you that you’re entitled to a refund for overpayment on your AMEX account. Click on this link [Link] below to claim your refund.”
+ 
+
+ 
+
+14. Suspicious Group Texts
+In recent years, there has been a significant rise in spam group texts, unsolicited text messages sent to a large group of people. A tip-off to spam group texts is that the other numbers in the group aren’t in your contacts list. These scams contain phishing scams, malware links, and other fraudulent offers.
+Example: Congratulations! You have all been selected to receive a free gift card worth $1000. Click on this link [Link] to claim your reward now. Limited time offer, so act fast! Don't miss out on this amazing opportunity.
+How to Block and Report Spam Text Messages
+Fed up with receiving unwanted spam text messages? Here’s how to block and report annoying or dangerous spam messages.
+ 
+How to Block Spam Text Messages
+ 
+On Your Phone
+Blocking spam text messages is a simple way to avoid receiving unwanted messages. 
+ 
+To block spam texts on an iPhone:Go to Settings > Messages > Message Filtering and turn on the "Filter Unknown Senders" option. This setting will move all messages from unknown senders to a separate list, where you can review them at your leisure. 
+You can also add specific phone numbers or contacts to your "Blocked Contacts" list by going to Settings > Phone > Blocked Contacts.
+ 
+To block spam texts on an Android:
+On Android, the steps may vary slightly depending on your device and version of Android. Still, generally, you can block spam messages by long-pressing on the message and selecting "Block number" or "Report as spam."
+You can also go to your messaging app's settings and look for options related to blocking and filtering messages. Additionally, many Android phones have built-in spam-blocking features, which you can access by going to Settings > Messages > Spam Protection or something similar.
+ 
+Through Your Phone Service Provider
+Check with your phone service provider about their solutions for flagging or blocking unwanted messages. There is always more than one way to stop spam texts on your phone!
+ 
+With Downloadable Apps
+Several apps downloadable for Apple and Android mobile phones detect and block spam text messages. These apps will do the work for you so that you don’t have to manually block each number that sends you a phishing text. While some apps require a paid subscription, many are free to use.
+Free apps we recommend that are downloadable for iPhone and Android users:
+
+Hiya Caller ID and Block 
+Mr. Number 
+Nomorobo
+
+How to Report Spam Text Messages
+Reporting spam text messages can help your carrier and messaging apps identify and block spam messages, reducing the number of unwanted messages you receive.
+
+Copy the message and send it to 7726 (SPAM).
+Report it on the messaging app you use.
+
+On iPhone: If you receive a spam text message on your iPhone, tap and hold on the message and select "Report Junk" from the pop-up menu.
+On Android: If you receive a spam text message on your Android phone, long-press on the message and select "Report Spam" or "Report Junk." This action will notify your messaging app that the message is unwanted.
+
+Report it to the Federal Trade Commission at ReportFraud.ftc.gov.
+
+Don’t Appear Spammy With Texting Base
+Mobile users are increasingly aware of spam text messages. If you run a business, you must ensure that your customers recognize your SMS marketing campaigns as professional and legitimate before they delete or block your number.
+Texting Base offers streamlined, easy-to-use SMS solutions that you (and your customers) can trust. Find out just how much SMS marketing can do for your business by starting your free trial of Texting Base today!
+It’s from an email address or untraceable phone number
+It includes suspicious links
+It contains obvious spelling errors
+It extends an offer that is too good to be true
+It requests personal information
+14 Examples of Spam Messages
+Free Prizes, Gift Cards or Coupons
+Bank Account Verifications
+Texts from Government Agencies
+Order Deliveries
+Texts From Your Own Number
+Credit Card Offers
+Unexpected Job Offers
+Issues With Your Payment Information
+“We’ve Noticed Suspicious Activity”
+Family Emergencies
+Two-Factor Authentications (2FA)
+Texts From Your Boss
+Refunds and Overpayments
+Suspicious Group Texts
+1. Free Prizes, Gift Cards or Coupons
+2. Account Verifications 
+3. Texts from Government Agencies
+4. Order Deliveries
+5. Texts From Your Own Number
+6. Credit Card Offers
+7. Unexpected Job Offers
+8. Issues With Your Payment Information
+9
+. “We’ve Noticed Suspicious Activity”
+10. Family Emergencies
+11. 
+Two-Factor Authentication (2FA)
+12. Texts From Your Boss
+13. Refunds and Overpayments
+14. Suspicious Group Texts
+How to Block and Report Spam Text Messages
+How to Block Spam Text Messages
+On Your Phone
+Through Your Phone Service Provider
+With Downloadable Apps
+ 
+ 
+How to Report Spam Text Messages
+Copy the message and send it to 7726 (SPAM).
+Report it on the messaging app you use.
+On iPhone:
+ If you receive a spam text message on your iPhone, tap and hold on the message and select "Report Junk" from the pop-up menu.
+On Android:
+ If you receive a spam text message on your Android phone, long-press on the message and select "Report Spam" or "Report Junk." This action will notify your messaging app that the message is unwanted.
+Report it to the Federal Trade Commission at 
+.
+Don’t Appear Spammy With Texting Base
+Texting Base offers streamlined, easy-to-use SMS solutions that you (and your customers) can trust. Find out just how much SMS marketing can do for your business by starting your 
+ of Texting Base today!
+
+                                  //  TCPA Compliance
+
+TCPA Compliance
+
+                                  //  TCPA Compliance
+
+TCPA Compliance
+
+                                  //  TCPA Compliance
+
+TCPA Compliance
+Copyright 
+, Texting Base
+Features
+Industries
+
+
+
+Nonprofits
+Hotels
+Restaurants & Bars
+Spas & Salons
+Retail Stores
+Real Estate
+Insurance
+Political
+Travel Agency
+Fundraising
+
+
+
+Churches
+Radio Stations
+Gyms & Fitness
+Pizza
+School SMS
+College & University
+Finance
+eCommerce
+Doctors
+Conference & Events
+
+
+
+Dentists
+Auto Dealerships
+Healthcare
+Hotel Booking
+Dispatch & Logistics
+Sports & Coaches
+Cryptocurrency
+Loans & Banking
+Community Management
+Delivery Service
+
+
+
+
+Nonprofits
+Hotels
+Restaurants & Bars
+Spas & Salons
+Retail Stores
+Real Estate
+Insurance
+Political
+Travel Agency
+Fundraising
+
+Nonprofits
+Hotels
+Restaurants & Bars
+Spas & Salons
+Retail Stores
+Real Estate
+Insurance
+Political
+Travel Agency
+Fundraising
+
+
+Churches
+Radio Stations
+Gyms & Fitness
+Pizza
+School SMS
+College & University
+Finance
+eCommerce
+Doctors
+Conference & Events
+
+Churches
+Radio Stations
+Gyms & Fitness
+Pizza
+School SMS
+College & University
+Finance
+eCommerce
+Doctors
+Conference & Events
+
+
+Dentists
+Auto Dealerships
+Healthcare
+Hotel Booking
+Dispatch & Logistics
+Sports & Coaches
+Cryptocurrency
+Loans & Banking
+Community Management
+Delivery Service
+
+Dentists
+Auto Dealerships
+Healthcare
+Hotel Booking
+Dispatch & Logistics
+Sports & Coaches
+Cryptocurrency
+Loans & Banking
+Community Management
+Delivery Service
+Pricing
+Solutions
+
+Group Texting
+Automated Text Messages
+Long Text Messages
+Online Phone Texting 
+
+Group Texting
+Automated Text Messages
+Long Text Messages
+Online Phone Texting 
+Resources
+
+
+
+SMS messagingSend mass SMS text messages for alerts, support, sales, and notifications.
+MMS messagingUse videos or images to market your business via multimedia messaging.
+International MessagingTap into new markets and reach out to prospective leads across the globe.
+IntegrationsIntegrate Texting Base with all of your existing productivity and workflow apps.
+
+
+
+SMS marketing guideWith this comprehensive guide, learn everything you need to know about SMS marketing.
+BlogKeep up with the world of text marketing and our services on the Texting Base blog.
+TextingBase.orgYour texts with Texting Base make a real impact in children’s lives. Learn more.
+Company InfoGet to know the Texting Base team and what we’re all about and what we do everyday.
+
+
+
+
+SMS messagingSend mass SMS text messages for alerts, support, sales, and notifications.
+MMS messagingUse videos or images to market your business via multimedia messaging.
+International MessagingTap into new markets and reach out to prospective leads across the globe.
+IntegrationsIntegrate Texting Base with all of your existing productivity and workflow apps.
+
+SMS messagingSend mass SMS text messages for alerts, support, sales, and notifications.
+MMS messagingUse videos or images to market your business via multimedia messaging.
+International MessagingTap into new markets and reach out to prospective leads across the globe.
+IntegrationsIntegrate Texting Base with all of your existing productivity and workflow apps.
+
+
+SMS marketing guideWith this comprehensive guide, learn everything you need to know about SMS marketing.
+BlogKeep up with the world of text marketing and our services on the Texting Base blog.
+TextingBase.orgYour texts with Texting Base make a real impact in children’s lives. Learn more.
+Company InfoGet to know the Texting Base team and what we’re all about and what we do everyday.
+
+SMS marketing guideWith this comprehensive guide, learn everything you need to know about SMS marketing.
+BlogKeep up with the world of text marketing and our services on the Texting Base blog.
+TextingBase.orgYour texts with Texting Base make a real impact in children’s lives. Learn more.
+Company InfoGet to know the Texting Base team and what we’re all about and what we do everyday.
+It’s from an email address or untraceable phone number
+It includes suspicious links
+It contains obvious spelling errors
+It extends an offer that is too good to be true
+It requests personal information
+Free Prizes, Gift Cards or Coupons
+Bank Account Verifications
+Texts from Government Agencies
+Order Deliveries
+Texts From Your Own Number
+Credit Card Offers
+Unexpected Job Offers
+Issues With Your Payment Information
+“We’ve Noticed Suspicious Activity”
+Family Emergencies
+Two-Factor Authentications (2FA)
+Texts From Your Boss
+Refunds and Overpayments
+Suspicious Group Texts
+Hiya Caller ID and Block 
+Mr. Number 
+Nomorobo
+Copy the message and send it to 7726 (SPAM).
+Report it on the messaging app you use.
+On iPhone: If you receive a spam text message on your iPhone, tap and hold on the message and select "Report Junk" from the pop-up menu.
+On Android: If you receive a spam text message on your Android phone, long-press on the message and select "Report Spam" or "Report Junk." This action will notify your messaging app that the message is unwanted.
+Report it to the Federal Trade Commission at ReportFraud.ftc.gov.
+Solutions
+
+Group texting
+Automated texting
+Long text massages
+Online phone texting
+
+Group texting
+Automated texting
+Long text massages
+Online phone texting
+Products
+
+SMS messaging
+MMS messaging
+International messaging
+Texting Base features
+Industries
+App integrations
+
+SMS messaging
+MMS messaging
+International messaging
+Texting Base features
+Industries
+App integrations
+Resources
+
+SMS marketing guide
+SMS marketing help center
+Patent information
+Sitemap
+SMS pricing
+
+SMS marketing guide
+SMS marketing help center
+Patent information
+Sitemap
+SMS pricing
+Texting Base
+
+Contact us
+Privacy policy
+Terms of service
+Anti-spam policy
+About Texting Base
+TextingBase.org
+Blog
+
+Contact us
+Privacy policy
+Terms of service
+Anti-spam policy
+About Texting Base
+TextingBase.org
+Blog
+We’ve emailed a one-time link to your primary email address
+Sign inStay updated on your professional worldEmail or PhonePasswordshowForgot password?Sign inorBy clicking Continue, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.Sign in with AppleSign in with a one-time linkSign in with a passkeyWe’ve emailed a one-time link to your primary email addressClick on the link to sign in instantly to your LinkedIn account.If you don't see the email in your inbox, check your spam folder.Resend emailBackNew to LinkedIn? Join nowAgree & Join LinkedInBy clicking Continue, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.LinkedIn© 2024User AgreementPrivacy PolicyCommunity GuidelinesCookie PolicyCopyright PolicySend Feedbackالعربية (Arabic)Čeština (Czech)Dansk (Danish)Deutsch (German)English (English)Español (Spanish)Français (French)हिंदी (Hindi)Bahasa Indonesia (Indonesian)Italiano (Italian)日本語 (Japanese)한국어 (Korean)Bahasa Malaysia (Malay)Nederlands (Dutch)Norsk (Norwegian)Polski (Polish)Português (Portuguese)Română (Romanian)Русский (Russian)Svenska (Swedish)ภาษาไทย (Thai)Tagalog (Tagalog)Türkçe (Turkish)Українська (Ukrainian)简体中文 (Chinese (Simplified))正體中文 (Chinese (Traditional))Language
+Sign inStay updated on your professional worldEmail or PhonePasswordshowForgot password?Sign inorBy clicking Continue, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.Sign in with AppleSign in with a one-time linkSign in with a passkeyWe’ve emailed a one-time link to your primary email addressClick on the link to sign in instantly to your LinkedIn account.If you don't see the email in your inbox, check your spam folder.Resend emailBack
+Sign inStay updated on your professional worldEmail or PhonePasswordshowForgot password?Sign inorBy clicking Continue, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.Sign in with AppleSign in with a one-time linkSign in with a passkey
+Sign inStay updated on your professional world
+Email or Phone
+Passwordshow
+Sign in
+orBy clicking Continue, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.Sign in with AppleSign in with a one-time linkSign in with a passkey
+or
+We’ve emailed a one-time link to your primary email addressClick on the link to sign in instantly to your LinkedIn account.If you don't see the email in your inbox, check your spam folder.Resend emailBack
+We’ve emailed a one-time link to your primary email addressClick on the link to sign in instantly to your LinkedIn account.If you don't see the email in your inbox, check your spam folder.Resend emailBack
+New to LinkedIn? Join now
+Agree & Join LinkedInBy clicking Continue, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.
+Agree & Join LinkedInBy clicking Continue, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.
+Agree & Join LinkedInBy clicking Continue, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.
+LinkedIn© 2024User AgreementPrivacy PolicyCommunity GuidelinesCookie PolicyCopyright PolicySend Feedbackالعربية (Arabic)Čeština (Czech)Dansk (Danish)Deutsch (German)English (English)Español (Spanish)Français (French)हिंदी (Hindi)Bahasa Indonesia (Indonesian)Italiano (Italian)日本語 (Japanese)한국어 (Korean)Bahasa Malaysia (Malay)Nederlands (Dutch)Norsk (Norwegian)Polski (Polish)Português (Portuguese)Română (Romanian)Русский (Russian)Svenska (Swedish)ภาษาไทย (Thai)Tagalog (Tagalog)Türkçe (Turkish)Українська (Ukrainian)简体中文 (Chinese (Simplified))正體中文 (Chinese (Traditional))Language
+User AgreementPrivacy PolicyCommunity GuidelinesCookie PolicyCopyright PolicySend Feedbackالعربية (Arabic)Čeština (Czech)Dansk (Danish)Deutsch (German)English (English)Español (Spanish)Français (French)हिंदी (Hindi)Bahasa Indonesia (Indonesian)Italiano (Italian)日本語 (Japanese)한국어 (Korean)Bahasa Malaysia (Malay)Nederlands (Dutch)Norsk (Norwegian)Polski (Polish)Português (Portuguese)Română (Romanian)Русский (Russian)Svenska (Swedish)ภาษาไทย (Thai)Tagalog (Tagalog)Türkçe (Turkish)Українська (Ukrainian)简体中文 (Chinese (Simplified))正體中文 (Chinese (Traditional))Language
+العربية (Arabic)Čeština (Czech)Dansk (Danish)Deutsch (German)English (English)Español (Spanish)Français (French)हिंदी (Hindi)Bahasa Indonesia (Indonesian)Italiano (Italian)日本語 (Japanese)한국어 (Korean)Bahasa Malaysia (Malay)Nederlands (Dutch)Norsk (Norwegian)Polski (Polish)Português (Portuguese)Română (Romanian)Русский (Russian)Svenska (Swedish)ภาษาไทย (Thai)Tagalog (Tagalog)Türkçe (Turkish)Українська (Ukrainian)简体中文 (Chinese (Simplified))正體中文 (Chinese (Traditional))Language
+العربية (Arabic)Čeština (Czech)Dansk (Danish)Deutsch (German)English (English)Español (Spanish)Français (French)हिंदी (Hindi)Bahasa Indonesia (Indonesian)Italiano (Italian)日本語 (Japanese)한국어 (Korean)Bahasa Malaysia (Malay)Nederlands (Dutch)Norsk (Norwegian)Polski (Polish)Português (Portuguese)Română (Romanian)Русский (Russian)Svenska (Swedish)ภาษาไทย (Thai)Tagalog (Tagalog)Türkçe (Turkish)Українська (Ukrainian)简体中文 (Chinese (Simplified))正體中文 (Chinese (Traditional))
+LinkedIn Login, Sign in | LinkedIn
+Sign in
+Stay updated on your professional world
+By clicking Continue, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.
+Click on the link to sign in instantly to your LinkedIn account.
+If you don't see the email in your inbox, check your spam folder.
+Agree & Join LinkedIn
+By clicking Continue, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.
+LinkedIn© 2024
+User AgreementPrivacy PolicyCommunity GuidelinesCookie PolicyCopyright PolicySend Feedbackالعربية (Arabic)Čeština (Czech)Dansk (Danish)Deutsch (German)English (English)Español (Spanish)Français (French)हिंदी (Hindi)Bahasa Indonesia (Indonesian)Italiano (Italian)日本語 (Japanese)한국어 (Korean)Bahasa Malaysia (Malay)Nederlands (Dutch)Norsk (Norwegian)Polski (Polish)Português (Portuguese)Română (Romanian)Русский (Russian)Svenska (Swedish)ภาษาไทย (Thai)Tagalog (Tagalog)Türkçe (Turkish)Українська (Ukrainian)简体中文 (Chinese (Simplified))正體中文 (Chinese (Traditional))Language
+العربية (Arabic)Čeština (Czech)Dansk (Danish)Deutsch (German)English (English)Español (Spanish)Français (French)हिंदी (Hindi)Bahasa Indonesia (Indonesian)Italiano (Italian)日本語 (Japanese)한국어 (Korean)Bahasa Malaysia (Malay)Nederlands (Dutch)Norsk (Norwegian)Polski (Polish)Português (Portuguese)Română (Romanian)Русский (Russian)Svenska (Swedish)ภาษาไทย (Thai)Tagalog (Tagalog)Türkçe (Turkish)Українська (Ukrainian)简体中文 (Chinese (Simplified))正體中文 (Chinese (Traditional))
+show
+or
+Sign in with Apple
+Sign in with a one-time link
+LinkedIn
+Language
+User Agreement
+Privacy Policy
+Community Guidelines
+Cookie Policy
+Copyright Policy
+Send Feedback
+العربية (Arabic)Čeština (Czech)Dansk (Danish)Deutsch (German)English (English)Español (Spanish)Français (French)हिंदी (Hindi)Bahasa Indonesia (Indonesian)Italiano (Italian)日本語 (Japanese)한국어 (Korean)Bahasa Malaysia (Malay)Nederlands (Dutch)Norsk (Norwegian)Polski (Polish)Português (Portuguese)Română (Romanian)Русский (Russian)Svenska (Swedish)ภาษาไทย (Thai)Tagalog (Tagalog)Türkçe (Turkish)Українська (Ukrainian)简体中文 (Chinese (Simplified))正體中文 (Chinese (Traditional))Language
+العربية (Arabic)
+Čeština (Czech)
+Dansk (Danish)
+Deutsch (German)
+English (English)
+Español (Spanish)
+Français (French)
+हिंदी (Hindi)
+Bahasa Indonesia (Indonesian)
+Italiano (Italian)
+日本語 (Japanese)
+한국어 (Korean)
+Bahasa Malaysia (Malay)
+Nederlands (Dutch)
+Norsk (Norwegian)
+Polski (Polish)
+Português (Portuguese)
+Română (Romanian)
+Русский (Russian)
+Svenska (Swedish)
+ภาษาไทย (Thai)
+Tagalog (Tagalog)
+Türkçe (Turkish)
+Українська (Ukrainian)
+简体中文 (Chinese (Simplified))
+正體中文 (Chinese (Traditional))
+Pinterest
+PinterestWatchExploreLog inSign upPin Builder
+PinterestWatchExploreLog inSign upPin Builder
+PinterestWatchExploreLog inSign upPin Builder
+PinterestWatchExploreLog inSign upPin Builder
+PinterestWatchExploreLog inSign up
+PinterestWatchExploreLog inSign up
+PinterestWatchExplore
+Pinterest
+Pinterest
+Pinterest
+Pinterest
+WatchExplore
+Watch
+Watch
+Watch
+Watch
+Watch
+Watch
+Watch
+Explore
+Explore
+Explore
+Explore
+Explore
+Explore
+Explore
+Log inSign up
+Log in
+Log in
+Log in
+Sign up
+Sign up
+Sign up
+Pin Builder
+Pin Builder
+Pin Builder
+Pin Builder
+Pinterest
+Pin Builder
+FacebookLog in to your Facebook account to share.Phone number or email addressPasswordorForgotten password?English (UK) + Meta © 2024
+FacebookLog in to your Facebook account to share.Phone number or email addressPasswordorForgotten password?English (UK) + Meta © 2024
+Facebook
+Log in to your Facebook account to share.Phone number or email addressPasswordorForgotten password?
+Log in to your Facebook account to share.Phone number or email addressPasswordorForgotten password?
+Log in to your Facebook account to share.
+Log in to your Facebook account to share.
+Phone number or email addressPasswordorForgotten password?
+Phone number or email addressPasswordorForgotten password?
+Phone number or email addressPasswordorForgotten password?
+Password
+or
+or
+Forgotten password?
+Forgotten password?
+Forgotten password?
+English (UK) + Meta © 2024
+English (UK) + Meta © 2024
+English (UK) + 
+ + 
+Log in to your Facebook account to share.Phone number or email addressPasswordorForgotten password?
+English (UK) + 
+Log in to Facebook | Facebook
+Facebook
+Phone number or email addressPassword
+Phone number or email address
+Password
+or
+Meta © 2024
+Phone number or email address
+Password

@@ -1,0 +1,4113 @@
+Find out what to watch out for.
+Learn more
+COVID-19 Consumer Guide
+Bureau/Office:
+Updated:
+
+
+         Skip to main content
+       
+
+        Skip to search
+      
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Browse by
+category
+
+
+
+
+
+Browse by
+bureaus & offices
+
+
+
+
+
+
+
+
+
+
+
+
+  About the FCC 
+
+  About the FCC 
+
+
+
+About the FCC Overview
+What We Do
+Rulemaking Process
+Leadership
+FCC Initiatives
+Find People
+Organizational Charts
+Advisory Committees
+Jobs and Internships
+Contracting
+Strategic Plans & Budgets
+Contact
+FY 2025 Congressional Budget Justification
+Privacy Policy
+Accessibility Program
+
+
+
+
+
+  Proceedings & Actions 
+
+  Proceedings & Actions 
+
+
+
+Proceedings and Actions Overview
+Electronic Comment Filing System (ECFS)
+Commission Documents (EDOCS)
+Most Active Proceedings
+Items on Circulation
+Ex-Parte
+Daily Digest
+Mergers & Transactions
+Auctions
+
+
+
+
+
+  Licensing & Databases 
+
+  Licensing & Databases 
+
+
+
+Overview
+About Licensing
+Databases
+Fees
+Forms
+FCC Registration System (CORES)
+System Alerts & Notifications
+ASR
+CDBS
+CEFS
+COALS
+CORES
+CSRS
+DIRS
+EA
+ECFS
+EDOCS
+ELS
+ETFS
+ETRS
+GenMen
+HAM
+KDB
+KIDVID
+LMS
+ICFS
+NORS
+PIF
+PIRATE
+PSIX-ESIX
+RLD
+TCB
+ULS
+URS
+VPD
+
+
+
+
+
+  Reports & Research 
+
+  Reports & Research 
+
+
+
+Reports and Data Overview
+Reports
+Data
+Guides
+Maps
+Working Papers
+For Developers
+Fiscal Year 2022-2026 Strategic Plan
+Workload Dashboard
+
+
+
+
+
+  News & Events 
+
+  News & Events 
+
+
+
+News and Events Overview
+Headlines
+Commission Meetings
+Events
+Archived Events
+FCC Podcast
+Notes from the FCC
+FCC Blog
+RSS Feeds & Email Signup
+April 2024 Open Commission Meeting
+
+
+
+
+
+  For Consumers 
+
+  For Consumers 
+
+
+
+Help Center Overview
+Consumer Complaint Center
+Disability Rights
+Headlines
+Social Media
+Robocalls
+Consumer Complaint Center
+
+
+
+
+
+
+
+
+
+
+  Consumer 
+
+
+
+  Enforcement 
+
+
+
+  Media 
+
+
+
+  Public Safety 
+
+
+
+  Space 
+
+
+
+  Wireless 
+
+
+
+  Wireline 
+
+
+
+  Offices 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Search
+
+
+
+
+X
+
+Search
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Home
+
+
+Consumer
+
+
+
+
+
+
+COVID-19 Text Scams
+
+
+
+
+
+
+
+
+
+
+
+Español
+한국어
+繁體中文
+Tagalog
+Tiếng Việt
+
+
+
+
+
+
+ 
+
+
+Scam Warning
+As online shopping increases, so do delivery notification scam calls and texts. Find out what to watch out for.
+Providers Warned
+The FCC and FTC demand gateway service providers do their part to stop virus-related scam robocalls or face serious consequences. Learn more.
+Consumer Information
+The FCC COVID-19 Consumer Guide has information about coronavirus scams and how you can avoid becoming a victim, along with helpful tips on cell phone hygiene and optimizing your home wireless network, and more.
+
+  
+
+Sample Delivery Scam Text
+
+
+
+  Text Message
+  Today 9:34 AM
+ 
+  Hi, we are having issues releasing
+  your package
+ 
+  Please update shipping directions
+  ca.trcck.com/.1ebf9d
+ 
+  Reply Stop to Opt Out
+ 
+ 
+ 
+ 
+
+ 
+
+
+Scammers can use links in text messages to install malicious code on your phone or launch a phony webpage to collect personal, health insurance, or financial information for use in other scams. COVID-19 text message scams offer cures, warnings about the need for a test, or "special offers." Do NOT click on links in texts related to the virus, and check cdc.gov/coronavirus for the most current information. 
+According to the Federal Trade Commission's annual Consumer Sentinel Network report, consumers lost approximately $86 million dollars in 2020 as a result of scam texts.
+The FTC posted an alert about a COVID-19 vaccines scam survey. People reported getting emails and text messages asking them to complete a limited-time survey about the Pfizer, Moderna, or AstraZeneca vaccine in exchange for a "free reward," for which they were asked to pay shipping fees. This is a scam. It was a phony survey and there was no reward.
+The IRS's  "Dirty Dozen" scam list for 2021 urges consumers to look out for the red flags of a scam, such as "...any text messages, random incoming phone calls or emails inquiring about bank account information or requesting recipients to click a link or verify data...".  One such scam text begins with "IRS COVID-19 News" and includes a link and instructions for recipients "to register/update your information in order to receive the economic impact payment regardless of your status." The link points to a website designed to look like the IRS's and requests identifying information, including date of birth, social security number and filing status.  It also requests a debit or credit card number to "verify your identity."
+The IRS isn't the only government agency being impersonated. The FCC learned of a text scam claiming to be from the "FCC Financial Care Center" and falsely offering $30,000 in COVID-19 relief. The text is likely a phishing attempt to get banking or other personal information from its victims.
+The Better Business Bureau is warning of a text message scam misrepresenting the Federal Emergency Management Agency (FEMA). In this con, someone pretends to represent the COVID-19 Funeral Assistance Program, preying on grieving families. The scammer claims you qualify for financial assistance but must verify your personal information to "register" you for the program.
+If you think you've been a victim of a coronavirus scam, contact law enforcement immediately.
+The FCC offers the following tips to help you protect yourself from scams, including coronavirus scams:
+
+Do not respond to calls or texts from unknown numbers, or any others that appear suspicious.
+Never share your personal or financial information via email, text messages, or over the phone.
+Be cautious if you're being pressured to share any information or make a payment immediately.
+Scammers often spoof phone numbers to trick you into answering or responding.  Remember that government agencies will never call you to ask for personal information or money.
+Do not click any links in a text message. If a friend sends you a text with a suspicious link that seems out of character, call them to make sure they weren't hacked.
+Always check on a charity (for example, by calling or looking at its actual website) before donating. (Learn more about charity scams.)
+
+For more information about scam calls and texts, visit the FCC Consumer Help Center and the FCC Scam Glossary.
+File coronavirus scam complaints online with the Federal Trade Commission.
+
+
+
+
+Bureau/Office:
+
+
+Consumer and Governmental Affairs
+
+
+
+
+Updated:
+                Sunday, August 29, 2021
+              
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      Text    
+Federal Communications Commission
+45 L Street NE
+Washington, DC 20554
+
+
+
+      Link    
+
+Phone: 1-888-225-5322
+ASL Video Call: 1-844-432-2275
+Fax: 1-866-418-0232
+Contact Us
+Visiting FCC Facilities
+
+
+
+
+
+
+
+
+
+      Link    
+
+Website Policies & Notices
+Privacy Policy
+FOIA
+No Fear Act Data
+Digital Strategy
+Open Government Directive
+Plain Writing Act
+RSS Feeds & Email Updates
+Accessibility
+Vulnerability Disclosure Policy
+USA.gov
+
+
+
+
+
+
+
+
+
+      Text    
+CATEGORIES
+
+
+
+      Link    
+
+About the FCC
+Proceedings & Actions
+Licensing & Databases
+Reports & Research
+News & Events
+For Consumers
+
+
+
+
+
+
+
+
+
+      Text    
+BUREAUS & OFFICES
+
+
+
+      Link    
+
+Consumer
+Enforcement
+Inspector General
+Media
+Public Safety
+Space
+Wireless
+Wireline
+Offices
+
+
+
+
+
+
+
+Twitter
+Facebook
+Youtube
+Instagram
+
+
+
+
+            Federal Communications Commission
+          
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Browse by
+category
+
+
+
+
+
+Browse by
+bureaus & offices
+
+
+
+
+
+
+
+
+
+
+
+
+  About the FCC 
+
+  About the FCC 
+
+
+
+About the FCC Overview
+What We Do
+Rulemaking Process
+Leadership
+FCC Initiatives
+Find People
+Organizational Charts
+Advisory Committees
+Jobs and Internships
+Contracting
+Strategic Plans & Budgets
+Contact
+FY 2025 Congressional Budget Justification
+Privacy Policy
+Accessibility Program
+
+
+
+
+
+  Proceedings & Actions 
+
+  Proceedings & Actions 
+
+
+
+Proceedings and Actions Overview
+Electronic Comment Filing System (ECFS)
+Commission Documents (EDOCS)
+Most Active Proceedings
+Items on Circulation
+Ex-Parte
+Daily Digest
+Mergers & Transactions
+Auctions
+
+
+
+
+
+  Licensing & Databases 
+
+  Licensing & Databases 
+
+
+
+Overview
+About Licensing
+Databases
+Fees
+Forms
+FCC Registration System (CORES)
+System Alerts & Notifications
+ASR
+CDBS
+CEFS
+COALS
+CORES
+CSRS
+DIRS
+EA
+ECFS
+EDOCS
+ELS
+ETFS
+ETRS
+GenMen
+HAM
+KDB
+KIDVID
+LMS
+ICFS
+NORS
+PIF
+PIRATE
+PSIX-ESIX
+RLD
+TCB
+ULS
+URS
+VPD
+
+
+
+
+
+  Reports & Research 
+
+  Reports & Research 
+
+
+
+Reports and Data Overview
+Reports
+Data
+Guides
+Maps
+Working Papers
+For Developers
+Fiscal Year 2022-2026 Strategic Plan
+Workload Dashboard
+
+
+
+
+
+  News & Events 
+
+  News & Events 
+
+
+
+News and Events Overview
+Headlines
+Commission Meetings
+Events
+Archived Events
+FCC Podcast
+Notes from the FCC
+FCC Blog
+RSS Feeds & Email Signup
+April 2024 Open Commission Meeting
+
+
+
+
+
+  For Consumers 
+
+  For Consumers 
+
+
+
+Help Center Overview
+Consumer Complaint Center
+Disability Rights
+Headlines
+Social Media
+Robocalls
+Consumer Complaint Center
+
+
+
+
+
+
+
+
+
+
+  Consumer 
+
+
+
+  Enforcement 
+
+
+
+  Media 
+
+
+
+  Public Safety 
+
+
+
+  Space 
+
+
+
+  Wireless 
+
+
+
+  Wireline 
+
+
+
+  Offices 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Search
+
+
+
+
+X
+
+Search
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Home
+
+
+Consumer
+
+
+
+
+
+
+COVID-19 Text Scams
+
+
+
+
+
+
+
+
+
+
+
+Español
+한국어
+繁體中文
+Tagalog
+Tiếng Việt
+
+
+
+
+
+
+ 
+
+
+Scam Warning
+As online shopping increases, so do delivery notification scam calls and texts. Find out what to watch out for.
+Providers Warned
+The FCC and FTC demand gateway service providers do their part to stop virus-related scam robocalls or face serious consequences. Learn more.
+Consumer Information
+The FCC COVID-19 Consumer Guide has information about coronavirus scams and how you can avoid becoming a victim, along with helpful tips on cell phone hygiene and optimizing your home wireless network, and more.
+
+  
+
+Sample Delivery Scam Text
+
+
+
+  Text Message
+  Today 9:34 AM
+ 
+  Hi, we are having issues releasing
+  your package
+ 
+  Please update shipping directions
+  ca.trcck.com/.1ebf9d
+ 
+  Reply Stop to Opt Out
+ 
+ 
+ 
+ 
+
+ 
+
+
+Scammers can use links in text messages to install malicious code on your phone or launch a phony webpage to collect personal, health insurance, or financial information for use in other scams. COVID-19 text message scams offer cures, warnings about the need for a test, or "special offers." Do NOT click on links in texts related to the virus, and check cdc.gov/coronavirus for the most current information. 
+According to the Federal Trade Commission's annual Consumer Sentinel Network report, consumers lost approximately $86 million dollars in 2020 as a result of scam texts.
+The FTC posted an alert about a COVID-19 vaccines scam survey. People reported getting emails and text messages asking them to complete a limited-time survey about the Pfizer, Moderna, or AstraZeneca vaccine in exchange for a "free reward," for which they were asked to pay shipping fees. This is a scam. It was a phony survey and there was no reward.
+The IRS's  "Dirty Dozen" scam list for 2021 urges consumers to look out for the red flags of a scam, such as "...any text messages, random incoming phone calls or emails inquiring about bank account information or requesting recipients to click a link or verify data...".  One such scam text begins with "IRS COVID-19 News" and includes a link and instructions for recipients "to register/update your information in order to receive the economic impact payment regardless of your status." The link points to a website designed to look like the IRS's and requests identifying information, including date of birth, social security number and filing status.  It also requests a debit or credit card number to "verify your identity."
+The IRS isn't the only government agency being impersonated. The FCC learned of a text scam claiming to be from the "FCC Financial Care Center" and falsely offering $30,000 in COVID-19 relief. The text is likely a phishing attempt to get banking or other personal information from its victims.
+The Better Business Bureau is warning of a text message scam misrepresenting the Federal Emergency Management Agency (FEMA). In this con, someone pretends to represent the COVID-19 Funeral Assistance Program, preying on grieving families. The scammer claims you qualify for financial assistance but must verify your personal information to "register" you for the program.
+If you think you've been a victim of a coronavirus scam, contact law enforcement immediately.
+The FCC offers the following tips to help you protect yourself from scams, including coronavirus scams:
+
+Do not respond to calls or texts from unknown numbers, or any others that appear suspicious.
+Never share your personal or financial information via email, text messages, or over the phone.
+Be cautious if you're being pressured to share any information or make a payment immediately.
+Scammers often spoof phone numbers to trick you into answering or responding.  Remember that government agencies will never call you to ask for personal information or money.
+Do not click any links in a text message. If a friend sends you a text with a suspicious link that seems out of character, call them to make sure they weren't hacked.
+Always check on a charity (for example, by calling or looking at its actual website) before donating. (Learn more about charity scams.)
+
+For more information about scam calls and texts, visit the FCC Consumer Help Center and the FCC Scam Glossary.
+File coronavirus scam complaints online with the Federal Trade Commission.
+
+
+
+
+Bureau/Office:
+
+
+Consumer and Governmental Affairs
+
+
+
+
+Updated:
+                Sunday, August 29, 2021
+              
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Browse by
+category
+
+
+
+
+
+Browse by
+bureaus & offices
+
+
+
+
+
+
+
+
+
+
+
+
+  About the FCC 
+
+  About the FCC 
+
+
+
+About the FCC Overview
+What We Do
+Rulemaking Process
+Leadership
+FCC Initiatives
+Find People
+Organizational Charts
+Advisory Committees
+Jobs and Internships
+Contracting
+Strategic Plans & Budgets
+Contact
+FY 2025 Congressional Budget Justification
+Privacy Policy
+Accessibility Program
+
+
+
+
+
+  Proceedings & Actions 
+
+  Proceedings & Actions 
+
+
+
+Proceedings and Actions Overview
+Electronic Comment Filing System (ECFS)
+Commission Documents (EDOCS)
+Most Active Proceedings
+Items on Circulation
+Ex-Parte
+Daily Digest
+Mergers & Transactions
+Auctions
+
+
+
+
+
+  Licensing & Databases 
+
+  Licensing & Databases 
+
+
+
+Overview
+About Licensing
+Databases
+Fees
+Forms
+FCC Registration System (CORES)
+System Alerts & Notifications
+ASR
+CDBS
+CEFS
+COALS
+CORES
+CSRS
+DIRS
+EA
+ECFS
+EDOCS
+ELS
+ETFS
+ETRS
+GenMen
+HAM
+KDB
+KIDVID
+LMS
+ICFS
+NORS
+PIF
+PIRATE
+PSIX-ESIX
+RLD
+TCB
+ULS
+URS
+VPD
+
+
+
+
+
+  Reports & Research 
+
+  Reports & Research 
+
+
+
+Reports and Data Overview
+Reports
+Data
+Guides
+Maps
+Working Papers
+For Developers
+Fiscal Year 2022-2026 Strategic Plan
+Workload Dashboard
+
+
+
+
+
+  News & Events 
+
+  News & Events 
+
+
+
+News and Events Overview
+Headlines
+Commission Meetings
+Events
+Archived Events
+FCC Podcast
+Notes from the FCC
+FCC Blog
+RSS Feeds & Email Signup
+April 2024 Open Commission Meeting
+
+
+
+
+
+  For Consumers 
+
+  For Consumers 
+
+
+
+Help Center Overview
+Consumer Complaint Center
+Disability Rights
+Headlines
+Social Media
+Robocalls
+Consumer Complaint Center
+
+
+
+
+
+
+
+
+
+
+  Consumer 
+
+
+
+  Enforcement 
+
+
+
+  Media 
+
+
+
+  Public Safety 
+
+
+
+  Space 
+
+
+
+  Wireless 
+
+
+
+  Wireline 
+
+
+
+  Offices 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Search
+
+
+
+
+X
+
+Search
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Browse by
+category
+
+
+
+
+
+Browse by
+bureaus & offices
+
+
+
+
+
+
+
+
+
+
+
+
+  About the FCC 
+
+  About the FCC 
+
+
+
+About the FCC Overview
+What We Do
+Rulemaking Process
+Leadership
+FCC Initiatives
+Find People
+Organizational Charts
+Advisory Committees
+Jobs and Internships
+Contracting
+Strategic Plans & Budgets
+Contact
+FY 2025 Congressional Budget Justification
+Privacy Policy
+Accessibility Program
+
+
+
+
+
+  Proceedings & Actions 
+
+  Proceedings & Actions 
+
+
+
+Proceedings and Actions Overview
+Electronic Comment Filing System (ECFS)
+Commission Documents (EDOCS)
+Most Active Proceedings
+Items on Circulation
+Ex-Parte
+Daily Digest
+Mergers & Transactions
+Auctions
+
+
+
+
+
+  Licensing & Databases 
+
+  Licensing & Databases 
+
+
+
+Overview
+About Licensing
+Databases
+Fees
+Forms
+FCC Registration System (CORES)
+System Alerts & Notifications
+ASR
+CDBS
+CEFS
+COALS
+CORES
+CSRS
+DIRS
+EA
+ECFS
+EDOCS
+ELS
+ETFS
+ETRS
+GenMen
+HAM
+KDB
+KIDVID
+LMS
+ICFS
+NORS
+PIF
+PIRATE
+PSIX-ESIX
+RLD
+TCB
+ULS
+URS
+VPD
+
+
+
+
+
+  Reports & Research 
+
+  Reports & Research 
+
+
+
+Reports and Data Overview
+Reports
+Data
+Guides
+Maps
+Working Papers
+For Developers
+Fiscal Year 2022-2026 Strategic Plan
+Workload Dashboard
+
+
+
+
+
+  News & Events 
+
+  News & Events 
+
+
+
+News and Events Overview
+Headlines
+Commission Meetings
+Events
+Archived Events
+FCC Podcast
+Notes from the FCC
+FCC Blog
+RSS Feeds & Email Signup
+April 2024 Open Commission Meeting
+
+
+
+
+
+  For Consumers 
+
+  For Consumers 
+
+
+
+Help Center Overview
+Consumer Complaint Center
+Disability Rights
+Headlines
+Social Media
+Robocalls
+Consumer Complaint Center
+
+
+
+
+
+
+
+
+
+
+  Consumer 
+
+
+
+  Enforcement 
+
+
+
+  Media 
+
+
+
+  Public Safety 
+
+
+
+  Space 
+
+
+
+  Wireless 
+
+
+
+  Wireline 
+
+
+
+  Offices 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Browse by
+category
+
+
+
+
+
+Browse by
+bureaus & offices
+
+
+
+
+
+
+
+
+
+
+
+
+  About the FCC 
+
+  About the FCC 
+
+
+
+About the FCC Overview
+What We Do
+Rulemaking Process
+Leadership
+FCC Initiatives
+Find People
+Organizational Charts
+Advisory Committees
+Jobs and Internships
+Contracting
+Strategic Plans & Budgets
+Contact
+FY 2025 Congressional Budget Justification
+Privacy Policy
+Accessibility Program
+
+
+
+
+
+  Proceedings & Actions 
+
+  Proceedings & Actions 
+
+
+
+Proceedings and Actions Overview
+Electronic Comment Filing System (ECFS)
+Commission Documents (EDOCS)
+Most Active Proceedings
+Items on Circulation
+Ex-Parte
+Daily Digest
+Mergers & Transactions
+Auctions
+
+
+
+
+
+  Licensing & Databases 
+
+  Licensing & Databases 
+
+
+
+Overview
+About Licensing
+Databases
+Fees
+Forms
+FCC Registration System (CORES)
+System Alerts & Notifications
+ASR
+CDBS
+CEFS
+COALS
+CORES
+CSRS
+DIRS
+EA
+ECFS
+EDOCS
+ELS
+ETFS
+ETRS
+GenMen
+HAM
+KDB
+KIDVID
+LMS
+ICFS
+NORS
+PIF
+PIRATE
+PSIX-ESIX
+RLD
+TCB
+ULS
+URS
+VPD
+
+
+
+
+
+  Reports & Research 
+
+  Reports & Research 
+
+
+
+Reports and Data Overview
+Reports
+Data
+Guides
+Maps
+Working Papers
+For Developers
+Fiscal Year 2022-2026 Strategic Plan
+Workload Dashboard
+
+
+
+
+
+  News & Events 
+
+  News & Events 
+
+
+
+News and Events Overview
+Headlines
+Commission Meetings
+Events
+Archived Events
+FCC Podcast
+Notes from the FCC
+FCC Blog
+RSS Feeds & Email Signup
+April 2024 Open Commission Meeting
+
+
+
+
+
+  For Consumers 
+
+  For Consumers 
+
+
+
+Help Center Overview
+Consumer Complaint Center
+Disability Rights
+Headlines
+Social Media
+Robocalls
+Consumer Complaint Center
+
+
+
+
+
+
+
+
+
+
+  Consumer 
+
+
+
+  Enforcement 
+
+
+
+  Media 
+
+
+
+  Public Safety 
+
+
+
+  Space 
+
+
+
+  Wireless 
+
+
+
+  Wireline 
+
+
+
+  Offices 
+
+
+
+
+
+
+
+
+
+
+
+Browse by
+category
+
+
+
+
+
+Browse by
+bureaus & offices
+
+
+
+
+
+
+
+
+Browse by
+category
+Browse by
+bureaus & offices
+
+
+
+
+  About the FCC 
+
+  About the FCC 
+
+
+
+About the FCC Overview
+What We Do
+Rulemaking Process
+Leadership
+FCC Initiatives
+Find People
+Organizational Charts
+Advisory Committees
+Jobs and Internships
+Contracting
+Strategic Plans & Budgets
+Contact
+FY 2025 Congressional Budget Justification
+Privacy Policy
+Accessibility Program
+
+
+
+
+
+  Proceedings & Actions 
+
+  Proceedings & Actions 
+
+
+
+Proceedings and Actions Overview
+Electronic Comment Filing System (ECFS)
+Commission Documents (EDOCS)
+Most Active Proceedings
+Items on Circulation
+Ex-Parte
+Daily Digest
+Mergers & Transactions
+Auctions
+
+
+
+
+
+  Licensing & Databases 
+
+  Licensing & Databases 
+
+
+
+Overview
+About Licensing
+Databases
+Fees
+Forms
+FCC Registration System (CORES)
+System Alerts & Notifications
+ASR
+CDBS
+CEFS
+COALS
+CORES
+CSRS
+DIRS
+EA
+ECFS
+EDOCS
+ELS
+ETFS
+ETRS
+GenMen
+HAM
+KDB
+KIDVID
+LMS
+ICFS
+NORS
+PIF
+PIRATE
+PSIX-ESIX
+RLD
+TCB
+ULS
+URS
+VPD
+
+
+
+
+
+  Reports & Research 
+
+  Reports & Research 
+
+
+
+Reports and Data Overview
+Reports
+Data
+Guides
+Maps
+Working Papers
+For Developers
+Fiscal Year 2022-2026 Strategic Plan
+Workload Dashboard
+
+
+
+
+
+  News & Events 
+
+  News & Events 
+
+
+
+News and Events Overview
+Headlines
+Commission Meetings
+Events
+Archived Events
+FCC Podcast
+Notes from the FCC
+FCC Blog
+RSS Feeds & Email Signup
+April 2024 Open Commission Meeting
+
+
+
+
+
+  For Consumers 
+
+  For Consumers 
+
+
+
+Help Center Overview
+Consumer Complaint Center
+Disability Rights
+Headlines
+Social Media
+Robocalls
+Consumer Complaint Center
+
+
+
+
+
+
+
+
+
+
+  Consumer 
+
+
+
+  Enforcement 
+
+
+
+  Media 
+
+
+
+  Public Safety 
+
+
+
+  Space 
+
+
+
+  Wireless 
+
+
+
+  Wireline 
+
+
+
+  Offices 
+
+
+
+
+
+
+
+
+
+  About the FCC 
+
+  About the FCC 
+
+
+
+About the FCC Overview
+What We Do
+Rulemaking Process
+Leadership
+FCC Initiatives
+Find People
+Organizational Charts
+Advisory Committees
+Jobs and Internships
+Contracting
+Strategic Plans & Budgets
+Contact
+FY 2025 Congressional Budget Justification
+Privacy Policy
+Accessibility Program
+
+
+
+
+
+  Proceedings & Actions 
+
+  Proceedings & Actions 
+
+
+
+Proceedings and Actions Overview
+Electronic Comment Filing System (ECFS)
+Commission Documents (EDOCS)
+Most Active Proceedings
+Items on Circulation
+Ex-Parte
+Daily Digest
+Mergers & Transactions
+Auctions
+
+
+
+
+
+  Licensing & Databases 
+
+  Licensing & Databases 
+
+
+
+Overview
+About Licensing
+Databases
+Fees
+Forms
+FCC Registration System (CORES)
+System Alerts & Notifications
+ASR
+CDBS
+CEFS
+COALS
+CORES
+CSRS
+DIRS
+EA
+ECFS
+EDOCS
+ELS
+ETFS
+ETRS
+GenMen
+HAM
+KDB
+KIDVID
+LMS
+ICFS
+NORS
+PIF
+PIRATE
+PSIX-ESIX
+RLD
+TCB
+ULS
+URS
+VPD
+
+
+
+
+
+  Reports & Research 
+
+  Reports & Research 
+
+
+
+Reports and Data Overview
+Reports
+Data
+Guides
+Maps
+Working Papers
+For Developers
+Fiscal Year 2022-2026 Strategic Plan
+Workload Dashboard
+
+
+
+
+
+  News & Events 
+
+  News & Events 
+
+
+
+News and Events Overview
+Headlines
+Commission Meetings
+Events
+Archived Events
+FCC Podcast
+Notes from the FCC
+FCC Blog
+RSS Feeds & Email Signup
+April 2024 Open Commission Meeting
+
+
+
+
+
+  For Consumers 
+
+  For Consumers 
+
+
+
+Help Center Overview
+Consumer Complaint Center
+Disability Rights
+Headlines
+Social Media
+Robocalls
+Consumer Complaint Center
+
+
+
+
+
+
+
+
+
+About the FCC Overview
+What We Do
+Rulemaking Process
+Leadership
+FCC Initiatives
+Find People
+Organizational Charts
+Advisory Committees
+Jobs and Internships
+Contracting
+Strategic Plans & Budgets
+Contact
+FY 2025 Congressional Budget Justification
+Privacy Policy
+Accessibility Program
+
+
+
+
+About the FCC Overview
+What We Do
+Rulemaking Process
+Leadership
+FCC Initiatives
+Find People
+Organizational Charts
+Advisory Committees
+Jobs and Internships
+Contracting
+Strategic Plans & Budgets
+Contact
+FY 2025 Congressional Budget Justification
+Privacy Policy
+Accessibility Program
+
+
+
+
+Proceedings and Actions Overview
+Electronic Comment Filing System (ECFS)
+Commission Documents (EDOCS)
+Most Active Proceedings
+Items on Circulation
+Ex-Parte
+Daily Digest
+Mergers & Transactions
+Auctions
+
+
+
+
+Proceedings and Actions Overview
+Electronic Comment Filing System (ECFS)
+Commission Documents (EDOCS)
+Most Active Proceedings
+Items on Circulation
+Ex-Parte
+Daily Digest
+Mergers & Transactions
+Auctions
+
+
+
+
+Overview
+About Licensing
+Databases
+Fees
+Forms
+FCC Registration System (CORES)
+System Alerts & Notifications
+ASR
+CDBS
+CEFS
+COALS
+CORES
+CSRS
+DIRS
+EA
+ECFS
+EDOCS
+ELS
+ETFS
+ETRS
+GenMen
+HAM
+KDB
+KIDVID
+LMS
+ICFS
+NORS
+PIF
+PIRATE
+PSIX-ESIX
+RLD
+TCB
+ULS
+URS
+VPD
+
+
+
+
+Overview
+About Licensing
+Databases
+Fees
+Forms
+FCC Registration System (CORES)
+System Alerts & Notifications
+ASR
+CDBS
+CEFS
+COALS
+CORES
+CSRS
+DIRS
+EA
+ECFS
+EDOCS
+ELS
+ETFS
+ETRS
+GenMen
+HAM
+KDB
+KIDVID
+LMS
+ICFS
+NORS
+PIF
+PIRATE
+PSIX-ESIX
+RLD
+TCB
+ULS
+URS
+VPD
+
+
+
+
+Reports and Data Overview
+Reports
+Data
+Guides
+Maps
+Working Papers
+For Developers
+Fiscal Year 2022-2026 Strategic Plan
+Workload Dashboard
+
+
+
+
+Reports and Data Overview
+Reports
+Data
+Guides
+Maps
+Working Papers
+For Developers
+Fiscal Year 2022-2026 Strategic Plan
+Workload Dashboard
+
+
+
+
+News and Events Overview
+Headlines
+Commission Meetings
+Events
+Archived Events
+FCC Podcast
+Notes from the FCC
+FCC Blog
+RSS Feeds & Email Signup
+April 2024 Open Commission Meeting
+
+
+
+
+News and Events Overview
+Headlines
+Commission Meetings
+Events
+Archived Events
+FCC Podcast
+Notes from the FCC
+FCC Blog
+RSS Feeds & Email Signup
+April 2024 Open Commission Meeting
+
+
+
+
+Help Center Overview
+Consumer Complaint Center
+Disability Rights
+Headlines
+Social Media
+Robocalls
+Consumer Complaint Center
+
+
+
+
+Help Center Overview
+Consumer Complaint Center
+Disability Rights
+Headlines
+Social Media
+Robocalls
+Consumer Complaint Center
+
+
+
+
+
+  Consumer 
+
+
+
+  Enforcement 
+
+
+
+  Media 
+
+
+
+  Public Safety 
+
+
+
+  Space 
+
+
+
+  Wireless 
+
+
+
+  Wireline 
+
+
+
+  Offices 
+
+
+
+
+
+
+
+
+
+
+
+
+Search
+
+
+
+
+X
+
+Search
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Search
+
+
+
+
+X
+
+Search
+
+
+
+
+
+
+
+
+
+
+
+
+
+Search
+
+
+
+
+X
+
+Search
+
+
+
+
+
+
+
+
+
+
+
+Search
+
+
+
+
+
+
+
+
+
+
+
+
+
+Home
+
+
+Consumer
+
+
+
+
+
+
+COVID-19 Text Scams
+
+
+
+
+
+
+
+
+
+
+
+Home
+
+
+Consumer
+
+
+
+
+
+
+COVID-19 Text Scams
+
+
+
+
+
+
+
+
+
+Home
+
+
+Consumer
+
+
+
+
+
+
+COVID-19 Text Scams
+
+
+
+
+
+
+
+Home
+
+
+Consumer
+
+
+
+
+
+
+COVID-19 Text Scams
+
+
+
+
+
+
+Español
+한국어
+繁體中文
+Tagalog
+Tiếng Việt
+
+
+
+
+
+
+ 
+
+
+Scam Warning
+As online shopping increases, so do delivery notification scam calls and texts. Find out what to watch out for.
+Providers Warned
+The FCC and FTC demand gateway service providers do their part to stop virus-related scam robocalls or face serious consequences. Learn more.
+Consumer Information
+The FCC COVID-19 Consumer Guide has information about coronavirus scams and how you can avoid becoming a victim, along with helpful tips on cell phone hygiene and optimizing your home wireless network, and more.
+
+  
+
+Sample Delivery Scam Text
+
+
+
+  Text Message
+  Today 9:34 AM
+ 
+  Hi, we are having issues releasing
+  your package
+ 
+  Please update shipping directions
+  ca.trcck.com/.1ebf9d
+ 
+  Reply Stop to Opt Out
+ 
+ 
+ 
+ 
+
+ 
+
+
+Scammers can use links in text messages to install malicious code on your phone or launch a phony webpage to collect personal, health insurance, or financial information for use in other scams. COVID-19 text message scams offer cures, warnings about the need for a test, or "special offers." Do NOT click on links in texts related to the virus, and check cdc.gov/coronavirus for the most current information. 
+According to the Federal Trade Commission's annual Consumer Sentinel Network report, consumers lost approximately $86 million dollars in 2020 as a result of scam texts.
+The FTC posted an alert about a COVID-19 vaccines scam survey. People reported getting emails and text messages asking them to complete a limited-time survey about the Pfizer, Moderna, or AstraZeneca vaccine in exchange for a "free reward," for which they were asked to pay shipping fees. This is a scam. It was a phony survey and there was no reward.
+The IRS's  "Dirty Dozen" scam list for 2021 urges consumers to look out for the red flags of a scam, such as "...any text messages, random incoming phone calls or emails inquiring about bank account information or requesting recipients to click a link or verify data...".  One such scam text begins with "IRS COVID-19 News" and includes a link and instructions for recipients "to register/update your information in order to receive the economic impact payment regardless of your status." The link points to a website designed to look like the IRS's and requests identifying information, including date of birth, social security number and filing status.  It also requests a debit or credit card number to "verify your identity."
+The IRS isn't the only government agency being impersonated. The FCC learned of a text scam claiming to be from the "FCC Financial Care Center" and falsely offering $30,000 in COVID-19 relief. The text is likely a phishing attempt to get banking or other personal information from its victims.
+The Better Business Bureau is warning of a text message scam misrepresenting the Federal Emergency Management Agency (FEMA). In this con, someone pretends to represent the COVID-19 Funeral Assistance Program, preying on grieving families. The scammer claims you qualify for financial assistance but must verify your personal information to "register" you for the program.
+If you think you've been a victim of a coronavirus scam, contact law enforcement immediately.
+The FCC offers the following tips to help you protect yourself from scams, including coronavirus scams:
+
+Do not respond to calls or texts from unknown numbers, or any others that appear suspicious.
+Never share your personal or financial information via email, text messages, or over the phone.
+Be cautious if you're being pressured to share any information or make a payment immediately.
+Scammers often spoof phone numbers to trick you into answering or responding.  Remember that government agencies will never call you to ask for personal information or money.
+Do not click any links in a text message. If a friend sends you a text with a suspicious link that seems out of character, call them to make sure they weren't hacked.
+Always check on a charity (for example, by calling or looking at its actual website) before donating. (Learn more about charity scams.)
+
+For more information about scam calls and texts, visit the FCC Consumer Help Center and the FCC Scam Glossary.
+File coronavirus scam complaints online with the Federal Trade Commission.
+
+
+
+
+Bureau/Office:
+
+
+Consumer and Governmental Affairs
+
+
+
+
+Updated:
+                Sunday, August 29, 2021
+              
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Español
+한국어
+繁體中文
+Tagalog
+Tiếng Việt
+
+
+
+
+
+
+ 
+
+
+Scam Warning
+As online shopping increases, so do delivery notification scam calls and texts. Find out what to watch out for.
+Providers Warned
+The FCC and FTC demand gateway service providers do their part to stop virus-related scam robocalls or face serious consequences. Learn more.
+Consumer Information
+The FCC COVID-19 Consumer Guide has information about coronavirus scams and how you can avoid becoming a victim, along with helpful tips on cell phone hygiene and optimizing your home wireless network, and more.
+
+  
+
+Sample Delivery Scam Text
+
+
+
+  Text Message
+  Today 9:34 AM
+ 
+  Hi, we are having issues releasing
+  your package
+ 
+  Please update shipping directions
+  ca.trcck.com/.1ebf9d
+ 
+  Reply Stop to Opt Out
+ 
+ 
+ 
+ 
+
+ 
+
+
+Scammers can use links in text messages to install malicious code on your phone or launch a phony webpage to collect personal, health insurance, or financial information for use in other scams. COVID-19 text message scams offer cures, warnings about the need for a test, or "special offers." Do NOT click on links in texts related to the virus, and check cdc.gov/coronavirus for the most current information. 
+According to the Federal Trade Commission's annual Consumer Sentinel Network report, consumers lost approximately $86 million dollars in 2020 as a result of scam texts.
+The FTC posted an alert about a COVID-19 vaccines scam survey. People reported getting emails and text messages asking them to complete a limited-time survey about the Pfizer, Moderna, or AstraZeneca vaccine in exchange for a "free reward," for which they were asked to pay shipping fees. This is a scam. It was a phony survey and there was no reward.
+The IRS's  "Dirty Dozen" scam list for 2021 urges consumers to look out for the red flags of a scam, such as "...any text messages, random incoming phone calls or emails inquiring about bank account information or requesting recipients to click a link or verify data...".  One such scam text begins with "IRS COVID-19 News" and includes a link and instructions for recipients "to register/update your information in order to receive the economic impact payment regardless of your status." The link points to a website designed to look like the IRS's and requests identifying information, including date of birth, social security number and filing status.  It also requests a debit or credit card number to "verify your identity."
+The IRS isn't the only government agency being impersonated. The FCC learned of a text scam claiming to be from the "FCC Financial Care Center" and falsely offering $30,000 in COVID-19 relief. The text is likely a phishing attempt to get banking or other personal information from its victims.
+The Better Business Bureau is warning of a text message scam misrepresenting the Federal Emergency Management Agency (FEMA). In this con, someone pretends to represent the COVID-19 Funeral Assistance Program, preying on grieving families. The scammer claims you qualify for financial assistance but must verify your personal information to "register" you for the program.
+If you think you've been a victim of a coronavirus scam, contact law enforcement immediately.
+The FCC offers the following tips to help you protect yourself from scams, including coronavirus scams:
+
+Do not respond to calls or texts from unknown numbers, or any others that appear suspicious.
+Never share your personal or financial information via email, text messages, or over the phone.
+Be cautious if you're being pressured to share any information or make a payment immediately.
+Scammers often spoof phone numbers to trick you into answering or responding.  Remember that government agencies will never call you to ask for personal information or money.
+Do not click any links in a text message. If a friend sends you a text with a suspicious link that seems out of character, call them to make sure they weren't hacked.
+Always check on a charity (for example, by calling or looking at its actual website) before donating. (Learn more about charity scams.)
+
+For more information about scam calls and texts, visit the FCC Consumer Help Center and the FCC Scam Glossary.
+File coronavirus scam complaints online with the Federal Trade Commission.
+
+
+
+
+Bureau/Office:
+
+
+Consumer and Governmental Affairs
+
+
+
+
+Updated:
+                Sunday, August 29, 2021
+              
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+Scam Warning
+As online shopping increases, so do delivery notification scam calls and texts. Find out what to watch out for.
+Providers Warned
+The FCC and FTC demand gateway service providers do their part to stop virus-related scam robocalls or face serious consequences. Learn more.
+Consumer Information
+The FCC COVID-19 Consumer Guide has information about coronavirus scams and how you can avoid becoming a victim, along with helpful tips on cell phone hygiene and optimizing your home wireless network, and more.
+
+  
+
+Sample Delivery Scam Text
+
+
+
+  Text Message
+  Today 9:34 AM
+ 
+  Hi, we are having issues releasing
+  your package
+ 
+  Please update shipping directions
+  ca.trcck.com/.1ebf9d
+ 
+  Reply Stop to Opt Out
+ 
+ 
+ 
+ 
+
+ 
+
+
+Scammers can use links in text messages to install malicious code on your phone or launch a phony webpage to collect personal, health insurance, or financial information for use in other scams. COVID-19 text message scams offer cures, warnings about the need for a test, or "special offers." Do NOT click on links in texts related to the virus, and check cdc.gov/coronavirus for the most current information. 
+According to the Federal Trade Commission's annual Consumer Sentinel Network report, consumers lost approximately $86 million dollars in 2020 as a result of scam texts.
+The FTC posted an alert about a COVID-19 vaccines scam survey. People reported getting emails and text messages asking them to complete a limited-time survey about the Pfizer, Moderna, or AstraZeneca vaccine in exchange for a "free reward," for which they were asked to pay shipping fees. This is a scam. It was a phony survey and there was no reward.
+The IRS's  "Dirty Dozen" scam list for 2021 urges consumers to look out for the red flags of a scam, such as "...any text messages, random incoming phone calls or emails inquiring about bank account information or requesting recipients to click a link or verify data...".  One such scam text begins with "IRS COVID-19 News" and includes a link and instructions for recipients "to register/update your information in order to receive the economic impact payment regardless of your status." The link points to a website designed to look like the IRS's and requests identifying information, including date of birth, social security number and filing status.  It also requests a debit or credit card number to "verify your identity."
+The IRS isn't the only government agency being impersonated. The FCC learned of a text scam claiming to be from the "FCC Financial Care Center" and falsely offering $30,000 in COVID-19 relief. The text is likely a phishing attempt to get banking or other personal information from its victims.
+The Better Business Bureau is warning of a text message scam misrepresenting the Federal Emergency Management Agency (FEMA). In this con, someone pretends to represent the COVID-19 Funeral Assistance Program, preying on grieving families. The scammer claims you qualify for financial assistance but must verify your personal information to "register" you for the program.
+If you think you've been a victim of a coronavirus scam, contact law enforcement immediately.
+The FCC offers the following tips to help you protect yourself from scams, including coronavirus scams:
+
+Do not respond to calls or texts from unknown numbers, or any others that appear suspicious.
+Never share your personal or financial information via email, text messages, or over the phone.
+Be cautious if you're being pressured to share any information or make a payment immediately.
+Scammers often spoof phone numbers to trick you into answering or responding.  Remember that government agencies will never call you to ask for personal information or money.
+Do not click any links in a text message. If a friend sends you a text with a suspicious link that seems out of character, call them to make sure they weren't hacked.
+Always check on a charity (for example, by calling or looking at its actual website) before donating. (Learn more about charity scams.)
+
+For more information about scam calls and texts, visit the FCC Consumer Help Center and the FCC Scam Glossary.
+File coronavirus scam complaints online with the Federal Trade Commission.
+
+
+
+
+Bureau/Office:
+
+
+Consumer and Governmental Affairs
+
+
+
+
+Updated:
+                Sunday, August 29, 2021
+              
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+Scam Warning
+As online shopping increases, so do delivery notification scam calls and texts. Find out what to watch out for.
+Providers Warned
+The FCC and FTC demand gateway service providers do their part to stop virus-related scam robocalls or face serious consequences. Learn more.
+Consumer Information
+The FCC COVID-19 Consumer Guide has information about coronavirus scams and how you can avoid becoming a victim, along with helpful tips on cell phone hygiene and optimizing your home wireless network, and more.
+
+  
+
+Sample Delivery Scam Text
+
+
+
+  Text Message
+  Today 9:34 AM
+ 
+  Hi, we are having issues releasing
+  your package
+ 
+  Please update shipping directions
+  ca.trcck.com/.1ebf9d
+ 
+  Reply Stop to Opt Out
+ 
+ 
+ 
+ 
+
+ 
+
+
+Scammers can use links in text messages to install malicious code on your phone or launch a phony webpage to collect personal, health insurance, or financial information for use in other scams. COVID-19 text message scams offer cures, warnings about the need for a test, or "special offers." Do NOT click on links in texts related to the virus, and check cdc.gov/coronavirus for the most current information. 
+According to the Federal Trade Commission's annual Consumer Sentinel Network report, consumers lost approximately $86 million dollars in 2020 as a result of scam texts.
+The FTC posted an alert about a COVID-19 vaccines scam survey. People reported getting emails and text messages asking them to complete a limited-time survey about the Pfizer, Moderna, or AstraZeneca vaccine in exchange for a "free reward," for which they were asked to pay shipping fees. This is a scam. It was a phony survey and there was no reward.
+The IRS's  "Dirty Dozen" scam list for 2021 urges consumers to look out for the red flags of a scam, such as "...any text messages, random incoming phone calls or emails inquiring about bank account information or requesting recipients to click a link or verify data...".  One such scam text begins with "IRS COVID-19 News" and includes a link and instructions for recipients "to register/update your information in order to receive the economic impact payment regardless of your status." The link points to a website designed to look like the IRS's and requests identifying information, including date of birth, social security number and filing status.  It also requests a debit or credit card number to "verify your identity."
+The IRS isn't the only government agency being impersonated. The FCC learned of a text scam claiming to be from the "FCC Financial Care Center" and falsely offering $30,000 in COVID-19 relief. The text is likely a phishing attempt to get banking or other personal information from its victims.
+The Better Business Bureau is warning of a text message scam misrepresenting the Federal Emergency Management Agency (FEMA). In this con, someone pretends to represent the COVID-19 Funeral Assistance Program, preying on grieving families. The scammer claims you qualify for financial assistance but must verify your personal information to "register" you for the program.
+If you think you've been a victim of a coronavirus scam, contact law enforcement immediately.
+The FCC offers the following tips to help you protect yourself from scams, including coronavirus scams:
+
+Do not respond to calls or texts from unknown numbers, or any others that appear suspicious.
+Never share your personal or financial information via email, text messages, or over the phone.
+Be cautious if you're being pressured to share any information or make a payment immediately.
+Scammers often spoof phone numbers to trick you into answering or responding.  Remember that government agencies will never call you to ask for personal information or money.
+Do not click any links in a text message. If a friend sends you a text with a suspicious link that seems out of character, call them to make sure they weren't hacked.
+Always check on a charity (for example, by calling or looking at its actual website) before donating. (Learn more about charity scams.)
+
+For more information about scam calls and texts, visit the FCC Consumer Help Center and the FCC Scam Glossary.
+File coronavirus scam complaints online with the Federal Trade Commission.
+
+
+
+
+Bureau/Office:
+
+
+Consumer and Governmental Affairs
+
+
+
+
+Updated:
+                Sunday, August 29, 2021
+              
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+Scam Warning
+As online shopping increases, so do delivery notification scam calls and texts. Find out what to watch out for.
+Providers Warned
+The FCC and FTC demand gateway service providers do their part to stop virus-related scam robocalls or face serious consequences. Learn more.
+Consumer Information
+The FCC COVID-19 Consumer Guide has information about coronavirus scams and how you can avoid becoming a victim, along with helpful tips on cell phone hygiene and optimizing your home wireless network, and more.
+
+  
+
+Sample Delivery Scam Text
+
+
+
+  Text Message
+  Today 9:34 AM
+ 
+  Hi, we are having issues releasing
+  your package
+ 
+  Please update shipping directions
+  ca.trcck.com/.1ebf9d
+ 
+  Reply Stop to Opt Out
+ 
+ 
+ 
+ 
+
+ 
+
+
+Scammers can use links in text messages to install malicious code on your phone or launch a phony webpage to collect personal, health insurance, or financial information for use in other scams. COVID-19 text message scams offer cures, warnings about the need for a test, or "special offers." Do NOT click on links in texts related to the virus, and check cdc.gov/coronavirus for the most current information. 
+According to the Federal Trade Commission's annual Consumer Sentinel Network report, consumers lost approximately $86 million dollars in 2020 as a result of scam texts.
+The FTC posted an alert about a COVID-19 vaccines scam survey. People reported getting emails and text messages asking them to complete a limited-time survey about the Pfizer, Moderna, or AstraZeneca vaccine in exchange for a "free reward," for which they were asked to pay shipping fees. This is a scam. It was a phony survey and there was no reward.
+The IRS's  "Dirty Dozen" scam list for 2021 urges consumers to look out for the red flags of a scam, such as "...any text messages, random incoming phone calls or emails inquiring about bank account information or requesting recipients to click a link or verify data...".  One such scam text begins with "IRS COVID-19 News" and includes a link and instructions for recipients "to register/update your information in order to receive the economic impact payment regardless of your status." The link points to a website designed to look like the IRS's and requests identifying information, including date of birth, social security number and filing status.  It also requests a debit or credit card number to "verify your identity."
+The IRS isn't the only government agency being impersonated. The FCC learned of a text scam claiming to be from the "FCC Financial Care Center" and falsely offering $30,000 in COVID-19 relief. The text is likely a phishing attempt to get banking or other personal information from its victims.
+The Better Business Bureau is warning of a text message scam misrepresenting the Federal Emergency Management Agency (FEMA). In this con, someone pretends to represent the COVID-19 Funeral Assistance Program, preying on grieving families. The scammer claims you qualify for financial assistance but must verify your personal information to "register" you for the program.
+If you think you've been a victim of a coronavirus scam, contact law enforcement immediately.
+The FCC offers the following tips to help you protect yourself from scams, including coronavirus scams:
+
+Do not respond to calls or texts from unknown numbers, or any others that appear suspicious.
+Never share your personal or financial information via email, text messages, or over the phone.
+Be cautious if you're being pressured to share any information or make a payment immediately.
+Scammers often spoof phone numbers to trick you into answering or responding.  Remember that government agencies will never call you to ask for personal information or money.
+Do not click any links in a text message. If a friend sends you a text with a suspicious link that seems out of character, call them to make sure they weren't hacked.
+Always check on a charity (for example, by calling or looking at its actual website) before donating. (Learn more about charity scams.)
+
+For more information about scam calls and texts, visit the FCC Consumer Help Center and the FCC Scam Glossary.
+File coronavirus scam complaints online with the Federal Trade Commission.
+
+
+
+
+Bureau/Office:
+
+
+Consumer and Governmental Affairs
+
+
+
+
+Updated:
+                Sunday, August 29, 2021
+              
+
+
+
+
+
+
+ 
+
+
+Scam Warning
+As online shopping increases, so do delivery notification scam calls and texts. Find out what to watch out for.
+Providers Warned
+The FCC and FTC demand gateway service providers do their part to stop virus-related scam robocalls or face serious consequences. Learn more.
+Consumer Information
+The FCC COVID-19 Consumer Guide has information about coronavirus scams and how you can avoid becoming a victim, along with helpful tips on cell phone hygiene and optimizing your home wireless network, and more.
+
+  
+
+Sample Delivery Scam Text
+
+
+
+  Text Message
+  Today 9:34 AM
+ 
+  Hi, we are having issues releasing
+  your package
+ 
+  Please update shipping directions
+  ca.trcck.com/.1ebf9d
+ 
+  Reply Stop to Opt Out
+ 
+ 
+ 
+ 
+
+ 
+
+
+Scammers can use links in text messages to install malicious code on your phone or launch a phony webpage to collect personal, health insurance, or financial information for use in other scams. COVID-19 text message scams offer cures, warnings about the need for a test, or "special offers." Do NOT click on links in texts related to the virus, and check cdc.gov/coronavirus for the most current information. 
+According to the Federal Trade Commission's annual Consumer Sentinel Network report, consumers lost approximately $86 million dollars in 2020 as a result of scam texts.
+The FTC posted an alert about a COVID-19 vaccines scam survey. People reported getting emails and text messages asking them to complete a limited-time survey about the Pfizer, Moderna, or AstraZeneca vaccine in exchange for a "free reward," for which they were asked to pay shipping fees. This is a scam. It was a phony survey and there was no reward.
+The IRS's  "Dirty Dozen" scam list for 2021 urges consumers to look out for the red flags of a scam, such as "...any text messages, random incoming phone calls or emails inquiring about bank account information or requesting recipients to click a link or verify data...".  One such scam text begins with "IRS COVID-19 News" and includes a link and instructions for recipients "to register/update your information in order to receive the economic impact payment regardless of your status." The link points to a website designed to look like the IRS's and requests identifying information, including date of birth, social security number and filing status.  It also requests a debit or credit card number to "verify your identity."
+The IRS isn't the only government agency being impersonated. The FCC learned of a text scam claiming to be from the "FCC Financial Care Center" and falsely offering $30,000 in COVID-19 relief. The text is likely a phishing attempt to get banking or other personal information from its victims.
+The Better Business Bureau is warning of a text message scam misrepresenting the Federal Emergency Management Agency (FEMA). In this con, someone pretends to represent the COVID-19 Funeral Assistance Program, preying on grieving families. The scammer claims you qualify for financial assistance but must verify your personal information to "register" you for the program.
+If you think you've been a victim of a coronavirus scam, contact law enforcement immediately.
+The FCC offers the following tips to help you protect yourself from scams, including coronavirus scams:
+
+Do not respond to calls or texts from unknown numbers, or any others that appear suspicious.
+Never share your personal or financial information via email, text messages, or over the phone.
+Be cautious if you're being pressured to share any information or make a payment immediately.
+Scammers often spoof phone numbers to trick you into answering or responding.  Remember that government agencies will never call you to ask for personal information or money.
+Do not click any links in a text message. If a friend sends you a text with a suspicious link that seems out of character, call them to make sure they weren't hacked.
+Always check on a charity (for example, by calling or looking at its actual website) before donating. (Learn more about charity scams.)
+
+For more information about scam calls and texts, visit the FCC Consumer Help Center and the FCC Scam Glossary.
+File coronavirus scam complaints online with the Federal Trade Commission.
+
+
+ 
+
+
+Scam Warning
+As online shopping increases, so do delivery notification scam calls and texts. Find out what to watch out for.
+Providers Warned
+The FCC and FTC demand gateway service providers do their part to stop virus-related scam robocalls or face serious consequences. Learn more.
+Consumer Information
+The FCC COVID-19 Consumer Guide has information about coronavirus scams and how you can avoid becoming a victim, along with helpful tips on cell phone hygiene and optimizing your home wireless network, and more.
+
+  
+
+Sample Delivery Scam Text
+
+
+
+  Text Message
+  Today 9:34 AM
+ 
+  Hi, we are having issues releasing
+  your package
+ 
+  Please update shipping directions
+  ca.trcck.com/.1ebf9d
+ 
+  Reply Stop to Opt Out
+ 
+ 
+ 
+ 
+
+ 
+
+
+Scammers can use links in text messages to install malicious code on your phone or launch a phony webpage to collect personal, health insurance, or financial information for use in other scams. COVID-19 text message scams offer cures, warnings about the need for a test, or "special offers." Do NOT click on links in texts related to the virus, and check cdc.gov/coronavirus for the most current information. 
+According to the Federal Trade Commission's annual Consumer Sentinel Network report, consumers lost approximately $86 million dollars in 2020 as a result of scam texts.
+The FTC posted an alert about a COVID-19 vaccines scam survey. People reported getting emails and text messages asking them to complete a limited-time survey about the Pfizer, Moderna, or AstraZeneca vaccine in exchange for a "free reward," for which they were asked to pay shipping fees. This is a scam. It was a phony survey and there was no reward.
+The IRS's  "Dirty Dozen" scam list for 2021 urges consumers to look out for the red flags of a scam, such as "...any text messages, random incoming phone calls or emails inquiring about bank account information or requesting recipients to click a link or verify data...".  One such scam text begins with "IRS COVID-19 News" and includes a link and instructions for recipients "to register/update your information in order to receive the economic impact payment regardless of your status." The link points to a website designed to look like the IRS's and requests identifying information, including date of birth, social security number and filing status.  It also requests a debit or credit card number to "verify your identity."
+The IRS isn't the only government agency being impersonated. The FCC learned of a text scam claiming to be from the "FCC Financial Care Center" and falsely offering $30,000 in COVID-19 relief. The text is likely a phishing attempt to get banking or other personal information from its victims.
+The Better Business Bureau is warning of a text message scam misrepresenting the Federal Emergency Management Agency (FEMA). In this con, someone pretends to represent the COVID-19 Funeral Assistance Program, preying on grieving families. The scammer claims you qualify for financial assistance but must verify your personal information to "register" you for the program.
+If you think you've been a victim of a coronavirus scam, contact law enforcement immediately.
+The FCC offers the following tips to help you protect yourself from scams, including coronavirus scams:
+
+Do not respond to calls or texts from unknown numbers, or any others that appear suspicious.
+Never share your personal or financial information via email, text messages, or over the phone.
+Be cautious if you're being pressured to share any information or make a payment immediately.
+Scammers often spoof phone numbers to trick you into answering or responding.  Remember that government agencies will never call you to ask for personal information or money.
+Do not click any links in a text message. If a friend sends you a text with a suspicious link that seems out of character, call them to make sure they weren't hacked.
+Always check on a charity (for example, by calling or looking at its actual website) before donating. (Learn more about charity scams.)
+
+For more information about scam calls and texts, visit the FCC Consumer Help Center and the FCC Scam Glossary.
+File coronavirus scam complaints online with the Federal Trade Commission.
+
+
+
+Scam Warning
+As online shopping increases, so do delivery notification scam calls and texts. Find out what to watch out for.
+Providers Warned
+The FCC and FTC demand gateway service providers do their part to stop virus-related scam robocalls or face serious consequences. Learn more.
+Consumer Information
+The FCC COVID-19 Consumer Guide has information about coronavirus scams and how you can avoid becoming a victim, along with helpful tips on cell phone hygiene and optimizing your home wireless network, and more.
+
+  
+
+Sample Delivery Scam Text
+
+
+
+  Text Message
+  Today 9:34 AM
+ 
+  Hi, we are having issues releasing
+  your package
+ 
+  Please update shipping directions
+  ca.trcck.com/.1ebf9d
+ 
+  Reply Stop to Opt Out
+ 
+ 
+ 
+ 
+
+ 
+
+
+
+Scam Warning
+As online shopping increases, so do delivery notification scam calls and texts. Find out what to watch out for.
+Providers Warned
+The FCC and FTC demand gateway service providers do their part to stop virus-related scam robocalls or face serious consequences. Learn more.
+Consumer Information
+The FCC COVID-19 Consumer Guide has information about coronavirus scams and how you can avoid becoming a victim, along with helpful tips on cell phone hygiene and optimizing your home wireless network, and more.
+
+
+Sample Delivery Scam Text
+
+
+
+  Text Message
+  Today 9:34 AM
+ 
+  Hi, we are having issues releasing
+  your package
+ 
+  Please update shipping directions
+  ca.trcck.com/.1ebf9d
+ 
+  Reply Stop to Opt Out
+ 
+ 
+ 
+ 
+
+ 
+
+
+
+
+  Text Message
+  Today 9:34 AM
+ 
+  Hi, we are having issues releasing
+  your package
+ 
+  Please update shipping directions
+  ca.trcck.com/.1ebf9d
+ 
+  Reply Stop to Opt Out
+ 
+ 
+ 
+ 
+
+
+
+Bureau/Office:
+
+
+Consumer and Governmental Affairs
+
+
+
+
+Updated:
+                Sunday, August 29, 2021
+              
+
+
+
+
+
+Bureau/Office:
+
+
+Consumer and Governmental Affairs
+
+
+
+
+
+Consumer and Governmental Affairs
+
+
+
+Consumer and Governmental Affairs
+
+Consumer and Governmental Affairs
+
+Updated:
+                Sunday, August 29, 2021
+              
+
+
+
+
+
+
+
+
+
+
+
+
+
+      Text    
+Federal Communications Commission
+45 L Street NE
+Washington, DC 20554
+
+
+
+      Link    
+
+Phone: 1-888-225-5322
+ASL Video Call: 1-844-432-2275
+Fax: 1-866-418-0232
+Contact Us
+Visiting FCC Facilities
+
+
+
+
+
+
+
+
+
+      Link    
+
+Website Policies & Notices
+Privacy Policy
+FOIA
+No Fear Act Data
+Digital Strategy
+Open Government Directive
+Plain Writing Act
+RSS Feeds & Email Updates
+Accessibility
+Vulnerability Disclosure Policy
+USA.gov
+
+
+
+
+
+
+
+
+
+      Text    
+CATEGORIES
+
+
+
+      Link    
+
+About the FCC
+Proceedings & Actions
+Licensing & Databases
+Reports & Research
+News & Events
+For Consumers
+
+
+
+
+
+
+
+
+
+      Text    
+BUREAUS & OFFICES
+
+
+
+      Link    
+
+Consumer
+Enforcement
+Inspector General
+Media
+Public Safety
+Space
+Wireless
+Wireline
+Offices
+
+
+
+
+
+
+
+Twitter
+Facebook
+Youtube
+Instagram
+
+
+
+
+            Federal Communications Commission
+          
+
+
+
+
+
+
+
+
+
+      Text    
+Federal Communications Commission
+45 L Street NE
+Washington, DC 20554
+
+
+
+      Link    
+
+Phone: 1-888-225-5322
+ASL Video Call: 1-844-432-2275
+Fax: 1-866-418-0232
+Contact Us
+Visiting FCC Facilities
+
+
+
+
+
+
+
+
+
+      Link    
+
+Website Policies & Notices
+Privacy Policy
+FOIA
+No Fear Act Data
+Digital Strategy
+Open Government Directive
+Plain Writing Act
+RSS Feeds & Email Updates
+Accessibility
+Vulnerability Disclosure Policy
+USA.gov
+
+
+
+
+
+
+
+
+
+      Text    
+CATEGORIES
+
+
+
+      Link    
+
+About the FCC
+Proceedings & Actions
+Licensing & Databases
+Reports & Research
+News & Events
+For Consumers
+
+
+
+
+
+
+
+
+
+      Text    
+BUREAUS & OFFICES
+
+
+
+      Link    
+
+Consumer
+Enforcement
+Inspector General
+Media
+Public Safety
+Space
+Wireless
+Wireline
+Offices
+
+
+
+
+
+
+
+Twitter
+Facebook
+Youtube
+Instagram
+
+
+
+
+            Federal Communications Commission
+          
+
+
+
+
+
+      Text    
+Federal Communications Commission
+45 L Street NE
+Washington, DC 20554
+
+
+
+      Link    
+
+Phone: 1-888-225-5322
+ASL Video Call: 1-844-432-2275
+Fax: 1-866-418-0232
+Contact Us
+Visiting FCC Facilities
+
+
+
+
+
+
+
+      Text    
+Federal Communications Commission
+45 L Street NE
+Washington, DC 20554
+
+
+
+      Link    
+
+Phone: 1-888-225-5322
+ASL Video Call: 1-844-432-2275
+Fax: 1-866-418-0232
+Contact Us
+Visiting FCC Facilities
+
+
+
+
+
+      Text    
+Federal Communications Commission
+45 L Street NE
+Washington, DC 20554
+
+
+      Text    
+Federal Communications Commission
+45 L Street NE
+Washington, DC 20554
+
+
+      Link    
+
+Phone: 1-888-225-5322
+ASL Video Call: 1-844-432-2275
+Fax: 1-866-418-0232
+Contact Us
+Visiting FCC Facilities
+
+
+
+      Link    
+
+Phone: 1-888-225-5322
+ASL Video Call: 1-844-432-2275
+Fax: 1-866-418-0232
+Contact Us
+Visiting FCC Facilities
+
+Phone: 1-888-225-5322
+ASL Video Call: 1-844-432-2275
+Fax: 1-866-418-0232
+Contact Us
+Visiting FCC Facilities
+
+
+
+
+      Link    
+
+Website Policies & Notices
+Privacy Policy
+FOIA
+No Fear Act Data
+Digital Strategy
+Open Government Directive
+Plain Writing Act
+RSS Feeds & Email Updates
+Accessibility
+Vulnerability Disclosure Policy
+USA.gov
+
+
+
+
+
+
+
+      Link    
+
+Website Policies & Notices
+Privacy Policy
+FOIA
+No Fear Act Data
+Digital Strategy
+Open Government Directive
+Plain Writing Act
+RSS Feeds & Email Updates
+Accessibility
+Vulnerability Disclosure Policy
+USA.gov
+
+
+
+
+
+      Link    
+
+Website Policies & Notices
+Privacy Policy
+FOIA
+No Fear Act Data
+Digital Strategy
+Open Government Directive
+Plain Writing Act
+RSS Feeds & Email Updates
+Accessibility
+Vulnerability Disclosure Policy
+USA.gov
+
+
+
+      Link    
+
+Website Policies & Notices
+Privacy Policy
+FOIA
+No Fear Act Data
+Digital Strategy
+Open Government Directive
+Plain Writing Act
+RSS Feeds & Email Updates
+Accessibility
+Vulnerability Disclosure Policy
+USA.gov
+
+Website Policies & Notices
+Privacy Policy
+FOIA
+No Fear Act Data
+Digital Strategy
+Open Government Directive
+Plain Writing Act
+RSS Feeds & Email Updates
+Accessibility
+Vulnerability Disclosure Policy
+USA.gov
+
+
+
+
+      Text    
+CATEGORIES
+
+
+
+      Link    
+
+About the FCC
+Proceedings & Actions
+Licensing & Databases
+Reports & Research
+News & Events
+For Consumers
+
+
+
+
+
+
+
+      Text    
+CATEGORIES
+
+
+
+      Link    
+
+About the FCC
+Proceedings & Actions
+Licensing & Databases
+Reports & Research
+News & Events
+For Consumers
+
+
+
+
+
+      Text    
+CATEGORIES
+
+
+      Text    
+CATEGORIES
+
+
+      Link    
+
+About the FCC
+Proceedings & Actions
+Licensing & Databases
+Reports & Research
+News & Events
+For Consumers
+
+
+
+      Link    
+
+About the FCC
+Proceedings & Actions
+Licensing & Databases
+Reports & Research
+News & Events
+For Consumers
+
+About the FCC
+Proceedings & Actions
+Licensing & Databases
+Reports & Research
+News & Events
+For Consumers
+
+
+
+
+      Text    
+BUREAUS & OFFICES
+
+
+
+      Link    
+
+Consumer
+Enforcement
+Inspector General
+Media
+Public Safety
+Space
+Wireless
+Wireline
+Offices
+
+
+
+
+
+
+
+      Text    
+BUREAUS & OFFICES
+
+
+
+      Link    
+
+Consumer
+Enforcement
+Inspector General
+Media
+Public Safety
+Space
+Wireless
+Wireline
+Offices
+
+
+
+
+
+      Text    
+BUREAUS & OFFICES
+
+
+      Text    
+BUREAUS & OFFICES
+
+
+      Link    
+
+Consumer
+Enforcement
+Inspector General
+Media
+Public Safety
+Space
+Wireless
+Wireline
+Offices
+
+
+
+      Link    
+
+Consumer
+Enforcement
+Inspector General
+Media
+Public Safety
+Space
+Wireless
+Wireline
+Offices
+
+Consumer
+Enforcement
+Inspector General
+Media
+Public Safety
+Space
+Wireless
+Wireline
+Offices
+
+
+
+Twitter
+Facebook
+Youtube
+Instagram
+
+
+
+
+
+Twitter
+Facebook
+Youtube
+Instagram
+
+
+
+            Federal Communications Commission
+          
+COVID-19 Text Scams | Federal Communications Commission
+
+COVID-19 Text Scams
+
+As online shopping increases, so do delivery notification scam calls and texts. Find out what to watch out for.
+The FCC and FTC demand gateway service providers do their part to stop virus-related scam robocalls or face serious consequences. Learn more.
+The FCC COVID-19 Consumer Guide has information about coronavirus scams and how you can avoid becoming a victim, along with helpful tips on cell phone hygiene and optimizing your home wireless network, and more.
+  
+
+
+  Text Message
+  Today 9:34 AM
+ 
+  Hi, we are having issues releasing
+  your package
+ 
+  Please update shipping directions
+  ca.trcck.com/.1ebf9d
+ 
+  Reply Stop to Opt Out
+ 
+ 
+ 
+ 
+ 
+Scammers can use links in text messages to install malicious code on your phone or launch a phony webpage to collect personal, health insurance, or financial information for use in other scams. COVID-19 text message scams offer cures, warnings about the need for a test, or "special offers." Do NOT click on links in texts related to the virus, and check cdc.gov/coronavirus for the most current information. 
+According to the Federal Trade Commission's annual Consumer Sentinel Network report, consumers lost approximately $86 million dollars in 2020 as a result of scam texts.
+The FTC posted an alert about a COVID-19 vaccines scam survey. People reported getting emails and text messages asking them to complete a limited-time survey about the Pfizer, Moderna, or AstraZeneca vaccine in exchange for a "free reward," for which they were asked to pay shipping fees. This is a scam. It was a phony survey and there was no reward.
+The IRS's  "Dirty Dozen" scam list for 2021 urges consumers to look out for the red flags of a scam, such as "...any text messages, random incoming phone calls or emails inquiring about bank account information or requesting recipients to click a link or verify data...".  One such scam text begins with "IRS COVID-19 News" and includes a link and instructions for recipients "to register/update your information in order to receive the economic impact payment regardless of your status." The link points to a website designed to look like the IRS's and requests identifying information, including date of birth, social security number and filing status.  It also requests a debit or credit card number to "verify your identity."
+The IRS isn't the only government agency being impersonated. The FCC learned of a text scam claiming to be from the "FCC Financial Care Center" and falsely offering $30,000 in COVID-19 relief. The text is likely a phishing attempt to get banking or other personal information from its victims.
+The Better Business Bureau is warning of a text message scam misrepresenting the Federal Emergency Management Agency (FEMA). In this con, someone pretends to represent the COVID-19 Funeral Assistance Program, preying on grieving families. The scammer claims you qualify for financial assistance but must verify your personal information to "register" you for the program.
+If you think you've been a victim of a coronavirus scam, contact law enforcement immediately.
+The FCC offers the following tips to help you protect yourself from scams, including coronavirus scams:
+For more information about scam calls and texts, visit the FCC Consumer Help Center and the FCC Scam Glossary.
+File coronavirus scam complaints online with the Federal Trade Commission.
+
+
+
+Browse by
+category
+
+
+
+
+
+Browse by
+bureaus & offices
+
+
+
+
+
+
+  About the FCC 
+
+  About the FCC 
+
+
+
+About the FCC Overview
+What We Do
+Rulemaking Process
+Leadership
+FCC Initiatives
+Find People
+Organizational Charts
+Advisory Committees
+Jobs and Internships
+Contracting
+Strategic Plans & Budgets
+Contact
+FY 2025 Congressional Budget Justification
+Privacy Policy
+Accessibility Program
+
+
+
+
+
+  Proceedings & Actions 
+
+  Proceedings & Actions 
+
+
+
+Proceedings and Actions Overview
+Electronic Comment Filing System (ECFS)
+Commission Documents (EDOCS)
+Most Active Proceedings
+Items on Circulation
+Ex-Parte
+Daily Digest
+Mergers & Transactions
+Auctions
+
+
+
+
+
+  Licensing & Databases 
+
+  Licensing & Databases 
+
+
+
+Overview
+About Licensing
+Databases
+Fees
+Forms
+FCC Registration System (CORES)
+System Alerts & Notifications
+ASR
+CDBS
+CEFS
+COALS
+CORES
+CSRS
+DIRS
+EA
+ECFS
+EDOCS
+ELS
+ETFS
+ETRS
+GenMen
+HAM
+KDB
+KIDVID
+LMS
+ICFS
+NORS
+PIF
+PIRATE
+PSIX-ESIX
+RLD
+TCB
+ULS
+URS
+VPD
+
+
+
+
+
+  Reports & Research 
+
+  Reports & Research 
+
+
+
+Reports and Data Overview
+Reports
+Data
+Guides
+Maps
+Working Papers
+For Developers
+Fiscal Year 2022-2026 Strategic Plan
+Workload Dashboard
+
+
+
+
+
+  News & Events 
+
+  News & Events 
+
+
+
+News and Events Overview
+Headlines
+Commission Meetings
+Events
+Archived Events
+FCC Podcast
+Notes from the FCC
+FCC Blog
+RSS Feeds & Email Signup
+April 2024 Open Commission Meeting
+
+
+
+
+
+  For Consumers 
+
+  For Consumers 
+
+
+
+Help Center Overview
+Consumer Complaint Center
+Disability Rights
+Headlines
+Social Media
+Robocalls
+Consumer Complaint Center
+
+
+
+
+
+
+
+  Consumer 
+
+
+
+  Enforcement 
+
+
+
+  Media 
+
+
+
+  Public Safety 
+
+
+
+  Space 
+
+
+
+  Wireless 
+
+
+
+  Wireline 
+
+
+
+  Offices 
+
+
+
+
+Español
+한국어
+繁體中文
+Tagalog
+Tiếng Việt
+
+
+Do not respond to calls or texts from unknown numbers, or any others that appear suspicious.
+Never share your personal or financial information via email, text messages, or over the phone.
+Be cautious if you're being pressured to share any information or make a payment immediately.
+Scammers often spoof phone numbers to trick you into answering or responding.  Remember that government agencies will never call you to ask for personal information or money.
+Do not click any links in a text message. If a friend sends you a text with a suspicious link that seems out of character, call them to make sure they weren't hacked.
+Always check on a charity (for example, by calling or looking at its actual website) before donating. (Learn more about charity scams.)
+
+
+Twitter
+Facebook
+Youtube
+Instagram
+
+ About the FCC 
+ About the FCC 
+ Proceedings & Actions 
+ Proceedings & Actions 
+ Licensing & Databases 
+ Licensing & Databases 
+ Reports & Research 
+ Reports & Research 
+ News & Events 
+ News & Events 
+ For Consumers 
+ For Consumers 
+ Consumer 
+ Enforcement 
+ Media 
+ Public Safety 
+ Space 
+ Wireless 
+ Wireline 
+ Offices 
+Search
+COVID-19 Text Scams
+
+
+Browse by
+category
+
+
+
+
+
+Browse by
+bureaus & offices
+
+
+
+
+  About the FCC 
+
+  About the FCC 
+
+
+
+About the FCC Overview
+What We Do
+Rulemaking Process
+Leadership
+FCC Initiatives
+Find People
+Organizational Charts
+Advisory Committees
+Jobs and Internships
+Contracting
+Strategic Plans & Budgets
+Contact
+FY 2025 Congressional Budget Justification
+Privacy Policy
+Accessibility Program
+
+
+
+
+
+  Proceedings & Actions 
+
+  Proceedings & Actions 
+
+
+
+Proceedings and Actions Overview
+Electronic Comment Filing System (ECFS)
+Commission Documents (EDOCS)
+Most Active Proceedings
+Items on Circulation
+Ex-Parte
+Daily Digest
+Mergers & Transactions
+Auctions
+
+
+
+
+
+  Licensing & Databases 
+
+  Licensing & Databases 
+
+
+
+Overview
+About Licensing
+Databases
+Fees
+Forms
+FCC Registration System (CORES)
+System Alerts & Notifications
+ASR
+CDBS
+CEFS
+COALS
+CORES
+CSRS
+DIRS
+EA
+ECFS
+EDOCS
+ELS
+ETFS
+ETRS
+GenMen
+HAM
+KDB
+KIDVID
+LMS
+ICFS
+NORS
+PIF
+PIRATE
+PSIX-ESIX
+RLD
+TCB
+ULS
+URS
+VPD
+
+
+
+
+
+  Reports & Research 
+
+  Reports & Research 
+
+
+
+Reports and Data Overview
+Reports
+Data
+Guides
+Maps
+Working Papers
+For Developers
+Fiscal Year 2022-2026 Strategic Plan
+Workload Dashboard
+
+
+
+
+
+  News & Events 
+
+  News & Events 
+
+
+
+News and Events Overview
+Headlines
+Commission Meetings
+Events
+Archived Events
+FCC Podcast
+Notes from the FCC
+FCC Blog
+RSS Feeds & Email Signup
+April 2024 Open Commission Meeting
+
+
+
+
+
+  For Consumers 
+
+  For Consumers 
+
+
+
+Help Center Overview
+Consumer Complaint Center
+Disability Rights
+Headlines
+Social Media
+Robocalls
+Consumer Complaint Center
+
+
+
+
+
+  Consumer 
+
+
+
+  Enforcement 
+
+
+
+  Media 
+
+
+
+  Public Safety 
+
+
+
+  Space 
+
+
+
+  Wireless 
+
+
+
+  Wireline 
+
+
+
+  Offices 
+
+
+
+Home
+
+
+Consumer
+
+Español
+한국어
+繁體中文
+Tagalog
+Tiếng Việt
+Do not respond to calls or texts from unknown numbers, or any others that appear suspicious.
+Never share your personal or financial information via email, text messages, or over the phone.
+Be cautious if you're being pressured to share any information or make a payment immediately.
+Scammers often spoof phone numbers to trick you into answering or responding.  Remember that government agencies will never call you to ask for personal information or money.
+Do not click any links in a text message. If a friend sends you a text with a suspicious link that seems out of character, call them to make sure they weren't hacked.
+Always check on a charity (for example, by calling or looking at its actual website) before donating. (Learn more about charity scams.)
+Twitter
+Facebook
+Youtube
+Instagram

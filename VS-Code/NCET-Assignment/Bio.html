@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Bio | Nishanth M</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #ffc107;
+      --secondary: #111;
+      --light: #eaeaea;
+      --glow: #ffe082;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Open Sans', sans-serif;
+      background: #0d0d0d;
+      color: var(--light);
+      overflow-x: hidden;
+    }
+
+    header {
+      background: linear-gradient(to right, #0f0f0f, #1d1d1d);
+      padding: 4rem 1rem 2rem;
+      text-align: center;
+      clip-path: polygon(0 0, 100% 0, 100% 85%, 0 100%);
+    }
+
+    header h1 {
+      font-family: 'Lora', serif;
+      font-size: 3.2rem;
+      color: var(--primary);
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      animation: glowTitle 3s ease-in-out infinite;
+    }
+
+    @keyframes glowTitle {
+      0%, 100% { text-shadow: 0 0 10px var(--glow); }
+      50% { text-shadow: 0 0 20px var(--primary), 0 0 10px var(--glow); }
+    }
+
+    .section {
+      padding: 4rem 1.5rem;
+      position: relative;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .skewed-bg {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      transform: skewY(-3deg);
+      transform-origin: top left;
+      background: linear-gradient(to right, #1e1e1e, #151515);
+      z-index: 0;
+    }
+
+    .content {
+      position: relative;
+      z-index: 2;
+    }
+
+    h2 {
+      font-family: 'Lora', serif;
+      font-size: 1.8rem;
+      color: var(--primary);
+      margin-bottom: 1rem;
+      text-transform: uppercase;
+      border-left: 5px solid var(--primary);
+      padding-left: 15px;
+    }
+
+    p, li, dd {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      margin-bottom: 1rem;
+      color: #dcdcdc;
+    }
+
+    ul, ol {
+      padding-left: 2rem;
+      margin-bottom: 2rem;
+    }
+
+    dt {
+      font-weight: bold;
+      color: #ffd54f;
+      margin-top: 1rem;
+    }
+
+    .highlight {
+      color: var(--primary);
+      font-weight: 600;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem;
+      font-size: 0.95rem;
+      color: #aaa;
+    }
+
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2.4rem;
+      }
+
+      h2 {
+        font-size: 1.4rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Nishanth M - Bio</h1>
+  </header>
+
+  <section class="section">
+    <div class="skewed-bg"></div>
+    <div class="content">
+      <h2>About Me</h2>
+      <p>I’m Nishanth, a tech enthusiast deeply invested in Artificial Intelligence, Machine Learning, and creating intuitive frontend interfaces. My academic foundation comes from a B.Tech in AI & Data Science, but my real learning has come from late nights spent building things that excite me. I enjoy connecting the dots between creativity and code—whether that's through deep learning models or engaging UI/UX.</p>
+      <p>One thing that defines me is how I blend design and logic. I love dark-themed designs, Batman-inspired aesthetics, and the challenge of bringing emotion into tech through storytelling. From research tools to frontend dashboards, I’ve worked on diverse projects that reflect both depth and detail.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="skewed-bg"></div>
+    <div class="content">
+      <h2>My Interests</h2>
+      <p>Outside academics, I’m passionate about exploring psychological thrillers, studying superhero lore (especially Batman), writing short-form tech blogs, and gaming. I’m also keen on experimenting with Figma, motion design, and turning abstract thoughts into clean layouts. I think tech is art—and every line of code is a brushstroke.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="skewed-bg"></div>
+    <div class="content">
+      <h2>Favorite Books</h2>
+      <ul>
+        <li><span class="highlight">Rich Dad Poor Dad</span> by Robert Kiyosaki</li>
+        <li><span class="highlight">Atomic Habits</span> by James Clear</li>
+        <li><span class="highlight">The 48 Laws of Power</span> by Robert Greene</li>
+        <li><span class="highlight">Batman: The Long Halloween</span> by Jeph Loeb</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="skewed-bg"></div>
+    <div class="content">
+      <h2>Fun Facts</h2>
+      <ul>
+        <li>I’ve built an end-to-end leaf disease detection system using CNNs and deployed it with a clean UI.</li>
+        <li>I often challenge myself to build full-stack apps within 24–48 hours—because deadlines push ideas.</li>
+        <li>I think of design like cinema: color, layout, and sound (if there’s JS!) all matter to tell a great story.</li>
+      </ul>
+    </div>
+  </section>
+
+  <footer>
+    Crafted with vision & coded with Nishanth.
+  </footer>
+
+</body>
+</html>

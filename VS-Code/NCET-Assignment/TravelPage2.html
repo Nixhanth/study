@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Jammu & Kashmir Travel Guide</title>
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville&family=Lato&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        font-family: 'Lato', sans-serif;
+        background-color: #f8f9fa;
+        color: #333;
+        line-height: 1.6;
+      }
+
+      .navbar {
+        background: linear-gradient(to right, #007b8f, #00b2b2);
+        padding: 15px 30px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+      }
+
+      .logo {
+        font-family: 'Libre Baskerville', serif;
+        color: #fff;
+        font-size: 1.8em;
+        font-weight: bold;
+      }
+
+      .nav-links {
+        display: flex;
+        gap: 20px;
+      }
+
+      .nav-links a {
+        text-decoration: none;
+        color: #fff;
+        font-size: 1em;
+        padding: 8px 14px;
+        border-radius: 5px;
+        transition: all 0.3s ease;
+      }
+
+      .nav-links a:hover {
+        background-color: rgba(255, 255, 255, 0.2);
+      }
+
+      #home {
+        background: linear-gradient(rgba(255, 255, 255, 0.4), rgba(255, 255, 255, 0.6)),
+          url('https://wallpapercave.com/wp/wp6888810.jpg') center/cover no-repeat;
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        padding: 0 20px;
+      }
+
+      #home h1 {
+        font-family: 'Libre Baskerville', serif;
+        font-size: 3em;
+        color: #004e64;
+        margin-bottom: 15px;
+      }
+
+      #home p {
+        max-width: 700px;
+        font-size: 1.2em;
+        color: #333;
+      }
+
+      section {
+        padding: 60px 20px;
+      }
+
+      .section-heading {
+        text-align: center;
+        font-family: 'Libre Baskerville', serif;
+        font-size: 2.5em;
+        margin-bottom: 40px;
+        color: #007b8f;
+      }
+
+      .attractions-grid,
+      .gallery-grid,
+      .about-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 30px;
+        max-width: 1200px;
+        margin: auto;
+      }
+
+      .attraction-card,
+      .about-box,
+      .gallery-item {
+        background-color: #fff;
+        border-radius: 10px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        overflow: hidden;
+        transition: transform 0.3s;
+      }
+
+      .attraction-card:hover,
+      .about-box:hover,
+      .gallery-item:hover {
+        transform: translateY(-5px);
+      }
+
+      .attraction-img {
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+      }
+
+      .attraction-content {
+        padding: 20px;
+      }
+
+      .attraction-content h3 {
+        font-family: 'Libre Baskerville', serif;
+        color: #007b8f;
+        font-size: 1.4em;
+        margin-bottom: 10px;
+      }
+
+      .attraction-content p {
+        font-size: 0.95em;
+        color: #555;
+      }
+
+      .visiting-hours {
+        font-size: 0.85em;
+        color: #555;
+      }
+
+      .back-link {
+        display: inline-block;
+        margin-top: 10px;
+        color: #007b8f;
+        font-size: 0.9em;
+        text-decoration: none;
+      }
+
+      .back-link:hover {
+        text-decoration: underline;
+      }
+
+      .booking-heading,
+      .gallery-heading,
+      .about-title,
+      .contact-title {
+        font-family: 'Libre Baskerville', serif;
+        font-size: 2em;
+        text-align: center;
+        color: #007b8f;
+        margin-bottom: 30px;
+      }
+
+      .booking-form-container {
+        background-color: #fff;
+        padding: 30px;
+        border-radius: 12px;
+        max-width: 600px;
+        margin: auto;
+        box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+      }
+
+      .form-group {
+        margin-bottom: 20px;
+      }
+
+      .form-group label {
+        display: block;
+        margin-bottom: 6px;
+        font-weight: bold;
+        color: #333;
+      }
+
+      .form-group input,
+      .form-group select,
+      .contact-form textarea {
+        width: 100%;
+        padding: 10px;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        font-size: 1em;
+      }
+
+      .submit-btn,
+      .contact-form button {
+        width: 100%;
+        padding: 12px;
+        background-color: #007b8f;
+        color: #fff;
+        border: none;
+        border-radius: 8px;
+        font-size: 1em;
+        cursor: pointer;
+        transition: background 0.3s ease;
+      }
+
+      .submit-btn:hover,
+      .contact-form button:hover {
+        background-color: #005f6b;
+      }
+
+      .gallery-grid img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+      }
+
+      .about-box {
+        padding: 20px;
+      }
+
+      .about-box h3 {
+        font-size: 1.3em;
+        color: #007b8f;
+        margin-bottom: 10px;
+      }
+
+      .about-box p {
+        font-size: 1em;
+        color: #555;
+      }
+
+      #contact-section {
+        background-color: #f2f2f2;
+      }
+
+      .contact-info {
+        text-align: center;
+        font-size: 1em;
+        margin-bottom: 10px;
+        color: #555;
+      }
+
+      .contact-form {
+        margin-top: 20px;
+        max-width: 500px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .contact-form input,
+      .contact-form textarea {
+        width: 100%;
+        padding: 12px;
+        border: none;
+        margin: 10px 0;
+        border-radius: 8px;
+        font-size: 1em;
+        font-family: 'Libre Baskerville', serif;
+        font-size: 1em;
+        color: #888;
+        font-style: italic;
+        letter-spacing: 0.5px;
+      }
+
+      #footer {
+        background-color: #e9ecef;
+        padding: 20px;
+        text-align: center;
+        font-size: 0.9em;
+        color: #555;
+      }
+
+      .social-icons a {
+        margin: 0 10px;
+        color: #007b8f;
+        font-size: 1.2em;
+        transition: transform 0.3s;
+      }
+
+      .social-icons a:hover {
+        transform: scale(1.2);
+        color: #005f6b;
+      }
+
+      @media screen and (max-width: 768px) {
+        .nav-links {
+          flex-direction: column;
+          position: absolute;
+          top: 60px;
+          right: 0;
+          background: #007b8f;
+          width: 200px;
+          display: none;
+        }
+
+        .nav-links.active {
+          display: flex;
+        }
+
+        .menu-toggle {
+          display: block;
+          color: #fff;
+          font-size: 1.5em;
+          cursor: pointer;
+        }
+      }
+
+      .menu-toggle {
+        display: none;
+      }
+    </style>
+  </head>
+  <body>
+     <!-- nav bar -->
+    <nav class="navbar">
+        <div class="logo">JK Explorer</div>
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+        <div class="nav-links" id="navLinks">
+          <a href="#home">Home</a>
+          <a href="#attractions">Attractions</a>
+          <a href="#hotel-booking">Hotels</a>
+          <a href="#gallery-section">Gallery</a>
+          <a href="#about-section">About</a>
+          <a href="#contact-section">Contact</a>
+        </div>
+      </nav>
+      <section id="home">
+        <h1>Welcome to Jammu & Kashmir</h1>
+        <p>
+          "Heaven on Earth" – Embrace the beauty of snow-clad peaks, tranquil
+          lakes, and warm-hearted culture.
+        </p>
+      </section>
+  
+      <!-- collection section -->
+      <section id="attractions">
+        <h2 class="section-heading">Attractions in Jammu & Kashmir</h2>
+  
+        <div class="attractions-grid">
+          <!-- Dal Lake -->
+          <div class="attraction-card">
+            <img
+              src="https://www.tourmyindia.com/states/jammu-kashmir/image/dal-lake-s1.jpg"
+              alt="Dal Lake"
+              class="attraction-img"
+            />
+            <div class="attraction-content">
+              <h3>Dal Lake</h3>
+              <p>
+                Enjoy serene shikara rides on the jewel of Srinagar surrounded by
+                the Himalayas.
+              </p>
+              <p class="visiting-hours">🕒 Visiting Hours: 6:00 AM – 8:00 PM</p>
+              <a href="#attractions" class="back-link">🔙 Back to Attractions</a>
+            </div>
+          </div>
+  
+          <!-- Vaishno Devi -->
+          <div class="attraction-card">
+            <img
+              src="https://www.kashmironline.com/blog/wp-content/uploads/2023/04/Vaishnodevi-1024x572-1.jpg"
+              alt="Vaishno Devi"
+              class="attraction-img"
+            />
+            <div class="attraction-content">
+              <h3>Vaishno Devi</h3>
+              <p>
+                A sacred pilgrimage site nestled in the Trikuta Mountains,
+                attracting millions each year.
+              </p>
+              <p class="visiting-hours">🕒 Open 24/7</p>
+              <a href="#attractions" class="back-link">🔙 Back to Attractions</a>
+            </div>
+          </div>
+  
+          <!-- Gulmarg -->
+          <div class="attraction-card">
+            <img
+              src="https://www.jammukashmircablecar.com/pub/images/gulmarg/gulmarg-gondola00001.jpeg"
+              alt="Gulmarg"
+              class="attraction-img"
+            />
+            <div class="attraction-content">
+              <h3>Gulmarg</h3>
+              <p>
+                Adventure paradise offering skiing, snowboarding and scenic
+                gondola rides.
+              </p>
+              <p class="visiting-hours">🕒 Visiting Hours: 7:00 AM – 5:00 PM</p>
+              <a href="#attractions" class="back-link">🔙 Back to Attractions</a>
+            </div>
+          </div>
+  
+          <!-- Pahalgam -->
+          <div class="attraction-card">
+            <img
+              src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0b/ec/dc/15/aru-city.jpg?w=500&h=-1&s=1"
+              alt="Pahalgam"
+              class="attraction-img"
+            />
+            <div class="attraction-content">
+              <h3>Pahalgam</h3>
+              <p>
+                Relax in lush meadows and pine valleys along the Lidder
+                River—ideal for nature lovers.
+              </p>
+              <p class="visiting-hours">🕒 Visiting Hours: 8:00 AM – 7:00 PM</p>
+              <a href="#attractions" class="back-link">🔙 Back to Attractions</a>
+            </div>
+          </div>
+  
+          <!-- Sonmarg -->
+          <div class="attraction-card">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/a/a2/Sonmarg_rishav7336.jpg"
+              alt="Sonmarg"
+              class="attraction-img"
+            />
+            <div class="attraction-content">
+              <h3>Sonmarg</h3>
+              <p>
+                The 'Meadow of Gold' offers hiking trails and stunning glacier
+                views.
+              </p>
+              <p class="visiting-hours">🕒 Visiting Hours: 6:30 AM – 6:00 PM</p>
+              <a href="#attractions" class="back-link">🔙 Back to Attractions</a>
+            </div>
+          </div>
+  
+          <!-- Mughal Gardens -->
+          <div class="attraction-card">
+            <img
+              src="https://www.kashmironline.com/blog/wp-content/uploads/2022/11/Chashma-Shahi-Srinagar.jpg"
+              alt="Mughal Gardens"
+              class="attraction-img"
+            />
+            <div class="attraction-content">
+              <h3>Mughal Gardens</h3>
+              <p>
+                Stroll through Persian-inspired gardens like Shalimar and Nishat,
+                blooming with heritage.
+              </p>
+              <p class="visiting-hours">🕒 Visiting Hours: 9:00 AM – 7:00 PM</p>
+              <a href="#attractions" class="back-link">🔙 Back to Attractions</a>
+            </div>
+          </div>
+        </div>
+      </section>
+  
+      <!-- hotel booking section -->
+      <section id="hotel-booking">
+        <h2 class="booking-heading">
+          <i class="fa-solid fa-bed"></i> Hotel & Travel Booking
+        </h2>
+  
+        <div class="booking-form-container">
+          <form id="travelForm" onsubmit="submitBooking(event)">
+            <div class="form-group">
+              <label for="fullname"
+                ><i class="fa-solid fa-user"></i> Full Name</label
+              >
+              <input type="text" id="fullname" name="fullname" required />
+            </div>
+  
+            <div class="form-group">
+              <label for="email"
+                ><i class="fa-solid fa-envelope"></i> Email</label
+              >
+              <input type="email" id="email" name="email" required />
+            </div>
+  
+            <div class="form-group">
+              <label for="checkin"
+                ><i class="fa-solid fa-calendar-days"></i> Check-in Date</label
+              >
+              <input type="date" id="checkin" name="checkin" required />
+            </div>
+  
+            <div class="form-group">
+              <label for="checkout"
+                ><i class="fa-solid fa-calendar-day"></i> Check-out Date</label
+              >
+              <input type="date" id="checkout" name="checkout" required />
+            </div>
+  
+            <div class="form-group">
+              <label for="guests"
+                ><i class="fa-solid fa-people-group"></i> Number of Guests</label
+              >
+              <input
+                type="number"
+                id="guests"
+                name="guests"
+                min="1"
+                max="10"
+                required
+              />
+            </div>
+  
+            <button type="submit" class="submit-btn">Book Now</button>
+          </form>
+        </div>
+      </section>
+  
+      <!-- gallery section -->
+      <section id="gallery-section">
+        <h2 class="gallery-heading">
+          <i class="fa-solid fa-image"></i> Explore the Beauty
+        </h2>
+        <div class="gallery-grid">
+          <div class="gallery-item">
+            <img
+              src="https://s7ap1.scene7.com/is/image/incredibleindia/dal-lake-srinagar-jammu-&-kashmir-1-attr-hero?qlt=82&ts=1726816465214"
+              alt="Dal Lake"
+            />
+          </div>
+          <div class="gallery-item">
+            <img
+              src="https://www.kashmirtourpackage.org/wp-content/uploads/2014/03/Gulmarg-Town.jpg"
+              alt="Gulmarg Snow"
+            />
+          </div>
+          <div class="gallery-item">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDxT0CEfdNT6oL3S7J6oL4KI_MVneZ9ctEBg&s"
+              alt="Sonmarg Valley"
+            />
+          </div>
+          <div class="gallery-item">
+            <img
+              src="https://ik.imagekit.io/yd29mwkn4/images/uploads/gallery/large/86555.jpg?tr=w-1080,h-720"
+              alt="Vaishno Devi"
+            />
+          </div>
+          <div class="gallery-item">
+            <img
+              src="https://static.toiimg.com/thumb/msid-117486821,width-1280,height-720,resizemode-4/117486821.jpg"
+              alt="Mughal Gardens"
+            />
+          </div>
+          <div class="gallery-item">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/9/97/Hari_Market_Jammu.JPG"
+              alt="Local Market"
+            />
+          </div>
+        </div>
+      </section>
+  
+      <!-- about section -->
+      <section id="about-section">
+        <h2 class="about-title">
+          <i class="fa-solid fa-book-open"></i> About Jammu & Kashmir
+        </h2>
+        <div class="about-grid">
+          <div class="about-box">
+            <h3>History</h3>
+            <p>
+              Jammu & Kashmir has a rich history shaped by Mughal emperors and the
+              Dogra dynasty. Known as a center of learning and spirituality, its
+              roots run deep in ancient Indian and Persian traditions.
+            </p>
+          </div>
+          <div class="about-box">
+            <h3>Culture</h3>
+            <p>
+              The culture blends Kashmiri handicrafts, warm hospitality, diverse
+              cuisine, and languages like Urdu and Kashmiri. Wazwan, a traditional
+              feast, is world-renowned.
+            </p>
+          </div>
+          <div class="about-box">
+            <h3>Climate</h3>
+            <p>
+              Jammu experiences warm summers, while Kashmir boasts snowy winters
+              and breezy, scenic summers—making it an all-season destination for
+              travelers.
+            </p>
+          </div>
+        </div>
+      </section>
+  
+      <!-- contact section -->
+      <section id="contact-section">
+        <h2 class="contact-title">
+          <i class="fa-solid fa-envelope"></i> Contact Us
+        </h2>
+        <div class="contact-info">Email: visit@jktravel.com</div>
+        <div class="contact-info">Phone: +91 98765 43210</div>
+  
+        <div class="contact-form">
+          <input type="text" placeholder="Your Name" />
+          <textarea rows="4" placeholder="Your Message"></textarea>
+          <button type="submit">Send Message</button>
+        </div>
+      </section>
+  
+      <!-- footer section  -->
+      <section id="footer">
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+        </div>
+        <div>© 2025 Jammu & Kashmir Travel Guide | All Rights Reserved</div>
+      </section>
+
+    <script>
+      function toggleMenu() {
+        document.getElementById("navLinks").classList.toggle("active");
+      }
+
+      function submitBooking(e) {
+        e.preventDefault();
+        const name = document.getElementById("fullname").value;
+        alert(`Thank you, ${name}! Your booking has been received.`);
+        document.getElementById("travelForm").reset();
+      }
+    </script>
+  </body>
+</html>

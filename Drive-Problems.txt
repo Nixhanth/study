@@ -1,0 +1,124 @@
+Singly Linked List:
+1) Count number of nodes
+2) Reverse printing the SLL
+3) Reverse the list (Recursion , Iteration)
+4) Middle node of LL
+5) Detect the loop
+6) Intersection point of two lists
+7) Merge two sorted list
+8) Merge K sorted list
+9) Add two numbers
+10) Find the first/Start node of the loop
+11) Delete nth node from the last
+12) Swap adjacent nodes
+13) Palindrome list/Not
+14) Given a node address delete it?(Note: Head node will not be given)
+15) Reverse every K nodes
+
+Tree:
+1) Inorder, Preorder, Postorder, Levelorder
+2) Mirror tree
+3) Two trees are identical/not
+4) Symmetric tree
+5) Invert the binary tree
+6) Check BT in BST or not
+7) Find the height of the tree
+8) Diameter of a tree
+9) Zigzag order
+10) Path sum from roots to all leaf
+11) No of internal nodes/external nodes/count all nodes
+12) BST creation/deletion
+13) Find the target sum from root to leaf path
+14) Maximum depth of BT
+15) Vertical order/ diagonal order traversal(>10LPA)
+16) Is Subtree
+
+Stack & Queue:
+1) Check valid parenthesis/Balanced parenthesis
+2) Implement stack using queue
+3) Implement queue using stack
+4) Next greater element I & II
+5) Longest rectangle in histogram 
+6) Evaluate postfix expression 
+7) Reverse the array/List/String using stack
+8) Inorder/Preorder/Postorder traversal using stack
+9) Intersection of two list using stack
+10) Deque (double ended queue) - Important
+11) Priority Queue - Important
+12) Implementation of queue in array 
+
+Graph :
+1) Depth First Search
+2) Breath First Search
+3) Create graoh(array of array/List of list/adjacency list)
+4) Shortest path(Dijikstras algo - Negative weight) - Important
+5) Floyd's algo
+Similar problems with some variations(6,7)
+6) Number of Islands
+7) Max no of Islands
+Similar problems with can be asked(8,9)
+8) Rotten oranges
+9) Bipartite graph
+10) Bellman ford algo
+11) Disjoint Set(Kruskals algo)
+12) Topological Sort
+
+Algorithms:
+1) Reverse array
+2) Rotate array K times
+3) Find Max/Min in unsorted array
+4) Find 2nd max/ 3rd max in the unsorted array (Dont use sorting)
+5) Find majority element
+Binary Search:
+6) Peak element
+7) Check whether the array is sorted & rotated
+8) Find the minimum elements in sorted & rotated
+9) Search an element is sorted & rotated
+10) Insertion sort-Binary Search
+11) Search in 2D Matrix I & II
+12) KOKO eating Bananas (Similar problems 6,12)
+
+Two pointers Algorithms
+1) Find target sum in sorted array(Two Sum, 3 Sum)
+2) Remove duplicates from array
+3) Merge two sorted arrays without new array
+4) Find missing no(1,n)
+5) Trapping rain water
+6) Segregate 0's and 1's
+7) Dutch National flag algo/ Segregate 3 Numbers & colors / Sort colors
+8) No of good pairs
+9) No of rectangle interchangeable pairs
+10) Maximum Sum Sub array(Kadane's algo)
+11) Best time to buy & sell stock
+12) Contains most water
+13) Single number
+14) Move zeros
+15) Segregate odd even Numbers
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

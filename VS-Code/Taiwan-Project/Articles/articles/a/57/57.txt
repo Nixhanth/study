@@ -1,0 +1,8030 @@
+Act immediately.
+Top utilities
+Breadcrumb
+What the scam messages look like
+What happens if you click or tap the link
+If you have an Android device
+If you have an iPhone
+What to do if you’ve downloaded the Flubot
+How to protect yourself
+Have you been scammed?
+Publication history
+Read more
+Related news
+Footer menu
+
+Skip to content
+Skip to navigation
+Skip to search
+
+
+
+
+
+
+
+Top utilities
+
+
+News and alerts
+
+
+Contact us
+
+
+
+
+Our other sites
+
+
+ACCC
+
+
+Product Safety
+
+
+NASC
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Search
+
+
+
+
+
+
+Menu
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    Search
+    (required)
+
+
+
+ 
+Search 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Types of scams
+
+
+
+
+
+
+Protect yourself
+
+Expand submenu for "Protect yourself"
+
+
+
+
+
+
+
+Ways to spot and avoid scams
+
+
+
+
+
+What to do if you've been scammed
+
+
+
+
+
+Help someone who's being scammed
+
+
+
+
+
+Attempts to gain your personal information
+
+
+
+
+
+
+
+
+Report a scam
+
+
+
+
+
+
+News & alerts
+
+Expand submenu for "News & alerts"
+
+
+
+
+
+
+
+Browse news & alerts
+
+
+
+
+
+Subscribe to scam alert emails
+
+
+
+
+
+
+
+
+Research and resources
+
+Expand submenu for "Research and resources"
+
+
+
+
+
+
+
+Scam statistics
+
+
+
+
+
+Scam statistics - public beta
+
+
+
+
+
+
+The Little Black Book of Scams
+
+
+
+
+
+Scams Awareness Network
+
+
+
+
+
+Targeting scams report
+
+
+
+
+
+Resources
+
+
+
+
+
+Dealing with business impersonation scams
+
+
+
+
+
+
+Scams Awareness Week 2023
+
+
+
+
+
+
+
+
+About us
+
+Expand submenu for "About us"
+
+
+
+
+
+
+
+Contact us
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+Breadcrumb
+
+Home
+News & alerts
+
+
+
+
+
+Listen
+
+
+
+
+
+
+
+
+
+ 
+
+Missed delivery, call or voicemail (Flubot) scams
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+6 Oct 2021
+
+
+Since August 2021, many Australians have been getting scam text messages about missed calls, voicemails or deliveries. We’ve received over 16,000 reports of these scams.  These scams have also already been a problem overseas in 2021.
+The text messages ask you to tap on a link to download or access something. There are a large number of variants of the Flubot text messages, but often they ask you to download an app to track or organise a time for a delivery, hear a voicemail message, or view photos that have been uploaded. However, the message is fake, there is no delivery, voicemail, or photos uploaded and the app is actually malicious software called Flubot.
+Android phones and iPhones can both receive texts from the Flubot.
+If you receive one of these messages, do not click or tap on the link. Delete the message immediately.
+What the scam messages look like
+
+Scammers are frequently updating the Flubot text message format. We’ll update this page regularly, but we recommend that you  check the @Scamwatch_gov Twitter account  for the most up to date warnings about these messages.
+
+Flubot text messages change regularly
+Flubot scammers are regularly updating the text messages they send out to try and infect your device with Flubot. Recently, we’ve received reports of messages relating to Zoom invites, Google verifications and ‘thank you’ messages from clinics, as well as the major categories.
+Flubot text messages include a link which almost always contains a series of 5-9 random letters and numbers at the end of the link
+As a general rule, if you receive a text message that contains a link, do not click on the link.
+Photo uploads
+Starting in October 2021, some Flubot messages now say that your photos have been uploaded. They provide a link to where the ‘album’ has been uploaded.
+The typical wording of these messages is:
+
+Someone uploaded your | pictures. A whole album is uploaded - | here: consult.priyalco.com/h/?cftlkv">consult.priyalco.com/h/?cftlkv y6j
+
+
+ 
+
+
+Example: An SMS that says someone has uploaded your photos
+We strongly recommend that you never click on the links in these messages. However, if you do accidentally click on this link, we note that this will take you to a page which claims your device is already infected with Flubot and tells you that you need to install a security update to remove Flubot.
+This is a clever trick by scammers; your phone is not infected, but installing the security update will infect your phone as it downloads the Flubot malware.
+Delivery notifications
+Starting in September 2021, many Flubot messages now talk about a delivery. They usually refer to DHL and always ask you to take some form of action in relation to the 'delivery'. We have also started to see reports referring to Amazon deliveries.
+Messages can include:
+
+scheduling a delivery time
+tracking a delivery
+managing a delivery that is 'in transit' or will be 'delivered soon'
+telling you it's your last chance to arrange pick up/delivery of a parcel
+asking you to enter your details to receive a package
+getting 'more information' about your delivery.
+
+Unlike earlier Flubot messages (which are also still circulating), the new text messages may not contain spelling mistakes, so they can be harder to spot. However, they do contain a website link followed by 5-9 random letters and numbers. Here are some examples:
+
+The delivery time for your parcel is 03/09. Check out your options: example.com/g.php?l2r54ya alfal
+Your DHL order ID1842225 will arrive soon. Track progress here
+Your order will be delivered by DHL tomorrow between 11:26 and 14:26. Track progress example.com/n.php?la4pmtf6u yewv
+You have (1) Pending Package! Ref: DHL-6461W Last chance to PICK it up > example.com/t.php?kdnypf0ng0
+You must enter your details 2cc receive your package with DHL crabsunion.com/0axazu.php?gdk642k
+ARRIVAL today: your Amazon package. More INFO at example.com/n.php?la8zvtf0u
+Arriving today: your (d08) Amazon {s7} package. More info at example.com/n.php?ps7gxif4s
+
+
+
+
+ 
+
+
+Example: An SMS that says your order will be delivered soon
+
+
+ 
+
+
+Example: This SMS says it's your last chance to pick up a pending package.
+
+
+ 
+
+
+Example: This SMS says that a parcel is coming today.
+
+
+ 
+
+
+Example: SMS that claims you have 2 packages and it is your last chance to collect.
+
+
+ 
+
+
+Example: This SMS asks you to click to track a package.
+
+Voicemail and missed call notifications (August 2021)
+Missed call and voicemail messages started circulating in Australia in August 2021. They often begin with 5-9 random lowercase letters or numbers, then say you had a missed call or voicemail message.
+The text message often includes several misspellings. Here are some examples.
+
+ab12c3 Nfw voice message received
+gh6tr7 Voicemail message received
+x78y9z New oozce-message received
+
+After saying you have a missed call, voicemail or message, the messages include a link. The message may also say the voicemail message will be automatically deleted if you don’t access it.
+
+
+
+ 
+
+
+
+Example: Android's spam/blocked folder with several scam messages 
+
+
+ 
+
+
+
+Example: A scam message saying that a voicemail message was received.
+
+
+ 
+
+
+
+Example: A fake voice message notification on an iPhone
+
+
+ 
+
+
+
+Example: A text message saying that the recipient missed a call. 
+
+
+ 
+
+
+
+Example: An iPhone notification showing a scam message about a missed call.
+
+What happens if you click or tap the link
+Clicking/tapping the link could lead to downloading malware (malicious software) to your phone.
+Here's what each type of scam looks like.
+For photo upload texts
+You'll see a screen with:
+
+a warning that your device has been infected with Flubot
+a button or link that asks you to 'install security update'
+
+The page sometimes says that a window may appear preventing the installation and that you should enable the instillation via your devices settings.
+For delivery texts
+You'll see a screen with:
+
+stolen DHL / courier branding
+a button or link asking you to download an app to track your delivery's progress
+
+The page sometimes says your phone may flag the app as suspicious and that you should ignore this warning.
+For voicemail/missed call texts
+You'll see a screen with:
+
+your phone number
+a note saying how long the fake message is (such as 2 minutes and 34 seconds)
+a link to 'Download voicemail app' and instructions to enable the download of the application if this was blocked initially by your phone.
+
+If you have an Android device
+If you have an Android device, it will download an application called Voicemail71.apk, Update42.apk’ or DHL34.apk. This application is malware.
+You would then be asked to install the application.
+The landing page that fraudulently states your device is infected with Flubot can look like this:
+
+ 
+
+
+The landing page that asks you to download the fake DHL application can look like this:
+
+ 
+
+
+The application may be able to:
+
+read your text messages
+send text messages from your phone
+make phone calls from your number
+access your contacts
+
+Installing the software is likely to give scammers access to your passwords and accounts. They may be able to use this information to steal your money or personal information.
+It will also ask other infected Australian phones to send Flubot messages to the numbers it steals from your phone, continuing and expanding the scam.
+If you have an iPhone
+If you have an iPhone, you may see a link to download software. This software isn’t the same as Flubot, but it can still damage your device.
+What to do if you’ve downloaded the Flubot
+
+Act immediately. If you have already clicked the link to download the application, your passwords and online accounts are now at risk from hackers.
+
+Don't enter any passwords or log into any accounts until you have followed the recommended steps. If you need to check your online banking, use a different device to do so.
+Clean your device
+Cleaning your device using the steps recommended will remove the malicious software from your device.
+To clean your device, you can:
+
+contact an IT professional
+download official Android anti-virus software through the Google Play Store
+perform a factory reset of the device, as soon as possible.
+
+The best way to make sure that your phone is clean is to use the 'Erase all Content and Settings' or 'Factory reset' features. The exact name of the feature will depend on the device you have. Performing this reset of your device will delete all of your data including photos, messages, and authentication applications.
+When performing a factory reset it's important that you don't restore from any backups created after you downloaded the app, as they will be infected.
+Change your passwords and secure your information
+If you have logged in to any accounts or apps using a password since downloading the app, you need to change your passwords.
+If you have used the same passwords for any other accounts, you also need to change those passwords.
+Contact your bank and ensure your accounts are secure.
+How to protect yourself
+
+Do not click on links in text messages that contain a link with a series of random numbers and letters.
+Do not call back the individual who sent the text. It’s unlikely that they are a scammer or criminal. Scammers can disguise their caller ID as legitimate numbers to carry out these scams. This is also known as spoofing.
+Delete the message immediately.
+Learn more about FluBot scams and other relevant phone scams  at the IDCARE website .
+
+Have you been scammed?
+
+Make a report to  ReportCyber if you have been a victim of this cybercrime.
+We encourage you to report scams to the ACCC via the report a scam page. This helps us to warn people about current scams, monitor trends and disrupt scams where possible. Please include details of the scam contact you received, for example by including the email or screenshot.
+If you have lost personal information to a scammer and are concerned, you can  contact IDCARE.
+Spread the word to your friends and family to protect them.
+
+Publication history
+
+23 August 2021: We first published this alert about Flubot.
+7 September 2021: We updated this alert with more information about fake parcel delivery messages.
+22 September: We updated this alert with more information about messages relating to Amazon
+7 October: We updated this alert with more information about photo upload texts and information about Flubot scammers regularly updating their text message wording.
+
+
+
+
+Read more
+
+
+
+
+ 
+
+
+
+ 
+Attempts to gain your personal information
+
+
+
+
+Scammers use all kinds of sneaky approaches to steal your personal details. Once obtained, they can use your identity to commit fraudulent activities such as using your credit card or opening a bank account.
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+ 
+Impersonation scams
+
+
+
+
+Identity theft is a type of fraud that involves using someone else's identity to steal money or gain other benefits.
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+ 
+Phishing
+
+
+
+
+Phishing scams are attempts by scammers to trick you into giving out your personal information such as your bank account numbers, passwords and credit card numbers.
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+ 
+Hacking
+
+
+
+
+Hacking occurs when a scammer gains access to your personal information by using technology to break into your computer, mobile device or network.
+
+
+
+
+
+
+
+
+
+Related news
+
+
+
+ 
+National Anti-Scam Centre warns of spike in scams threatening Chinese students
+
+
+
+
+
+21 Sep 2023
+
+
+
+
+
+
+
+ 
+Scam alert - new scam targets customers of loyalty points programs
+
+
+
+
+
+25 Jul 2023
+
+
+
+
+
+
+
+ 
+National Anti-Scam Centre
+
+
+
+
+
+2 Jun 2023
+
+
+
+
+
+
+
+ 
+ACCC calls for united front as scammers steal over $3bn from Australians
+
+
+
+
+
+17 Apr 2023
+
+
+
+
+
+
+
+ 
+ Bank impersonation scams robbing Australians of their life savings
+
+
+
+
+
+30 Mar 2023
+
+
+
+
+
+View more news & alerts
+
+
+
+
+
+
+
+
+
+
+
+
+
+Subscribe for email alerts on the latest scams.
+      
+       
+    
+
+Subscribe to email alerts
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ Follow Scamwatch on Twitter
+
+
+
+ 
+ Follow ACCC on Instagram
+ 
+ Scams Awareness Week videos on Youtube
+
+
+
+
+
+
+
+The ACCC acknowledges the Traditional Custodians of the lands across Australia on which we live and work. We acknowledge their connection to this Country and pay our respect to Elders past, present and emerging.
+
+
+
+Footer menu
+
+
+Privacy
+
+
+Disclaimer
+
+
+Accessibility
+
+
+Vulnerability disclosure
+
+
+
+
+
+
+
+
+
+
+
+
+Top utilities
+
+
+News and alerts
+
+
+Contact us
+
+
+
+
+Our other sites
+
+
+ACCC
+
+
+Product Safety
+
+
+NASC
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Search
+
+
+
+
+
+
+Menu
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    Search
+    (required)
+
+
+
+ 
+Search 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Types of scams
+
+
+
+
+
+
+Protect yourself
+
+Expand submenu for "Protect yourself"
+
+
+
+
+
+
+
+Ways to spot and avoid scams
+
+
+
+
+
+What to do if you've been scammed
+
+
+
+
+
+Help someone who's being scammed
+
+
+
+
+
+Attempts to gain your personal information
+
+
+
+
+
+
+
+
+Report a scam
+
+
+
+
+
+
+News & alerts
+
+Expand submenu for "News & alerts"
+
+
+
+
+
+
+
+Browse news & alerts
+
+
+
+
+
+Subscribe to scam alert emails
+
+
+
+
+
+
+
+
+Research and resources
+
+Expand submenu for "Research and resources"
+
+
+
+
+
+
+
+Scam statistics
+
+
+
+
+
+Scam statistics - public beta
+
+
+
+
+
+
+The Little Black Book of Scams
+
+
+
+
+
+Scams Awareness Network
+
+
+
+
+
+Targeting scams report
+
+
+
+
+
+Resources
+
+
+
+
+
+Dealing with business impersonation scams
+
+
+
+
+
+
+Scams Awareness Week 2023
+
+
+
+
+
+
+
+
+About us
+
+Expand submenu for "About us"
+
+
+
+
+
+
+
+Contact us
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Top utilities
+
+
+News and alerts
+
+
+Contact us
+
+
+
+
+Our other sites
+
+
+ACCC
+
+
+Product Safety
+
+
+NASC
+
+
+
+
+
+
+
+
+
+Top utilities
+
+
+News and alerts
+
+
+Contact us
+
+
+
+
+Our other sites
+
+
+ACCC
+
+
+Product Safety
+
+
+NASC
+
+
+
+
+
+
+
+Top utilities
+
+
+News and alerts
+
+
+Contact us
+
+
+
+
+Our other sites
+
+
+ACCC
+
+
+Product Safety
+
+
+NASC
+
+
+
+
+Our other sites
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Search
+
+
+
+
+
+
+Menu
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    Search
+    (required)
+
+
+
+ 
+Search 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Types of scams
+
+
+
+
+
+
+Protect yourself
+
+Expand submenu for "Protect yourself"
+
+
+
+
+
+
+
+Ways to spot and avoid scams
+
+
+
+
+
+What to do if you've been scammed
+
+
+
+
+
+Help someone who's being scammed
+
+
+
+
+
+Attempts to gain your personal information
+
+
+
+
+
+
+
+
+Report a scam
+
+
+
+
+
+
+News & alerts
+
+Expand submenu for "News & alerts"
+
+
+
+
+
+
+
+Browse news & alerts
+
+
+
+
+
+Subscribe to scam alert emails
+
+
+
+
+
+
+
+
+Research and resources
+
+Expand submenu for "Research and resources"
+
+
+
+
+
+
+
+Scam statistics
+
+
+
+
+
+Scam statistics - public beta
+
+
+
+
+
+
+The Little Black Book of Scams
+
+
+
+
+
+Scams Awareness Network
+
+
+
+
+
+Targeting scams report
+
+
+
+
+
+Resources
+
+
+
+
+
+Dealing with business impersonation scams
+
+
+
+
+
+
+Scams Awareness Week 2023
+
+
+
+
+
+
+
+
+About us
+
+Expand submenu for "About us"
+
+
+
+
+
+
+
+Contact us
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Search
+
+
+
+
+
+
+Menu
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    Search
+    (required)
+
+
+
+ 
+Search 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Search
+
+
+
+
+
+
+Menu
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    Search
+    (required)
+
+
+
+ 
+Search 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Search
+
+
+
+
+
+
+Menu
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    Search
+    (required)
+
+
+
+ 
+Search 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Search
+
+
+
+
+
+
+Menu
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    Search
+    (required)
+
+
+
+ 
+Search 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    Search
+    (required)
+
+
+
+ 
+Search 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    Search
+    (required)
+
+
+
+ 
+Search 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    Search
+    (required)
+
+
+
+ 
+Search 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    Search
+    (required)
+
+
+
+ 
+Search 
+
+
+
+
+
+
+
+
+
+
+
+
+
+    Search
+    (required)
+
+
+
+ 
+Search 
+
+
+
+
+
+
+
+
+    Search
+    (required)
+
+
+
+ 
+Search 
+
+
+
+
+
+    Search
+    (required)
+
+
+
+ 
+Search 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Types of scams
+
+
+
+
+
+
+Protect yourself
+
+Expand submenu for "Protect yourself"
+
+
+
+
+
+
+
+Ways to spot and avoid scams
+
+
+
+
+
+What to do if you've been scammed
+
+
+
+
+
+Help someone who's being scammed
+
+
+
+
+
+Attempts to gain your personal information
+
+
+
+
+
+
+
+
+Report a scam
+
+
+
+
+
+
+News & alerts
+
+Expand submenu for "News & alerts"
+
+
+
+
+
+
+
+Browse news & alerts
+
+
+
+
+
+Subscribe to scam alert emails
+
+
+
+
+
+
+
+
+Research and resources
+
+Expand submenu for "Research and resources"
+
+
+
+
+
+
+
+Scam statistics
+
+
+
+
+
+Scam statistics - public beta
+
+
+
+
+
+
+The Little Black Book of Scams
+
+
+
+
+
+Scams Awareness Network
+
+
+
+
+
+Targeting scams report
+
+
+
+
+
+Resources
+
+
+
+
+
+Dealing with business impersonation scams
+
+
+
+
+
+
+Scams Awareness Week 2023
+
+
+
+
+
+
+
+
+About us
+
+Expand submenu for "About us"
+
+
+
+
+
+
+
+Contact us
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Types of scams
+
+
+
+
+
+
+Protect yourself
+
+Expand submenu for "Protect yourself"
+
+
+
+
+
+
+
+Ways to spot and avoid scams
+
+
+
+
+
+What to do if you've been scammed
+
+
+
+
+
+Help someone who's being scammed
+
+
+
+
+
+Attempts to gain your personal information
+
+
+
+
+
+
+
+
+Report a scam
+
+
+
+
+
+
+News & alerts
+
+Expand submenu for "News & alerts"
+
+
+
+
+
+
+
+Browse news & alerts
+
+
+
+
+
+Subscribe to scam alert emails
+
+
+
+
+
+
+
+
+Research and resources
+
+Expand submenu for "Research and resources"
+
+
+
+
+
+
+
+Scam statistics
+
+
+
+
+
+Scam statistics - public beta
+
+
+
+
+
+
+The Little Black Book of Scams
+
+
+
+
+
+Scams Awareness Network
+
+
+
+
+
+Targeting scams report
+
+
+
+
+
+Resources
+
+
+
+
+
+Dealing with business impersonation scams
+
+
+
+
+
+
+Scams Awareness Week 2023
+
+
+
+
+
+
+
+
+About us
+
+Expand submenu for "About us"
+
+
+
+
+
+
+
+Contact us
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Types of scams
+
+
+
+
+
+
+Protect yourself
+
+Expand submenu for "Protect yourself"
+
+
+
+
+
+
+
+Ways to spot and avoid scams
+
+
+
+
+
+What to do if you've been scammed
+
+
+
+
+
+Help someone who's being scammed
+
+
+
+
+
+Attempts to gain your personal information
+
+
+
+
+
+
+
+
+Report a scam
+
+
+
+
+
+
+News & alerts
+
+Expand submenu for "News & alerts"
+
+
+
+
+
+
+
+Browse news & alerts
+
+
+
+
+
+Subscribe to scam alert emails
+
+
+
+
+
+
+
+
+Research and resources
+
+Expand submenu for "Research and resources"
+
+
+
+
+
+
+
+Scam statistics
+
+
+
+
+
+Scam statistics - public beta
+
+
+
+
+
+
+The Little Black Book of Scams
+
+
+
+
+
+Scams Awareness Network
+
+
+
+
+
+Targeting scams report
+
+
+
+
+
+Resources
+
+
+
+
+
+Dealing with business impersonation scams
+
+
+
+
+
+
+Scams Awareness Week 2023
+
+
+
+
+
+
+
+
+About us
+
+Expand submenu for "About us"
+
+
+
+
+
+
+
+Contact us
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Types of scams
+
+
+
+
+
+
+Protect yourself
+
+Expand submenu for "Protect yourself"
+
+
+
+
+
+
+
+Ways to spot and avoid scams
+
+
+
+
+
+What to do if you've been scammed
+
+
+
+
+
+Help someone who's being scammed
+
+
+
+
+
+Attempts to gain your personal information
+
+
+
+
+
+
+
+
+Report a scam
+
+
+
+
+
+
+News & alerts
+
+Expand submenu for "News & alerts"
+
+
+
+
+
+
+
+Browse news & alerts
+
+
+
+
+
+Subscribe to scam alert emails
+
+
+
+
+
+
+
+
+Research and resources
+
+Expand submenu for "Research and resources"
+
+
+
+
+
+
+
+Scam statistics
+
+
+
+
+
+Scam statistics - public beta
+
+
+
+
+
+
+The Little Black Book of Scams
+
+
+
+
+
+Scams Awareness Network
+
+
+
+
+
+Targeting scams report
+
+
+
+
+
+Resources
+
+
+
+
+
+Dealing with business impersonation scams
+
+
+
+
+
+
+Scams Awareness Week 2023
+
+
+
+
+
+
+
+
+About us
+
+Expand submenu for "About us"
+
+
+
+
+
+
+
+Contact us
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Types of scams
+
+
+
+
+
+
+Protect yourself
+
+Expand submenu for "Protect yourself"
+
+
+
+
+
+
+
+Ways to spot and avoid scams
+
+
+
+
+
+What to do if you've been scammed
+
+
+
+
+
+Help someone who's being scammed
+
+
+
+
+
+Attempts to gain your personal information
+
+
+
+
+
+
+
+
+Report a scam
+
+
+
+
+
+
+News & alerts
+
+Expand submenu for "News & alerts"
+
+
+
+
+
+
+
+Browse news & alerts
+
+
+
+
+
+Subscribe to scam alert emails
+
+
+
+
+
+
+
+
+Research and resources
+
+Expand submenu for "Research and resources"
+
+
+
+
+
+
+
+Scam statistics
+
+
+
+
+
+Scam statistics - public beta
+
+
+
+
+
+
+The Little Black Book of Scams
+
+
+
+
+
+Scams Awareness Network
+
+
+
+
+
+Targeting scams report
+
+
+
+
+
+Resources
+
+
+
+
+
+Dealing with business impersonation scams
+
+
+
+
+
+
+Scams Awareness Week 2023
+
+
+
+
+
+
+
+
+About us
+
+Expand submenu for "About us"
+
+
+
+
+
+
+
+Contact us
+
+
+
+
+
+
+
+
+
+Types of scams
+
+
+Protect yourself
+
+Expand submenu for "Protect yourself"
+
+
+
+
+Report a scam
+
+
+News & alerts
+
+Expand submenu for "News & alerts"
+
+
+
+
+Research and resources
+
+Expand submenu for "Research and resources"
+
+
+
+
+About us
+
+Expand submenu for "About us"
+
+
+
+
+
+
+
+
+
+ 
+Breadcrumb
+
+Home
+News & alerts
+
+
+
+
+
+Listen
+
+
+
+
+
+
+
+
+
+ 
+
+Missed delivery, call or voicemail (Flubot) scams
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+6 Oct 2021
+
+
+Since August 2021, many Australians have been getting scam text messages about missed calls, voicemails or deliveries. We’ve received over 16,000 reports of these scams.  These scams have also already been a problem overseas in 2021.
+The text messages ask you to tap on a link to download or access something. There are a large number of variants of the Flubot text messages, but often they ask you to download an app to track or organise a time for a delivery, hear a voicemail message, or view photos that have been uploaded. However, the message is fake, there is no delivery, voicemail, or photos uploaded and the app is actually malicious software called Flubot.
+Android phones and iPhones can both receive texts from the Flubot.
+If you receive one of these messages, do not click or tap on the link. Delete the message immediately.
+What the scam messages look like
+
+Scammers are frequently updating the Flubot text message format. We’ll update this page regularly, but we recommend that you  check the @Scamwatch_gov Twitter account  for the most up to date warnings about these messages.
+
+Flubot text messages change regularly
+Flubot scammers are regularly updating the text messages they send out to try and infect your device with Flubot. Recently, we’ve received reports of messages relating to Zoom invites, Google verifications and ‘thank you’ messages from clinics, as well as the major categories.
+Flubot text messages include a link which almost always contains a series of 5-9 random letters and numbers at the end of the link
+As a general rule, if you receive a text message that contains a link, do not click on the link.
+Photo uploads
+Starting in October 2021, some Flubot messages now say that your photos have been uploaded. They provide a link to where the ‘album’ has been uploaded.
+The typical wording of these messages is:
+
+Someone uploaded your | pictures. A whole album is uploaded - | here: consult.priyalco.com/h/?cftlkv">consult.priyalco.com/h/?cftlkv y6j
+
+
+ 
+
+
+Example: An SMS that says someone has uploaded your photos
+We strongly recommend that you never click on the links in these messages. However, if you do accidentally click on this link, we note that this will take you to a page which claims your device is already infected with Flubot and tells you that you need to install a security update to remove Flubot.
+This is a clever trick by scammers; your phone is not infected, but installing the security update will infect your phone as it downloads the Flubot malware.
+Delivery notifications
+Starting in September 2021, many Flubot messages now talk about a delivery. They usually refer to DHL and always ask you to take some form of action in relation to the 'delivery'. We have also started to see reports referring to Amazon deliveries.
+Messages can include:
+
+scheduling a delivery time
+tracking a delivery
+managing a delivery that is 'in transit' or will be 'delivered soon'
+telling you it's your last chance to arrange pick up/delivery of a parcel
+asking you to enter your details to receive a package
+getting 'more information' about your delivery.
+
+Unlike earlier Flubot messages (which are also still circulating), the new text messages may not contain spelling mistakes, so they can be harder to spot. However, they do contain a website link followed by 5-9 random letters and numbers. Here are some examples:
+
+The delivery time for your parcel is 03/09. Check out your options: example.com/g.php?l2r54ya alfal
+Your DHL order ID1842225 will arrive soon. Track progress here
+Your order will be delivered by DHL tomorrow between 11:26 and 14:26. Track progress example.com/n.php?la4pmtf6u yewv
+You have (1) Pending Package! Ref: DHL-6461W Last chance to PICK it up > example.com/t.php?kdnypf0ng0
+You must enter your details 2cc receive your package with DHL crabsunion.com/0axazu.php?gdk642k
+ARRIVAL today: your Amazon package. More INFO at example.com/n.php?la8zvtf0u
+Arriving today: your (d08) Amazon {s7} package. More info at example.com/n.php?ps7gxif4s
+
+
+
+
+ 
+
+
+Example: An SMS that says your order will be delivered soon
+
+
+ 
+
+
+Example: This SMS says it's your last chance to pick up a pending package.
+
+
+ 
+
+
+Example: This SMS says that a parcel is coming today.
+
+
+ 
+
+
+Example: SMS that claims you have 2 packages and it is your last chance to collect.
+
+
+ 
+
+
+Example: This SMS asks you to click to track a package.
+
+Voicemail and missed call notifications (August 2021)
+Missed call and voicemail messages started circulating in Australia in August 2021. They often begin with 5-9 random lowercase letters or numbers, then say you had a missed call or voicemail message.
+The text message often includes several misspellings. Here are some examples.
+
+ab12c3 Nfw voice message received
+gh6tr7 Voicemail message received
+x78y9z New oozce-message received
+
+After saying you have a missed call, voicemail or message, the messages include a link. The message may also say the voicemail message will be automatically deleted if you don’t access it.
+
+
+
+ 
+
+
+
+Example: Android's spam/blocked folder with several scam messages 
+
+
+ 
+
+
+
+Example: A scam message saying that a voicemail message was received.
+
+
+ 
+
+
+
+Example: A fake voice message notification on an iPhone
+
+
+ 
+
+
+
+Example: A text message saying that the recipient missed a call. 
+
+
+ 
+
+
+
+Example: An iPhone notification showing a scam message about a missed call.
+
+What happens if you click or tap the link
+Clicking/tapping the link could lead to downloading malware (malicious software) to your phone.
+Here's what each type of scam looks like.
+For photo upload texts
+You'll see a screen with:
+
+a warning that your device has been infected with Flubot
+a button or link that asks you to 'install security update'
+
+The page sometimes says that a window may appear preventing the installation and that you should enable the instillation via your devices settings.
+For delivery texts
+You'll see a screen with:
+
+stolen DHL / courier branding
+a button or link asking you to download an app to track your delivery's progress
+
+The page sometimes says your phone may flag the app as suspicious and that you should ignore this warning.
+For voicemail/missed call texts
+You'll see a screen with:
+
+your phone number
+a note saying how long the fake message is (such as 2 minutes and 34 seconds)
+a link to 'Download voicemail app' and instructions to enable the download of the application if this was blocked initially by your phone.
+
+If you have an Android device
+If you have an Android device, it will download an application called Voicemail71.apk, Update42.apk’ or DHL34.apk. This application is malware.
+You would then be asked to install the application.
+The landing page that fraudulently states your device is infected with Flubot can look like this:
+
+ 
+
+
+The landing page that asks you to download the fake DHL application can look like this:
+
+ 
+
+
+The application may be able to:
+
+read your text messages
+send text messages from your phone
+make phone calls from your number
+access your contacts
+
+Installing the software is likely to give scammers access to your passwords and accounts. They may be able to use this information to steal your money or personal information.
+It will also ask other infected Australian phones to send Flubot messages to the numbers it steals from your phone, continuing and expanding the scam.
+If you have an iPhone
+If you have an iPhone, you may see a link to download software. This software isn’t the same as Flubot, but it can still damage your device.
+What to do if you’ve downloaded the Flubot
+
+Act immediately. If you have already clicked the link to download the application, your passwords and online accounts are now at risk from hackers.
+
+Don't enter any passwords or log into any accounts until you have followed the recommended steps. If you need to check your online banking, use a different device to do so.
+Clean your device
+Cleaning your device using the steps recommended will remove the malicious software from your device.
+To clean your device, you can:
+
+contact an IT professional
+download official Android anti-virus software through the Google Play Store
+perform a factory reset of the device, as soon as possible.
+
+The best way to make sure that your phone is clean is to use the 'Erase all Content and Settings' or 'Factory reset' features. The exact name of the feature will depend on the device you have. Performing this reset of your device will delete all of your data including photos, messages, and authentication applications.
+When performing a factory reset it's important that you don't restore from any backups created after you downloaded the app, as they will be infected.
+Change your passwords and secure your information
+If you have logged in to any accounts or apps using a password since downloading the app, you need to change your passwords.
+If you have used the same passwords for any other accounts, you also need to change those passwords.
+Contact your bank and ensure your accounts are secure.
+How to protect yourself
+
+Do not click on links in text messages that contain a link with a series of random numbers and letters.
+Do not call back the individual who sent the text. It’s unlikely that they are a scammer or criminal. Scammers can disguise their caller ID as legitimate numbers to carry out these scams. This is also known as spoofing.
+Delete the message immediately.
+Learn more about FluBot scams and other relevant phone scams  at the IDCARE website .
+
+Have you been scammed?
+
+Make a report to  ReportCyber if you have been a victim of this cybercrime.
+We encourage you to report scams to the ACCC via the report a scam page. This helps us to warn people about current scams, monitor trends and disrupt scams where possible. Please include details of the scam contact you received, for example by including the email or screenshot.
+If you have lost personal information to a scammer and are concerned, you can  contact IDCARE.
+Spread the word to your friends and family to protect them.
+
+Publication history
+
+23 August 2021: We first published this alert about Flubot.
+7 September 2021: We updated this alert with more information about fake parcel delivery messages.
+22 September: We updated this alert with more information about messages relating to Amazon
+7 October: We updated this alert with more information about photo upload texts and information about Flubot scammers regularly updating their text message wording.
+
+
+
+
+Read more
+
+
+
+
+ 
+
+
+
+ 
+Attempts to gain your personal information
+
+
+
+
+Scammers use all kinds of sneaky approaches to steal your personal details. Once obtained, they can use your identity to commit fraudulent activities such as using your credit card or opening a bank account.
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+ 
+Impersonation scams
+
+
+
+
+Identity theft is a type of fraud that involves using someone else's identity to steal money or gain other benefits.
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+ 
+Phishing
+
+
+
+
+Phishing scams are attempts by scammers to trick you into giving out your personal information such as your bank account numbers, passwords and credit card numbers.
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+ 
+Hacking
+
+
+
+
+Hacking occurs when a scammer gains access to your personal information by using technology to break into your computer, mobile device or network.
+
+
+
+
+
+
+
+
+
+Related news
+
+
+
+ 
+National Anti-Scam Centre warns of spike in scams threatening Chinese students
+
+
+
+
+
+21 Sep 2023
+
+
+
+
+
+
+
+ 
+Scam alert - new scam targets customers of loyalty points programs
+
+
+
+
+
+25 Jul 2023
+
+
+
+
+
+
+
+ 
+National Anti-Scam Centre
+
+
+
+
+
+2 Jun 2023
+
+
+
+
+
+
+
+ 
+ACCC calls for united front as scammers steal over $3bn from Australians
+
+
+
+
+
+17 Apr 2023
+
+
+
+
+
+
+
+ 
+ Bank impersonation scams robbing Australians of their life savings
+
+
+
+
+
+30 Mar 2023
+
+
+
+
+
+View more news & alerts
+
+
+
+
+
+
+
+
+
+
+
+
+
+Subscribe for email alerts on the latest scams.
+      
+       
+    
+
+Subscribe to email alerts
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+Breadcrumb
+
+Home
+News & alerts
+
+
+
+
+
+Listen
+
+
+
+
+
+
+
+
+
+ 
+
+Missed delivery, call or voicemail (Flubot) scams
+
+
+
+
+
+
+
+
+
+
+
+ 
+Breadcrumb
+
+Home
+News & alerts
+
+
+
+
+
+Listen
+
+
+
+
+
+
+
+
+
+ 
+
+Missed delivery, call or voicemail (Flubot) scams
+
+
+
+
+
+
+
+
+ 
+Breadcrumb
+
+Home
+News & alerts
+
+
+
+
+
+Listen
+
+
+
+
+
+
+
+ 
+Breadcrumb
+
+Home
+News & alerts
+
+
+
+
+
+Listen
+
+
+
+
+
+ 
+Breadcrumb
+
+Home
+News & alerts
+
+
+
+
+
+Listen
+
+
+
+
+
+
+
+Listen
+
+
+
+
+
+
+Listen
+
+
+
+ 
+
+Missed delivery, call or voicemail (Flubot) scams
+
+
+
+
+
+
+Missed delivery, call or voicemail (Flubot) scams
+
+
+
+
+Missed delivery, call or voicemail (Flubot) scams
+
+
+
+
+
+
+
+
+
+
+6 Oct 2021
+
+
+Since August 2021, many Australians have been getting scam text messages about missed calls, voicemails or deliveries. We’ve received over 16,000 reports of these scams.  These scams have also already been a problem overseas in 2021.
+The text messages ask you to tap on a link to download or access something. There are a large number of variants of the Flubot text messages, but often they ask you to download an app to track or organise a time for a delivery, hear a voicemail message, or view photos that have been uploaded. However, the message is fake, there is no delivery, voicemail, or photos uploaded and the app is actually malicious software called Flubot.
+Android phones and iPhones can both receive texts from the Flubot.
+If you receive one of these messages, do not click or tap on the link. Delete the message immediately.
+What the scam messages look like
+
+Scammers are frequently updating the Flubot text message format. We’ll update this page regularly, but we recommend that you  check the @Scamwatch_gov Twitter account  for the most up to date warnings about these messages.
+
+Flubot text messages change regularly
+Flubot scammers are regularly updating the text messages they send out to try and infect your device with Flubot. Recently, we’ve received reports of messages relating to Zoom invites, Google verifications and ‘thank you’ messages from clinics, as well as the major categories.
+Flubot text messages include a link which almost always contains a series of 5-9 random letters and numbers at the end of the link
+As a general rule, if you receive a text message that contains a link, do not click on the link.
+Photo uploads
+Starting in October 2021, some Flubot messages now say that your photos have been uploaded. They provide a link to where the ‘album’ has been uploaded.
+The typical wording of these messages is:
+
+Someone uploaded your | pictures. A whole album is uploaded - | here: consult.priyalco.com/h/?cftlkv">consult.priyalco.com/h/?cftlkv y6j
+
+
+ 
+
+
+Example: An SMS that says someone has uploaded your photos
+We strongly recommend that you never click on the links in these messages. However, if you do accidentally click on this link, we note that this will take you to a page which claims your device is already infected with Flubot and tells you that you need to install a security update to remove Flubot.
+This is a clever trick by scammers; your phone is not infected, but installing the security update will infect your phone as it downloads the Flubot malware.
+Delivery notifications
+Starting in September 2021, many Flubot messages now talk about a delivery. They usually refer to DHL and always ask you to take some form of action in relation to the 'delivery'. We have also started to see reports referring to Amazon deliveries.
+Messages can include:
+
+scheduling a delivery time
+tracking a delivery
+managing a delivery that is 'in transit' or will be 'delivered soon'
+telling you it's your last chance to arrange pick up/delivery of a parcel
+asking you to enter your details to receive a package
+getting 'more information' about your delivery.
+
+Unlike earlier Flubot messages (which are also still circulating), the new text messages may not contain spelling mistakes, so they can be harder to spot. However, they do contain a website link followed by 5-9 random letters and numbers. Here are some examples:
+
+The delivery time for your parcel is 03/09. Check out your options: example.com/g.php?l2r54ya alfal
+Your DHL order ID1842225 will arrive soon. Track progress here
+Your order will be delivered by DHL tomorrow between 11:26 and 14:26. Track progress example.com/n.php?la4pmtf6u yewv
+You have (1) Pending Package! Ref: DHL-6461W Last chance to PICK it up > example.com/t.php?kdnypf0ng0
+You must enter your details 2cc receive your package with DHL crabsunion.com/0axazu.php?gdk642k
+ARRIVAL today: your Amazon package. More INFO at example.com/n.php?la8zvtf0u
+Arriving today: your (d08) Amazon {s7} package. More info at example.com/n.php?ps7gxif4s
+
+
+
+
+ 
+
+
+Example: An SMS that says your order will be delivered soon
+
+
+ 
+
+
+Example: This SMS says it's your last chance to pick up a pending package.
+
+
+ 
+
+
+Example: This SMS says that a parcel is coming today.
+
+
+ 
+
+
+Example: SMS that claims you have 2 packages and it is your last chance to collect.
+
+
+ 
+
+
+Example: This SMS asks you to click to track a package.
+
+Voicemail and missed call notifications (August 2021)
+Missed call and voicemail messages started circulating in Australia in August 2021. They often begin with 5-9 random lowercase letters or numbers, then say you had a missed call or voicemail message.
+The text message often includes several misspellings. Here are some examples.
+
+ab12c3 Nfw voice message received
+gh6tr7 Voicemail message received
+x78y9z New oozce-message received
+
+After saying you have a missed call, voicemail or message, the messages include a link. The message may also say the voicemail message will be automatically deleted if you don’t access it.
+
+
+
+ 
+
+
+
+Example: Android's spam/blocked folder with several scam messages 
+
+
+ 
+
+
+
+Example: A scam message saying that a voicemail message was received.
+
+
+ 
+
+
+
+Example: A fake voice message notification on an iPhone
+
+
+ 
+
+
+
+Example: A text message saying that the recipient missed a call. 
+
+
+ 
+
+
+
+Example: An iPhone notification showing a scam message about a missed call.
+
+What happens if you click or tap the link
+Clicking/tapping the link could lead to downloading malware (malicious software) to your phone.
+Here's what each type of scam looks like.
+For photo upload texts
+You'll see a screen with:
+
+a warning that your device has been infected with Flubot
+a button or link that asks you to 'install security update'
+
+The page sometimes says that a window may appear preventing the installation and that you should enable the instillation via your devices settings.
+For delivery texts
+You'll see a screen with:
+
+stolen DHL / courier branding
+a button or link asking you to download an app to track your delivery's progress
+
+The page sometimes says your phone may flag the app as suspicious and that you should ignore this warning.
+For voicemail/missed call texts
+You'll see a screen with:
+
+your phone number
+a note saying how long the fake message is (such as 2 minutes and 34 seconds)
+a link to 'Download voicemail app' and instructions to enable the download of the application if this was blocked initially by your phone.
+
+If you have an Android device
+If you have an Android device, it will download an application called Voicemail71.apk, Update42.apk’ or DHL34.apk. This application is malware.
+You would then be asked to install the application.
+The landing page that fraudulently states your device is infected with Flubot can look like this:
+
+ 
+
+
+The landing page that asks you to download the fake DHL application can look like this:
+
+ 
+
+
+The application may be able to:
+
+read your text messages
+send text messages from your phone
+make phone calls from your number
+access your contacts
+
+Installing the software is likely to give scammers access to your passwords and accounts. They may be able to use this information to steal your money or personal information.
+It will also ask other infected Australian phones to send Flubot messages to the numbers it steals from your phone, continuing and expanding the scam.
+If you have an iPhone
+If you have an iPhone, you may see a link to download software. This software isn’t the same as Flubot, but it can still damage your device.
+What to do if you’ve downloaded the Flubot
+
+Act immediately. If you have already clicked the link to download the application, your passwords and online accounts are now at risk from hackers.
+
+Don't enter any passwords or log into any accounts until you have followed the recommended steps. If you need to check your online banking, use a different device to do so.
+Clean your device
+Cleaning your device using the steps recommended will remove the malicious software from your device.
+To clean your device, you can:
+
+contact an IT professional
+download official Android anti-virus software through the Google Play Store
+perform a factory reset of the device, as soon as possible.
+
+The best way to make sure that your phone is clean is to use the 'Erase all Content and Settings' or 'Factory reset' features. The exact name of the feature will depend on the device you have. Performing this reset of your device will delete all of your data including photos, messages, and authentication applications.
+When performing a factory reset it's important that you don't restore from any backups created after you downloaded the app, as they will be infected.
+Change your passwords and secure your information
+If you have logged in to any accounts or apps using a password since downloading the app, you need to change your passwords.
+If you have used the same passwords for any other accounts, you also need to change those passwords.
+Contact your bank and ensure your accounts are secure.
+How to protect yourself
+
+Do not click on links in text messages that contain a link with a series of random numbers and letters.
+Do not call back the individual who sent the text. It’s unlikely that they are a scammer or criminal. Scammers can disguise their caller ID as legitimate numbers to carry out these scams. This is also known as spoofing.
+Delete the message immediately.
+Learn more about FluBot scams and other relevant phone scams  at the IDCARE website .
+
+Have you been scammed?
+
+Make a report to  ReportCyber if you have been a victim of this cybercrime.
+We encourage you to report scams to the ACCC via the report a scam page. This helps us to warn people about current scams, monitor trends and disrupt scams where possible. Please include details of the scam contact you received, for example by including the email or screenshot.
+If you have lost personal information to a scammer and are concerned, you can  contact IDCARE.
+Spread the word to your friends and family to protect them.
+
+Publication history
+
+23 August 2021: We first published this alert about Flubot.
+7 September 2021: We updated this alert with more information about fake parcel delivery messages.
+22 September: We updated this alert with more information about messages relating to Amazon
+7 October: We updated this alert with more information about photo upload texts and information about Flubot scammers regularly updating their text message wording.
+
+
+
+
+Read more
+
+
+
+
+ 
+
+
+
+ 
+Attempts to gain your personal information
+
+
+
+
+Scammers use all kinds of sneaky approaches to steal your personal details. Once obtained, they can use your identity to commit fraudulent activities such as using your credit card or opening a bank account.
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+ 
+Impersonation scams
+
+
+
+
+Identity theft is a type of fraud that involves using someone else's identity to steal money or gain other benefits.
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+ 
+Phishing
+
+
+
+
+Phishing scams are attempts by scammers to trick you into giving out your personal information such as your bank account numbers, passwords and credit card numbers.
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+ 
+Hacking
+
+
+
+
+Hacking occurs when a scammer gains access to your personal information by using technology to break into your computer, mobile device or network.
+
+
+
+
+
+
+
+
+
+Related news
+
+
+
+ 
+National Anti-Scam Centre warns of spike in scams threatening Chinese students
+
+
+
+
+
+21 Sep 2023
+
+
+
+
+
+
+
+ 
+Scam alert - new scam targets customers of loyalty points programs
+
+
+
+
+
+25 Jul 2023
+
+
+
+
+
+
+
+ 
+National Anti-Scam Centre
+
+
+
+
+
+2 Jun 2023
+
+
+
+
+
+
+
+ 
+ACCC calls for united front as scammers steal over $3bn from Australians
+
+
+
+
+
+17 Apr 2023
+
+
+
+
+
+
+
+ 
+ Bank impersonation scams robbing Australians of their life savings
+
+
+
+
+
+30 Mar 2023
+
+
+
+
+
+View more news & alerts
+
+
+
+
+
+
+
+
+
+
+
+
+
+Subscribe for email alerts on the latest scams.
+      
+       
+    
+
+Subscribe to email alerts
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+6 Oct 2021
+
+
+Since August 2021, many Australians have been getting scam text messages about missed calls, voicemails or deliveries. We’ve received over 16,000 reports of these scams.  These scams have also already been a problem overseas in 2021.
+The text messages ask you to tap on a link to download or access something. There are a large number of variants of the Flubot text messages, but often they ask you to download an app to track or organise a time for a delivery, hear a voicemail message, or view photos that have been uploaded. However, the message is fake, there is no delivery, voicemail, or photos uploaded and the app is actually malicious software called Flubot.
+Android phones and iPhones can both receive texts from the Flubot.
+If you receive one of these messages, do not click or tap on the link. Delete the message immediately.
+What the scam messages look like
+
+Scammers are frequently updating the Flubot text message format. We’ll update this page regularly, but we recommend that you  check the @Scamwatch_gov Twitter account  for the most up to date warnings about these messages.
+
+Flubot text messages change regularly
+Flubot scammers are regularly updating the text messages they send out to try and infect your device with Flubot. Recently, we’ve received reports of messages relating to Zoom invites, Google verifications and ‘thank you’ messages from clinics, as well as the major categories.
+Flubot text messages include a link which almost always contains a series of 5-9 random letters and numbers at the end of the link
+As a general rule, if you receive a text message that contains a link, do not click on the link.
+Photo uploads
+Starting in October 2021, some Flubot messages now say that your photos have been uploaded. They provide a link to where the ‘album’ has been uploaded.
+The typical wording of these messages is:
+
+Someone uploaded your | pictures. A whole album is uploaded - | here: consult.priyalco.com/h/?cftlkv">consult.priyalco.com/h/?cftlkv y6j
+
+
+ 
+
+
+Example: An SMS that says someone has uploaded your photos
+We strongly recommend that you never click on the links in these messages. However, if you do accidentally click on this link, we note that this will take you to a page which claims your device is already infected with Flubot and tells you that you need to install a security update to remove Flubot.
+This is a clever trick by scammers; your phone is not infected, but installing the security update will infect your phone as it downloads the Flubot malware.
+Delivery notifications
+Starting in September 2021, many Flubot messages now talk about a delivery. They usually refer to DHL and always ask you to take some form of action in relation to the 'delivery'. We have also started to see reports referring to Amazon deliveries.
+Messages can include:
+
+scheduling a delivery time
+tracking a delivery
+managing a delivery that is 'in transit' or will be 'delivered soon'
+telling you it's your last chance to arrange pick up/delivery of a parcel
+asking you to enter your details to receive a package
+getting 'more information' about your delivery.
+
+Unlike earlier Flubot messages (which are also still circulating), the new text messages may not contain spelling mistakes, so they can be harder to spot. However, they do contain a website link followed by 5-9 random letters and numbers. Here are some examples:
+
+The delivery time for your parcel is 03/09. Check out your options: example.com/g.php?l2r54ya alfal
+Your DHL order ID1842225 will arrive soon. Track progress here
+Your order will be delivered by DHL tomorrow between 11:26 and 14:26. Track progress example.com/n.php?la4pmtf6u yewv
+You have (1) Pending Package! Ref: DHL-6461W Last chance to PICK it up > example.com/t.php?kdnypf0ng0
+You must enter your details 2cc receive your package with DHL crabsunion.com/0axazu.php?gdk642k
+ARRIVAL today: your Amazon package. More INFO at example.com/n.php?la8zvtf0u
+Arriving today: your (d08) Amazon {s7} package. More info at example.com/n.php?ps7gxif4s
+
+
+
+
+ 
+
+
+Example: An SMS that says your order will be delivered soon
+
+
+ 
+
+
+Example: This SMS says it's your last chance to pick up a pending package.
+
+
+ 
+
+
+Example: This SMS says that a parcel is coming today.
+
+
+ 
+
+
+Example: SMS that claims you have 2 packages and it is your last chance to collect.
+
+
+ 
+
+
+Example: This SMS asks you to click to track a package.
+
+Voicemail and missed call notifications (August 2021)
+Missed call and voicemail messages started circulating in Australia in August 2021. They often begin with 5-9 random lowercase letters or numbers, then say you had a missed call or voicemail message.
+The text message often includes several misspellings. Here are some examples.
+
+ab12c3 Nfw voice message received
+gh6tr7 Voicemail message received
+x78y9z New oozce-message received
+
+After saying you have a missed call, voicemail or message, the messages include a link. The message may also say the voicemail message will be automatically deleted if you don’t access it.
+
+
+
+ 
+
+
+
+Example: Android's spam/blocked folder with several scam messages 
+
+
+ 
+
+
+
+Example: A scam message saying that a voicemail message was received.
+
+
+ 
+
+
+
+Example: A fake voice message notification on an iPhone
+
+
+ 
+
+
+
+Example: A text message saying that the recipient missed a call. 
+
+
+ 
+
+
+
+Example: An iPhone notification showing a scam message about a missed call.
+
+What happens if you click or tap the link
+Clicking/tapping the link could lead to downloading malware (malicious software) to your phone.
+Here's what each type of scam looks like.
+For photo upload texts
+You'll see a screen with:
+
+a warning that your device has been infected with Flubot
+a button or link that asks you to 'install security update'
+
+The page sometimes says that a window may appear preventing the installation and that you should enable the instillation via your devices settings.
+For delivery texts
+You'll see a screen with:
+
+stolen DHL / courier branding
+a button or link asking you to download an app to track your delivery's progress
+
+The page sometimes says your phone may flag the app as suspicious and that you should ignore this warning.
+For voicemail/missed call texts
+You'll see a screen with:
+
+your phone number
+a note saying how long the fake message is (such as 2 minutes and 34 seconds)
+a link to 'Download voicemail app' and instructions to enable the download of the application if this was blocked initially by your phone.
+
+If you have an Android device
+If you have an Android device, it will download an application called Voicemail71.apk, Update42.apk’ or DHL34.apk. This application is malware.
+You would then be asked to install the application.
+The landing page that fraudulently states your device is infected with Flubot can look like this:
+
+ 
+
+
+The landing page that asks you to download the fake DHL application can look like this:
+
+ 
+
+
+The application may be able to:
+
+read your text messages
+send text messages from your phone
+make phone calls from your number
+access your contacts
+
+Installing the software is likely to give scammers access to your passwords and accounts. They may be able to use this information to steal your money or personal information.
+It will also ask other infected Australian phones to send Flubot messages to the numbers it steals from your phone, continuing and expanding the scam.
+If you have an iPhone
+If you have an iPhone, you may see a link to download software. This software isn’t the same as Flubot, but it can still damage your device.
+What to do if you’ve downloaded the Flubot
+
+Act immediately. If you have already clicked the link to download the application, your passwords and online accounts are now at risk from hackers.
+
+Don't enter any passwords or log into any accounts until you have followed the recommended steps. If you need to check your online banking, use a different device to do so.
+Clean your device
+Cleaning your device using the steps recommended will remove the malicious software from your device.
+To clean your device, you can:
+
+contact an IT professional
+download official Android anti-virus software through the Google Play Store
+perform a factory reset of the device, as soon as possible.
+
+The best way to make sure that your phone is clean is to use the 'Erase all Content and Settings' or 'Factory reset' features. The exact name of the feature will depend on the device you have. Performing this reset of your device will delete all of your data including photos, messages, and authentication applications.
+When performing a factory reset it's important that you don't restore from any backups created after you downloaded the app, as they will be infected.
+Change your passwords and secure your information
+If you have logged in to any accounts or apps using a password since downloading the app, you need to change your passwords.
+If you have used the same passwords for any other accounts, you also need to change those passwords.
+Contact your bank and ensure your accounts are secure.
+How to protect yourself
+
+Do not click on links in text messages that contain a link with a series of random numbers and letters.
+Do not call back the individual who sent the text. It’s unlikely that they are a scammer or criminal. Scammers can disguise their caller ID as legitimate numbers to carry out these scams. This is also known as spoofing.
+Delete the message immediately.
+Learn more about FluBot scams and other relevant phone scams  at the IDCARE website .
+
+Have you been scammed?
+
+Make a report to  ReportCyber if you have been a victim of this cybercrime.
+We encourage you to report scams to the ACCC via the report a scam page. This helps us to warn people about current scams, monitor trends and disrupt scams where possible. Please include details of the scam contact you received, for example by including the email or screenshot.
+If you have lost personal information to a scammer and are concerned, you can  contact IDCARE.
+Spread the word to your friends and family to protect them.
+
+Publication history
+
+23 August 2021: We first published this alert about Flubot.
+7 September 2021: We updated this alert with more information about fake parcel delivery messages.
+22 September: We updated this alert with more information about messages relating to Amazon
+7 October: We updated this alert with more information about photo upload texts and information about Flubot scammers regularly updating their text message wording.
+
+
+
+
+Read more
+
+
+
+
+ 
+
+
+
+ 
+Attempts to gain your personal information
+
+
+
+
+Scammers use all kinds of sneaky approaches to steal your personal details. Once obtained, they can use your identity to commit fraudulent activities such as using your credit card or opening a bank account.
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+ 
+Impersonation scams
+
+
+
+
+Identity theft is a type of fraud that involves using someone else's identity to steal money or gain other benefits.
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+ 
+Phishing
+
+
+
+
+Phishing scams are attempts by scammers to trick you into giving out your personal information such as your bank account numbers, passwords and credit card numbers.
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+ 
+Hacking
+
+
+
+
+Hacking occurs when a scammer gains access to your personal information by using technology to break into your computer, mobile device or network.
+
+
+
+
+
+
+
+
+
+Related news
+
+
+
+ 
+National Anti-Scam Centre warns of spike in scams threatening Chinese students
+
+
+
+
+
+21 Sep 2023
+
+
+
+
+
+
+
+ 
+Scam alert - new scam targets customers of loyalty points programs
+
+
+
+
+
+25 Jul 2023
+
+
+
+
+
+
+
+ 
+National Anti-Scam Centre
+
+
+
+
+
+2 Jun 2023
+
+
+
+
+
+
+
+ 
+ACCC calls for united front as scammers steal over $3bn from Australians
+
+
+
+
+
+17 Apr 2023
+
+
+
+
+
+
+
+ 
+ Bank impersonation scams robbing Australians of their life savings
+
+
+
+
+
+30 Mar 2023
+
+
+
+
+
+View more news & alerts
+
+
+
+
+
+
+
+
+
+
+
+
+
+Subscribe for email alerts on the latest scams.
+      
+       
+    
+
+Subscribe to email alerts
+
+
+
+
+
+
+
+
+
+
+
+
+
+6 Oct 2021
+
+
+Since August 2021, many Australians have been getting scam text messages about missed calls, voicemails or deliveries. We’ve received over 16,000 reports of these scams.  These scams have also already been a problem overseas in 2021.
+The text messages ask you to tap on a link to download or access something. There are a large number of variants of the Flubot text messages, but often they ask you to download an app to track or organise a time for a delivery, hear a voicemail message, or view photos that have been uploaded. However, the message is fake, there is no delivery, voicemail, or photos uploaded and the app is actually malicious software called Flubot.
+Android phones and iPhones can both receive texts from the Flubot.
+If you receive one of these messages, do not click or tap on the link. Delete the message immediately.
+What the scam messages look like
+
+Scammers are frequently updating the Flubot text message format. We’ll update this page regularly, but we recommend that you  check the @Scamwatch_gov Twitter account  for the most up to date warnings about these messages.
+
+Flubot text messages change regularly
+Flubot scammers are regularly updating the text messages they send out to try and infect your device with Flubot. Recently, we’ve received reports of messages relating to Zoom invites, Google verifications and ‘thank you’ messages from clinics, as well as the major categories.
+Flubot text messages include a link which almost always contains a series of 5-9 random letters and numbers at the end of the link
+As a general rule, if you receive a text message that contains a link, do not click on the link.
+Photo uploads
+Starting in October 2021, some Flubot messages now say that your photos have been uploaded. They provide a link to where the ‘album’ has been uploaded.
+The typical wording of these messages is:
+
+Someone uploaded your | pictures. A whole album is uploaded - | here: consult.priyalco.com/h/?cftlkv">consult.priyalco.com/h/?cftlkv y6j
+
+
+ 
+
+
+Example: An SMS that says someone has uploaded your photos
+We strongly recommend that you never click on the links in these messages. However, if you do accidentally click on this link, we note that this will take you to a page which claims your device is already infected with Flubot and tells you that you need to install a security update to remove Flubot.
+This is a clever trick by scammers; your phone is not infected, but installing the security update will infect your phone as it downloads the Flubot malware.
+Delivery notifications
+Starting in September 2021, many Flubot messages now talk about a delivery. They usually refer to DHL and always ask you to take some form of action in relation to the 'delivery'. We have also started to see reports referring to Amazon deliveries.
+Messages can include:
+
+scheduling a delivery time
+tracking a delivery
+managing a delivery that is 'in transit' or will be 'delivered soon'
+telling you it's your last chance to arrange pick up/delivery of a parcel
+asking you to enter your details to receive a package
+getting 'more information' about your delivery.
+
+Unlike earlier Flubot messages (which are also still circulating), the new text messages may not contain spelling mistakes, so they can be harder to spot. However, they do contain a website link followed by 5-9 random letters and numbers. Here are some examples:
+
+The delivery time for your parcel is 03/09. Check out your options: example.com/g.php?l2r54ya alfal
+Your DHL order ID1842225 will arrive soon. Track progress here
+Your order will be delivered by DHL tomorrow between 11:26 and 14:26. Track progress example.com/n.php?la4pmtf6u yewv
+You have (1) Pending Package! Ref: DHL-6461W Last chance to PICK it up > example.com/t.php?kdnypf0ng0
+You must enter your details 2cc receive your package with DHL crabsunion.com/0axazu.php?gdk642k
+ARRIVAL today: your Amazon package. More INFO at example.com/n.php?la8zvtf0u
+Arriving today: your (d08) Amazon {s7} package. More info at example.com/n.php?ps7gxif4s
+
+
+
+
+ 
+
+
+Example: An SMS that says your order will be delivered soon
+
+
+ 
+
+
+Example: This SMS says it's your last chance to pick up a pending package.
+
+
+ 
+
+
+Example: This SMS says that a parcel is coming today.
+
+
+ 
+
+
+Example: SMS that claims you have 2 packages and it is your last chance to collect.
+
+
+ 
+
+
+Example: This SMS asks you to click to track a package.
+
+Voicemail and missed call notifications (August 2021)
+Missed call and voicemail messages started circulating in Australia in August 2021. They often begin with 5-9 random lowercase letters or numbers, then say you had a missed call or voicemail message.
+The text message often includes several misspellings. Here are some examples.
+
+ab12c3 Nfw voice message received
+gh6tr7 Voicemail message received
+x78y9z New oozce-message received
+
+After saying you have a missed call, voicemail or message, the messages include a link. The message may also say the voicemail message will be automatically deleted if you don’t access it.
+
+
+
+ 
+
+
+
+Example: Android's spam/blocked folder with several scam messages 
+
+
+ 
+
+
+
+Example: A scam message saying that a voicemail message was received.
+
+
+ 
+
+
+
+Example: A fake voice message notification on an iPhone
+
+
+ 
+
+
+
+Example: A text message saying that the recipient missed a call. 
+
+
+ 
+
+
+
+Example: An iPhone notification showing a scam message about a missed call.
+
+What happens if you click or tap the link
+Clicking/tapping the link could lead to downloading malware (malicious software) to your phone.
+Here's what each type of scam looks like.
+For photo upload texts
+You'll see a screen with:
+
+a warning that your device has been infected with Flubot
+a button or link that asks you to 'install security update'
+
+The page sometimes says that a window may appear preventing the installation and that you should enable the instillation via your devices settings.
+For delivery texts
+You'll see a screen with:
+
+stolen DHL / courier branding
+a button or link asking you to download an app to track your delivery's progress
+
+The page sometimes says your phone may flag the app as suspicious and that you should ignore this warning.
+For voicemail/missed call texts
+You'll see a screen with:
+
+your phone number
+a note saying how long the fake message is (such as 2 minutes and 34 seconds)
+a link to 'Download voicemail app' and instructions to enable the download of the application if this was blocked initially by your phone.
+
+If you have an Android device
+If you have an Android device, it will download an application called Voicemail71.apk, Update42.apk’ or DHL34.apk. This application is malware.
+You would then be asked to install the application.
+The landing page that fraudulently states your device is infected with Flubot can look like this:
+
+ 
+
+
+The landing page that asks you to download the fake DHL application can look like this:
+
+ 
+
+
+The application may be able to:
+
+read your text messages
+send text messages from your phone
+make phone calls from your number
+access your contacts
+
+Installing the software is likely to give scammers access to your passwords and accounts. They may be able to use this information to steal your money or personal information.
+It will also ask other infected Australian phones to send Flubot messages to the numbers it steals from your phone, continuing and expanding the scam.
+If you have an iPhone
+If you have an iPhone, you may see a link to download software. This software isn’t the same as Flubot, but it can still damage your device.
+What to do if you’ve downloaded the Flubot
+
+Act immediately. If you have already clicked the link to download the application, your passwords and online accounts are now at risk from hackers.
+
+Don't enter any passwords or log into any accounts until you have followed the recommended steps. If you need to check your online banking, use a different device to do so.
+Clean your device
+Cleaning your device using the steps recommended will remove the malicious software from your device.
+To clean your device, you can:
+
+contact an IT professional
+download official Android anti-virus software through the Google Play Store
+perform a factory reset of the device, as soon as possible.
+
+The best way to make sure that your phone is clean is to use the 'Erase all Content and Settings' or 'Factory reset' features. The exact name of the feature will depend on the device you have. Performing this reset of your device will delete all of your data including photos, messages, and authentication applications.
+When performing a factory reset it's important that you don't restore from any backups created after you downloaded the app, as they will be infected.
+Change your passwords and secure your information
+If you have logged in to any accounts or apps using a password since downloading the app, you need to change your passwords.
+If you have used the same passwords for any other accounts, you also need to change those passwords.
+Contact your bank and ensure your accounts are secure.
+How to protect yourself
+
+Do not click on links in text messages that contain a link with a series of random numbers and letters.
+Do not call back the individual who sent the text. It’s unlikely that they are a scammer or criminal. Scammers can disguise their caller ID as legitimate numbers to carry out these scams. This is also known as spoofing.
+Delete the message immediately.
+Learn more about FluBot scams and other relevant phone scams  at the IDCARE website .
+
+Have you been scammed?
+
+Make a report to  ReportCyber if you have been a victim of this cybercrime.
+We encourage you to report scams to the ACCC via the report a scam page. This helps us to warn people about current scams, monitor trends and disrupt scams where possible. Please include details of the scam contact you received, for example by including the email or screenshot.
+If you have lost personal information to a scammer and are concerned, you can  contact IDCARE.
+Spread the word to your friends and family to protect them.
+
+Publication history
+
+23 August 2021: We first published this alert about Flubot.
+7 September 2021: We updated this alert with more information about fake parcel delivery messages.
+22 September: We updated this alert with more information about messages relating to Amazon
+7 October: We updated this alert with more information about photo upload texts and information about Flubot scammers regularly updating their text message wording.
+
+
+
+
+Read more
+
+
+
+
+ 
+
+
+
+ 
+Attempts to gain your personal information
+
+
+
+
+Scammers use all kinds of sneaky approaches to steal your personal details. Once obtained, they can use your identity to commit fraudulent activities such as using your credit card or opening a bank account.
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+ 
+Impersonation scams
+
+
+
+
+Identity theft is a type of fraud that involves using someone else's identity to steal money or gain other benefits.
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+ 
+Phishing
+
+
+
+
+Phishing scams are attempts by scammers to trick you into giving out your personal information such as your bank account numbers, passwords and credit card numbers.
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+ 
+Hacking
+
+
+
+
+Hacking occurs when a scammer gains access to your personal information by using technology to break into your computer, mobile device or network.
+
+
+
+
+
+
+
+
+
+Related news
+
+
+
+ 
+National Anti-Scam Centre warns of spike in scams threatening Chinese students
+
+
+
+
+
+21 Sep 2023
+
+
+
+
+
+
+
+ 
+Scam alert - new scam targets customers of loyalty points programs
+
+
+
+
+
+25 Jul 2023
+
+
+
+
+
+
+
+ 
+National Anti-Scam Centre
+
+
+
+
+
+2 Jun 2023
+
+
+
+
+
+
+
+ 
+ACCC calls for united front as scammers steal over $3bn from Australians
+
+
+
+
+
+17 Apr 2023
+
+
+
+
+
+
+
+ 
+ Bank impersonation scams robbing Australians of their life savings
+
+
+
+
+
+30 Mar 2023
+
+
+
+
+
+View more news & alerts
+
+
+
+
+
+
+
+
+
+
+
+
+
+6 Oct 2021
+
+
+Since August 2021, many Australians have been getting scam text messages about missed calls, voicemails or deliveries. We’ve received over 16,000 reports of these scams.  These scams have also already been a problem overseas in 2021.
+The text messages ask you to tap on a link to download or access something. There are a large number of variants of the Flubot text messages, but often they ask you to download an app to track or organise a time for a delivery, hear a voicemail message, or view photos that have been uploaded. However, the message is fake, there is no delivery, voicemail, or photos uploaded and the app is actually malicious software called Flubot.
+Android phones and iPhones can both receive texts from the Flubot.
+If you receive one of these messages, do not click or tap on the link. Delete the message immediately.
+What the scam messages look like
+
+Scammers are frequently updating the Flubot text message format. We’ll update this page regularly, but we recommend that you  check the @Scamwatch_gov Twitter account  for the most up to date warnings about these messages.
+
+Flubot text messages change regularly
+Flubot scammers are regularly updating the text messages they send out to try and infect your device with Flubot. Recently, we’ve received reports of messages relating to Zoom invites, Google verifications and ‘thank you’ messages from clinics, as well as the major categories.
+Flubot text messages include a link which almost always contains a series of 5-9 random letters and numbers at the end of the link
+As a general rule, if you receive a text message that contains a link, do not click on the link.
+Photo uploads
+Starting in October 2021, some Flubot messages now say that your photos have been uploaded. They provide a link to where the ‘album’ has been uploaded.
+The typical wording of these messages is:
+
+Someone uploaded your | pictures. A whole album is uploaded - | here: consult.priyalco.com/h/?cftlkv">consult.priyalco.com/h/?cftlkv y6j
+
+
+ 
+
+
+Example: An SMS that says someone has uploaded your photos
+We strongly recommend that you never click on the links in these messages. However, if you do accidentally click on this link, we note that this will take you to a page which claims your device is already infected with Flubot and tells you that you need to install a security update to remove Flubot.
+This is a clever trick by scammers; your phone is not infected, but installing the security update will infect your phone as it downloads the Flubot malware.
+Delivery notifications
+Starting in September 2021, many Flubot messages now talk about a delivery. They usually refer to DHL and always ask you to take some form of action in relation to the 'delivery'. We have also started to see reports referring to Amazon deliveries.
+Messages can include:
+
+scheduling a delivery time
+tracking a delivery
+managing a delivery that is 'in transit' or will be 'delivered soon'
+telling you it's your last chance to arrange pick up/delivery of a parcel
+asking you to enter your details to receive a package
+getting 'more information' about your delivery.
+
+Unlike earlier Flubot messages (which are also still circulating), the new text messages may not contain spelling mistakes, so they can be harder to spot. However, they do contain a website link followed by 5-9 random letters and numbers. Here are some examples:
+
+The delivery time for your parcel is 03/09. Check out your options: example.com/g.php?l2r54ya alfal
+Your DHL order ID1842225 will arrive soon. Track progress here
+Your order will be delivered by DHL tomorrow between 11:26 and 14:26. Track progress example.com/n.php?la4pmtf6u yewv
+You have (1) Pending Package! Ref: DHL-6461W Last chance to PICK it up > example.com/t.php?kdnypf0ng0
+You must enter your details 2cc receive your package with DHL crabsunion.com/0axazu.php?gdk642k
+ARRIVAL today: your Amazon package. More INFO at example.com/n.php?la8zvtf0u
+Arriving today: your (d08) Amazon {s7} package. More info at example.com/n.php?ps7gxif4s
+
+
+
+
+ 
+
+
+Example: An SMS that says your order will be delivered soon
+
+
+ 
+
+
+Example: This SMS says it's your last chance to pick up a pending package.
+
+
+ 
+
+
+Example: This SMS says that a parcel is coming today.
+
+
+ 
+
+
+Example: SMS that claims you have 2 packages and it is your last chance to collect.
+
+
+ 
+
+
+Example: This SMS asks you to click to track a package.
+
+Voicemail and missed call notifications (August 2021)
+Missed call and voicemail messages started circulating in Australia in August 2021. They often begin with 5-9 random lowercase letters or numbers, then say you had a missed call or voicemail message.
+The text message often includes several misspellings. Here are some examples.
+
+ab12c3 Nfw voice message received
+gh6tr7 Voicemail message received
+x78y9z New oozce-message received
+
+After saying you have a missed call, voicemail or message, the messages include a link. The message may also say the voicemail message will be automatically deleted if you don’t access it.
+
+
+
+ 
+
+
+
+Example: Android's spam/blocked folder with several scam messages 
+
+
+ 
+
+
+
+Example: A scam message saying that a voicemail message was received.
+
+
+ 
+
+
+
+Example: A fake voice message notification on an iPhone
+
+
+ 
+
+
+
+Example: A text message saying that the recipient missed a call. 
+
+
+ 
+
+
+
+Example: An iPhone notification showing a scam message about a missed call.
+
+What happens if you click or tap the link
+Clicking/tapping the link could lead to downloading malware (malicious software) to your phone.
+Here's what each type of scam looks like.
+For photo upload texts
+You'll see a screen with:
+
+a warning that your device has been infected with Flubot
+a button or link that asks you to 'install security update'
+
+The page sometimes says that a window may appear preventing the installation and that you should enable the instillation via your devices settings.
+For delivery texts
+You'll see a screen with:
+
+stolen DHL / courier branding
+a button or link asking you to download an app to track your delivery's progress
+
+The page sometimes says your phone may flag the app as suspicious and that you should ignore this warning.
+For voicemail/missed call texts
+You'll see a screen with:
+
+your phone number
+a note saying how long the fake message is (such as 2 minutes and 34 seconds)
+a link to 'Download voicemail app' and instructions to enable the download of the application if this was blocked initially by your phone.
+
+If you have an Android device
+If you have an Android device, it will download an application called Voicemail71.apk, Update42.apk’ or DHL34.apk. This application is malware.
+You would then be asked to install the application.
+The landing page that fraudulently states your device is infected with Flubot can look like this:
+
+ 
+
+
+The landing page that asks you to download the fake DHL application can look like this:
+
+ 
+
+
+The application may be able to:
+
+read your text messages
+send text messages from your phone
+make phone calls from your number
+access your contacts
+
+Installing the software is likely to give scammers access to your passwords and accounts. They may be able to use this information to steal your money or personal information.
+It will also ask other infected Australian phones to send Flubot messages to the numbers it steals from your phone, continuing and expanding the scam.
+If you have an iPhone
+If you have an iPhone, you may see a link to download software. This software isn’t the same as Flubot, but it can still damage your device.
+What to do if you’ve downloaded the Flubot
+
+Act immediately. If you have already clicked the link to download the application, your passwords and online accounts are now at risk from hackers.
+
+Don't enter any passwords or log into any accounts until you have followed the recommended steps. If you need to check your online banking, use a different device to do so.
+Clean your device
+Cleaning your device using the steps recommended will remove the malicious software from your device.
+To clean your device, you can:
+
+contact an IT professional
+download official Android anti-virus software through the Google Play Store
+perform a factory reset of the device, as soon as possible.
+
+The best way to make sure that your phone is clean is to use the 'Erase all Content and Settings' or 'Factory reset' features. The exact name of the feature will depend on the device you have. Performing this reset of your device will delete all of your data including photos, messages, and authentication applications.
+When performing a factory reset it's important that you don't restore from any backups created after you downloaded the app, as they will be infected.
+Change your passwords and secure your information
+If you have logged in to any accounts or apps using a password since downloading the app, you need to change your passwords.
+If you have used the same passwords for any other accounts, you also need to change those passwords.
+Contact your bank and ensure your accounts are secure.
+How to protect yourself
+
+Do not click on links in text messages that contain a link with a series of random numbers and letters.
+Do not call back the individual who sent the text. It’s unlikely that they are a scammer or criminal. Scammers can disguise their caller ID as legitimate numbers to carry out these scams. This is also known as spoofing.
+Delete the message immediately.
+Learn more about FluBot scams and other relevant phone scams  at the IDCARE website .
+
+Have you been scammed?
+
+Make a report to  ReportCyber if you have been a victim of this cybercrime.
+We encourage you to report scams to the ACCC via the report a scam page. This helps us to warn people about current scams, monitor trends and disrupt scams where possible. Please include details of the scam contact you received, for example by including the email or screenshot.
+If you have lost personal information to a scammer and are concerned, you can  contact IDCARE.
+Spread the word to your friends and family to protect them.
+
+Publication history
+
+23 August 2021: We first published this alert about Flubot.
+7 September 2021: We updated this alert with more information about fake parcel delivery messages.
+22 September: We updated this alert with more information about messages relating to Amazon
+7 October: We updated this alert with more information about photo upload texts and information about Flubot scammers regularly updating their text message wording.
+
+
+
+
+Read more
+
+
+
+
+ 
+
+
+
+ 
+Attempts to gain your personal information
+
+
+
+
+Scammers use all kinds of sneaky approaches to steal your personal details. Once obtained, they can use your identity to commit fraudulent activities such as using your credit card or opening a bank account.
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+ 
+Impersonation scams
+
+
+
+
+Identity theft is a type of fraud that involves using someone else's identity to steal money or gain other benefits.
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+ 
+Phishing
+
+
+
+
+Phishing scams are attempts by scammers to trick you into giving out your personal information such as your bank account numbers, passwords and credit card numbers.
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+ 
+Hacking
+
+
+
+
+Hacking occurs when a scammer gains access to your personal information by using technology to break into your computer, mobile device or network.
+
+
+
+
+
+
+
+
+
+Related news
+
+
+
+ 
+National Anti-Scam Centre warns of spike in scams threatening Chinese students
+
+
+
+
+
+21 Sep 2023
+
+
+
+
+
+
+
+ 
+Scam alert - new scam targets customers of loyalty points programs
+
+
+
+
+
+25 Jul 2023
+
+
+
+
+
+
+
+ 
+National Anti-Scam Centre
+
+
+
+
+
+2 Jun 2023
+
+
+
+
+
+
+
+ 
+ACCC calls for united front as scammers steal over $3bn from Australians
+
+
+
+
+
+17 Apr 2023
+
+
+
+
+
+
+
+ 
+ Bank impersonation scams robbing Australians of their life savings
+
+
+
+
+
+30 Mar 2023
+
+
+
+
+
+View more news & alerts
+
+
+
+
+
+
+
+
+
+
+6 Oct 2021
+
+
+Since August 2021, many Australians have been getting scam text messages about missed calls, voicemails or deliveries. We’ve received over 16,000 reports of these scams.  These scams have also already been a problem overseas in 2021.
+The text messages ask you to tap on a link to download or access something. There are a large number of variants of the Flubot text messages, but often they ask you to download an app to track or organise a time for a delivery, hear a voicemail message, or view photos that have been uploaded. However, the message is fake, there is no delivery, voicemail, or photos uploaded and the app is actually malicious software called Flubot.
+Android phones and iPhones can both receive texts from the Flubot.
+If you receive one of these messages, do not click or tap on the link. Delete the message immediately.
+What the scam messages look like
+
+Scammers are frequently updating the Flubot text message format. We’ll update this page regularly, but we recommend that you  check the @Scamwatch_gov Twitter account  for the most up to date warnings about these messages.
+
+Flubot text messages change regularly
+Flubot scammers are regularly updating the text messages they send out to try and infect your device with Flubot. Recently, we’ve received reports of messages relating to Zoom invites, Google verifications and ‘thank you’ messages from clinics, as well as the major categories.
+Flubot text messages include a link which almost always contains a series of 5-9 random letters and numbers at the end of the link
+As a general rule, if you receive a text message that contains a link, do not click on the link.
+Photo uploads
+Starting in October 2021, some Flubot messages now say that your photos have been uploaded. They provide a link to where the ‘album’ has been uploaded.
+The typical wording of these messages is:
+
+Someone uploaded your | pictures. A whole album is uploaded - | here: consult.priyalco.com/h/?cftlkv">consult.priyalco.com/h/?cftlkv y6j
+
+
+ 
+
+
+Example: An SMS that says someone has uploaded your photos
+We strongly recommend that you never click on the links in these messages. However, if you do accidentally click on this link, we note that this will take you to a page which claims your device is already infected with Flubot and tells you that you need to install a security update to remove Flubot.
+This is a clever trick by scammers; your phone is not infected, but installing the security update will infect your phone as it downloads the Flubot malware.
+Delivery notifications
+Starting in September 2021, many Flubot messages now talk about a delivery. They usually refer to DHL and always ask you to take some form of action in relation to the 'delivery'. We have also started to see reports referring to Amazon deliveries.
+Messages can include:
+
+scheduling a delivery time
+tracking a delivery
+managing a delivery that is 'in transit' or will be 'delivered soon'
+telling you it's your last chance to arrange pick up/delivery of a parcel
+asking you to enter your details to receive a package
+getting 'more information' about your delivery.
+
+Unlike earlier Flubot messages (which are also still circulating), the new text messages may not contain spelling mistakes, so they can be harder to spot. However, they do contain a website link followed by 5-9 random letters and numbers. Here are some examples:
+
+The delivery time for your parcel is 03/09. Check out your options: example.com/g.php?l2r54ya alfal
+Your DHL order ID1842225 will arrive soon. Track progress here
+Your order will be delivered by DHL tomorrow between 11:26 and 14:26. Track progress example.com/n.php?la4pmtf6u yewv
+You have (1) Pending Package! Ref: DHL-6461W Last chance to PICK it up > example.com/t.php?kdnypf0ng0
+You must enter your details 2cc receive your package with DHL crabsunion.com/0axazu.php?gdk642k
+ARRIVAL today: your Amazon package. More INFO at example.com/n.php?la8zvtf0u
+Arriving today: your (d08) Amazon {s7} package. More info at example.com/n.php?ps7gxif4s
+
+
+
+
+ 
+
+
+Example: An SMS that says your order will be delivered soon
+
+
+ 
+
+
+Example: This SMS says it's your last chance to pick up a pending package.
+
+
+ 
+
+
+Example: This SMS says that a parcel is coming today.
+
+
+ 
+
+
+Example: SMS that claims you have 2 packages and it is your last chance to collect.
+
+
+ 
+
+
+Example: This SMS asks you to click to track a package.
+
+Voicemail and missed call notifications (August 2021)
+Missed call and voicemail messages started circulating in Australia in August 2021. They often begin with 5-9 random lowercase letters or numbers, then say you had a missed call or voicemail message.
+The text message often includes several misspellings. Here are some examples.
+
+ab12c3 Nfw voice message received
+gh6tr7 Voicemail message received
+x78y9z New oozce-message received
+
+After saying you have a missed call, voicemail or message, the messages include a link. The message may also say the voicemail message will be automatically deleted if you don’t access it.
+
+
+
+ 
+
+
+
+Example: Android's spam/blocked folder with several scam messages 
+
+
+ 
+
+
+
+Example: A scam message saying that a voicemail message was received.
+
+
+ 
+
+
+
+Example: A fake voice message notification on an iPhone
+
+
+ 
+
+
+
+Example: A text message saying that the recipient missed a call. 
+
+
+ 
+
+
+
+Example: An iPhone notification showing a scam message about a missed call.
+
+What happens if you click or tap the link
+Clicking/tapping the link could lead to downloading malware (malicious software) to your phone.
+Here's what each type of scam looks like.
+For photo upload texts
+You'll see a screen with:
+
+a warning that your device has been infected with Flubot
+a button or link that asks you to 'install security update'
+
+The page sometimes says that a window may appear preventing the installation and that you should enable the instillation via your devices settings.
+For delivery texts
+You'll see a screen with:
+
+stolen DHL / courier branding
+a button or link asking you to download an app to track your delivery's progress
+
+The page sometimes says your phone may flag the app as suspicious and that you should ignore this warning.
+For voicemail/missed call texts
+You'll see a screen with:
+
+your phone number
+a note saying how long the fake message is (such as 2 minutes and 34 seconds)
+a link to 'Download voicemail app' and instructions to enable the download of the application if this was blocked initially by your phone.
+
+If you have an Android device
+If you have an Android device, it will download an application called Voicemail71.apk, Update42.apk’ or DHL34.apk. This application is malware.
+You would then be asked to install the application.
+The landing page that fraudulently states your device is infected with Flubot can look like this:
+
+ 
+
+
+The landing page that asks you to download the fake DHL application can look like this:
+
+ 
+
+
+The application may be able to:
+
+read your text messages
+send text messages from your phone
+make phone calls from your number
+access your contacts
+
+Installing the software is likely to give scammers access to your passwords and accounts. They may be able to use this information to steal your money or personal information.
+It will also ask other infected Australian phones to send Flubot messages to the numbers it steals from your phone, continuing and expanding the scam.
+If you have an iPhone
+If you have an iPhone, you may see a link to download software. This software isn’t the same as Flubot, but it can still damage your device.
+What to do if you’ve downloaded the Flubot
+
+Act immediately. If you have already clicked the link to download the application, your passwords and online accounts are now at risk from hackers.
+
+Don't enter any passwords or log into any accounts until you have followed the recommended steps. If you need to check your online banking, use a different device to do so.
+Clean your device
+Cleaning your device using the steps recommended will remove the malicious software from your device.
+To clean your device, you can:
+
+contact an IT professional
+download official Android anti-virus software through the Google Play Store
+perform a factory reset of the device, as soon as possible.
+
+The best way to make sure that your phone is clean is to use the 'Erase all Content and Settings' or 'Factory reset' features. The exact name of the feature will depend on the device you have. Performing this reset of your device will delete all of your data including photos, messages, and authentication applications.
+When performing a factory reset it's important that you don't restore from any backups created after you downloaded the app, as they will be infected.
+Change your passwords and secure your information
+If you have logged in to any accounts or apps using a password since downloading the app, you need to change your passwords.
+If you have used the same passwords for any other accounts, you also need to change those passwords.
+Contact your bank and ensure your accounts are secure.
+How to protect yourself
+
+Do not click on links in text messages that contain a link with a series of random numbers and letters.
+Do not call back the individual who sent the text. It’s unlikely that they are a scammer or criminal. Scammers can disguise their caller ID as legitimate numbers to carry out these scams. This is also known as spoofing.
+Delete the message immediately.
+Learn more about FluBot scams and other relevant phone scams  at the IDCARE website .
+
+Have you been scammed?
+
+Make a report to  ReportCyber if you have been a victim of this cybercrime.
+We encourage you to report scams to the ACCC via the report a scam page. This helps us to warn people about current scams, monitor trends and disrupt scams where possible. Please include details of the scam contact you received, for example by including the email or screenshot.
+If you have lost personal information to a scammer and are concerned, you can  contact IDCARE.
+Spread the word to your friends and family to protect them.
+
+Publication history
+
+23 August 2021: We first published this alert about Flubot.
+7 September 2021: We updated this alert with more information about fake parcel delivery messages.
+22 September: We updated this alert with more information about messages relating to Amazon
+7 October: We updated this alert with more information about photo upload texts and information about Flubot scammers regularly updating their text message wording.
+
+
+
+
+Read more
+
+
+
+
+ 
+
+
+
+ 
+Attempts to gain your personal information
+
+
+
+
+Scammers use all kinds of sneaky approaches to steal your personal details. Once obtained, they can use your identity to commit fraudulent activities such as using your credit card or opening a bank account.
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+ 
+Impersonation scams
+
+
+
+
+Identity theft is a type of fraud that involves using someone else's identity to steal money or gain other benefits.
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+ 
+Phishing
+
+
+
+
+Phishing scams are attempts by scammers to trick you into giving out your personal information such as your bank account numbers, passwords and credit card numbers.
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+ 
+Hacking
+
+
+
+
+Hacking occurs when a scammer gains access to your personal information by using technology to break into your computer, mobile device or network.
+
+
+
+
+
+
+
+
+
+Related news
+
+
+
+ 
+National Anti-Scam Centre warns of spike in scams threatening Chinese students
+
+
+
+
+
+21 Sep 2023
+
+
+
+
+
+
+
+ 
+Scam alert - new scam targets customers of loyalty points programs
+
+
+
+
+
+25 Jul 2023
+
+
+
+
+
+
+
+ 
+National Anti-Scam Centre
+
+
+
+
+
+2 Jun 2023
+
+
+
+
+
+
+
+ 
+ACCC calls for united front as scammers steal over $3bn from Australians
+
+
+
+
+
+17 Apr 2023
+
+
+
+
+
+
+
+ 
+ Bank impersonation scams robbing Australians of their life savings
+
+
+
+
+
+30 Mar 2023
+
+
+
+
+
+View more news & alerts
+
+
+
+
+
+
+
+6 Oct 2021
+
+
+Since August 2021, many Australians have been getting scam text messages about missed calls, voicemails or deliveries. We’ve received over 16,000 reports of these scams.  These scams have also already been a problem overseas in 2021.
+The text messages ask you to tap on a link to download or access something. There are a large number of variants of the Flubot text messages, but often they ask you to download an app to track or organise a time for a delivery, hear a voicemail message, or view photos that have been uploaded. However, the message is fake, there is no delivery, voicemail, or photos uploaded and the app is actually malicious software called Flubot.
+Android phones and iPhones can both receive texts from the Flubot.
+If you receive one of these messages, do not click or tap on the link. Delete the message immediately.
+What the scam messages look like
+
+Scammers are frequently updating the Flubot text message format. We’ll update this page regularly, but we recommend that you  check the @Scamwatch_gov Twitter account  for the most up to date warnings about these messages.
+
+Flubot text messages change regularly
+Flubot scammers are regularly updating the text messages they send out to try and infect your device with Flubot. Recently, we’ve received reports of messages relating to Zoom invites, Google verifications and ‘thank you’ messages from clinics, as well as the major categories.
+Flubot text messages include a link which almost always contains a series of 5-9 random letters and numbers at the end of the link
+As a general rule, if you receive a text message that contains a link, do not click on the link.
+Photo uploads
+Starting in October 2021, some Flubot messages now say that your photos have been uploaded. They provide a link to where the ‘album’ has been uploaded.
+The typical wording of these messages is:
+
+Someone uploaded your | pictures. A whole album is uploaded - | here: consult.priyalco.com/h/?cftlkv">consult.priyalco.com/h/?cftlkv y6j
+
+
+ 
+
+
+Example: An SMS that says someone has uploaded your photos
+We strongly recommend that you never click on the links in these messages. However, if you do accidentally click on this link, we note that this will take you to a page which claims your device is already infected with Flubot and tells you that you need to install a security update to remove Flubot.
+This is a clever trick by scammers; your phone is not infected, but installing the security update will infect your phone as it downloads the Flubot malware.
+Delivery notifications
+Starting in September 2021, many Flubot messages now talk about a delivery. They usually refer to DHL and always ask you to take some form of action in relation to the 'delivery'. We have also started to see reports referring to Amazon deliveries.
+Messages can include:
+
+scheduling a delivery time
+tracking a delivery
+managing a delivery that is 'in transit' or will be 'delivered soon'
+telling you it's your last chance to arrange pick up/delivery of a parcel
+asking you to enter your details to receive a package
+getting 'more information' about your delivery.
+
+Unlike earlier Flubot messages (which are also still circulating), the new text messages may not contain spelling mistakes, so they can be harder to spot. However, they do contain a website link followed by 5-9 random letters and numbers. Here are some examples:
+
+The delivery time for your parcel is 03/09. Check out your options: example.com/g.php?l2r54ya alfal
+Your DHL order ID1842225 will arrive soon. Track progress here
+Your order will be delivered by DHL tomorrow between 11:26 and 14:26. Track progress example.com/n.php?la4pmtf6u yewv
+You have (1) Pending Package! Ref: DHL-6461W Last chance to PICK it up > example.com/t.php?kdnypf0ng0
+You must enter your details 2cc receive your package with DHL crabsunion.com/0axazu.php?gdk642k
+ARRIVAL today: your Amazon package. More INFO at example.com/n.php?la8zvtf0u
+Arriving today: your (d08) Amazon {s7} package. More info at example.com/n.php?ps7gxif4s
+
+
+
+
+ 
+
+
+Example: An SMS that says your order will be delivered soon
+
+
+ 
+
+
+Example: This SMS says it's your last chance to pick up a pending package.
+
+
+ 
+
+
+Example: This SMS says that a parcel is coming today.
+
+
+ 
+
+
+Example: SMS that claims you have 2 packages and it is your last chance to collect.
+
+
+ 
+
+
+Example: This SMS asks you to click to track a package.
+
+Voicemail and missed call notifications (August 2021)
+Missed call and voicemail messages started circulating in Australia in August 2021. They often begin with 5-9 random lowercase letters or numbers, then say you had a missed call or voicemail message.
+The text message often includes several misspellings. Here are some examples.
+
+ab12c3 Nfw voice message received
+gh6tr7 Voicemail message received
+x78y9z New oozce-message received
+
+After saying you have a missed call, voicemail or message, the messages include a link. The message may also say the voicemail message will be automatically deleted if you don’t access it.
+
+
+
+ 
+
+
+
+Example: Android's spam/blocked folder with several scam messages 
+
+
+ 
+
+
+
+Example: A scam message saying that a voicemail message was received.
+
+
+ 
+
+
+
+Example: A fake voice message notification on an iPhone
+
+
+ 
+
+
+
+Example: A text message saying that the recipient missed a call. 
+
+
+ 
+
+
+
+Example: An iPhone notification showing a scam message about a missed call.
+
+What happens if you click or tap the link
+Clicking/tapping the link could lead to downloading malware (malicious software) to your phone.
+Here's what each type of scam looks like.
+For photo upload texts
+You'll see a screen with:
+
+a warning that your device has been infected with Flubot
+a button or link that asks you to 'install security update'
+
+The page sometimes says that a window may appear preventing the installation and that you should enable the instillation via your devices settings.
+For delivery texts
+You'll see a screen with:
+
+stolen DHL / courier branding
+a button or link asking you to download an app to track your delivery's progress
+
+The page sometimes says your phone may flag the app as suspicious and that you should ignore this warning.
+For voicemail/missed call texts
+You'll see a screen with:
+
+your phone number
+a note saying how long the fake message is (such as 2 minutes and 34 seconds)
+a link to 'Download voicemail app' and instructions to enable the download of the application if this was blocked initially by your phone.
+
+If you have an Android device
+If you have an Android device, it will download an application called Voicemail71.apk, Update42.apk’ or DHL34.apk. This application is malware.
+You would then be asked to install the application.
+The landing page that fraudulently states your device is infected with Flubot can look like this:
+
+ 
+
+
+The landing page that asks you to download the fake DHL application can look like this:
+
+ 
+
+
+The application may be able to:
+
+read your text messages
+send text messages from your phone
+make phone calls from your number
+access your contacts
+
+Installing the software is likely to give scammers access to your passwords and accounts. They may be able to use this information to steal your money or personal information.
+It will also ask other infected Australian phones to send Flubot messages to the numbers it steals from your phone, continuing and expanding the scam.
+If you have an iPhone
+If you have an iPhone, you may see a link to download software. This software isn’t the same as Flubot, but it can still damage your device.
+What to do if you’ve downloaded the Flubot
+
+Act immediately. If you have already clicked the link to download the application, your passwords and online accounts are now at risk from hackers.
+
+Don't enter any passwords or log into any accounts until you have followed the recommended steps. If you need to check your online banking, use a different device to do so.
+Clean your device
+Cleaning your device using the steps recommended will remove the malicious software from your device.
+To clean your device, you can:
+
+contact an IT professional
+download official Android anti-virus software through the Google Play Store
+perform a factory reset of the device, as soon as possible.
+
+The best way to make sure that your phone is clean is to use the 'Erase all Content and Settings' or 'Factory reset' features. The exact name of the feature will depend on the device you have. Performing this reset of your device will delete all of your data including photos, messages, and authentication applications.
+When performing a factory reset it's important that you don't restore from any backups created after you downloaded the app, as they will be infected.
+Change your passwords and secure your information
+If you have logged in to any accounts or apps using a password since downloading the app, you need to change your passwords.
+If you have used the same passwords for any other accounts, you also need to change those passwords.
+Contact your bank and ensure your accounts are secure.
+How to protect yourself
+
+Do not click on links in text messages that contain a link with a series of random numbers and letters.
+Do not call back the individual who sent the text. It’s unlikely that they are a scammer or criminal. Scammers can disguise their caller ID as legitimate numbers to carry out these scams. This is also known as spoofing.
+Delete the message immediately.
+Learn more about FluBot scams and other relevant phone scams  at the IDCARE website .
+
+Have you been scammed?
+
+Make a report to  ReportCyber if you have been a victim of this cybercrime.
+We encourage you to report scams to the ACCC via the report a scam page. This helps us to warn people about current scams, monitor trends and disrupt scams where possible. Please include details of the scam contact you received, for example by including the email or screenshot.
+If you have lost personal information to a scammer and are concerned, you can  contact IDCARE.
+Spread the word to your friends and family to protect them.
+
+Publication history
+
+23 August 2021: We first published this alert about Flubot.
+7 September 2021: We updated this alert with more information about fake parcel delivery messages.
+22 September: We updated this alert with more information about messages relating to Amazon
+7 October: We updated this alert with more information about photo upload texts and information about Flubot scammers regularly updating their text message wording.
+
+
+
+
+Read more
+
+
+
+
+ 
+
+
+
+ 
+Attempts to gain your personal information
+
+
+
+
+Scammers use all kinds of sneaky approaches to steal your personal details. Once obtained, they can use your identity to commit fraudulent activities such as using your credit card or opening a bank account.
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+ 
+Impersonation scams
+
+
+
+
+Identity theft is a type of fraud that involves using someone else's identity to steal money or gain other benefits.
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+ 
+Phishing
+
+
+
+
+Phishing scams are attempts by scammers to trick you into giving out your personal information such as your bank account numbers, passwords and credit card numbers.
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+ 
+Hacking
+
+
+
+
+Hacking occurs when a scammer gains access to your personal information by using technology to break into your computer, mobile device or network.
+
+
+
+
+
+
+
+
+
+Related news
+
+
+
+ 
+National Anti-Scam Centre warns of spike in scams threatening Chinese students
+
+
+
+
+
+21 Sep 2023
+
+
+
+
+
+
+
+ 
+Scam alert - new scam targets customers of loyalty points programs
+
+
+
+
+
+25 Jul 2023
+
+
+
+
+
+
+
+ 
+National Anti-Scam Centre
+
+
+
+
+
+2 Jun 2023
+
+
+
+
+
+
+
+ 
+ACCC calls for united front as scammers steal over $3bn from Australians
+
+
+
+
+
+17 Apr 2023
+
+
+
+
+
+
+
+ 
+ Bank impersonation scams robbing Australians of their life savings
+
+
+
+
+
+30 Mar 2023
+
+
+
+
+
+View more news & alerts
+
+
+
+
+6 Oct 2021
+
+
+Since August 2021, many Australians have been getting scam text messages about missed calls, voicemails or deliveries. We’ve received over 16,000 reports of these scams.  These scams have also already been a problem overseas in 2021.
+The text messages ask you to tap on a link to download or access something. There are a large number of variants of the Flubot text messages, but often they ask you to download an app to track or organise a time for a delivery, hear a voicemail message, or view photos that have been uploaded. However, the message is fake, there is no delivery, voicemail, or photos uploaded and the app is actually malicious software called Flubot.
+Android phones and iPhones can both receive texts from the Flubot.
+If you receive one of these messages, do not click or tap on the link. Delete the message immediately.
+What the scam messages look like
+
+Scammers are frequently updating the Flubot text message format. We’ll update this page regularly, but we recommend that you  check the @Scamwatch_gov Twitter account  for the most up to date warnings about these messages.
+
+Flubot text messages change regularly
+Flubot scammers are regularly updating the text messages they send out to try and infect your device with Flubot. Recently, we’ve received reports of messages relating to Zoom invites, Google verifications and ‘thank you’ messages from clinics, as well as the major categories.
+Flubot text messages include a link which almost always contains a series of 5-9 random letters and numbers at the end of the link
+As a general rule, if you receive a text message that contains a link, do not click on the link.
+Photo uploads
+Starting in October 2021, some Flubot messages now say that your photos have been uploaded. They provide a link to where the ‘album’ has been uploaded.
+The typical wording of these messages is:
+
+Someone uploaded your | pictures. A whole album is uploaded - | here: consult.priyalco.com/h/?cftlkv">consult.priyalco.com/h/?cftlkv y6j
+
+
+ 
+
+
+Example: An SMS that says someone has uploaded your photos
+We strongly recommend that you never click on the links in these messages. However, if you do accidentally click on this link, we note that this will take you to a page which claims your device is already infected with Flubot and tells you that you need to install a security update to remove Flubot.
+This is a clever trick by scammers; your phone is not infected, but installing the security update will infect your phone as it downloads the Flubot malware.
+Delivery notifications
+Starting in September 2021, many Flubot messages now talk about a delivery. They usually refer to DHL and always ask you to take some form of action in relation to the 'delivery'. We have also started to see reports referring to Amazon deliveries.
+Messages can include:
+
+scheduling a delivery time
+tracking a delivery
+managing a delivery that is 'in transit' or will be 'delivered soon'
+telling you it's your last chance to arrange pick up/delivery of a parcel
+asking you to enter your details to receive a package
+getting 'more information' about your delivery.
+
+Unlike earlier Flubot messages (which are also still circulating), the new text messages may not contain spelling mistakes, so they can be harder to spot. However, they do contain a website link followed by 5-9 random letters and numbers. Here are some examples:
+
+The delivery time for your parcel is 03/09. Check out your options: example.com/g.php?l2r54ya alfal
+Your DHL order ID1842225 will arrive soon. Track progress here
+Your order will be delivered by DHL tomorrow between 11:26 and 14:26. Track progress example.com/n.php?la4pmtf6u yewv
+You have (1) Pending Package! Ref: DHL-6461W Last chance to PICK it up > example.com/t.php?kdnypf0ng0
+You must enter your details 2cc receive your package with DHL crabsunion.com/0axazu.php?gdk642k
+ARRIVAL today: your Amazon package. More INFO at example.com/n.php?la8zvtf0u
+Arriving today: your (d08) Amazon {s7} package. More info at example.com/n.php?ps7gxif4s
+
+
+
+
+ 
+
+
+Example: An SMS that says your order will be delivered soon
+
+
+ 
+
+
+Example: This SMS says it's your last chance to pick up a pending package.
+
+
+ 
+
+
+Example: This SMS says that a parcel is coming today.
+
+
+ 
+
+
+Example: SMS that claims you have 2 packages and it is your last chance to collect.
+
+
+ 
+
+
+Example: This SMS asks you to click to track a package.
+
+Voicemail and missed call notifications (August 2021)
+Missed call and voicemail messages started circulating in Australia in August 2021. They often begin with 5-9 random lowercase letters or numbers, then say you had a missed call or voicemail message.
+The text message often includes several misspellings. Here are some examples.
+
+ab12c3 Nfw voice message received
+gh6tr7 Voicemail message received
+x78y9z New oozce-message received
+
+After saying you have a missed call, voicemail or message, the messages include a link. The message may also say the voicemail message will be automatically deleted if you don’t access it.
+
+
+
+ 
+
+
+
+Example: Android's spam/blocked folder with several scam messages 
+
+
+ 
+
+
+
+Example: A scam message saying that a voicemail message was received.
+
+
+ 
+
+
+
+Example: A fake voice message notification on an iPhone
+
+
+ 
+
+
+
+Example: A text message saying that the recipient missed a call. 
+
+
+ 
+
+
+
+Example: An iPhone notification showing a scam message about a missed call.
+
+What happens if you click or tap the link
+Clicking/tapping the link could lead to downloading malware (malicious software) to your phone.
+Here's what each type of scam looks like.
+For photo upload texts
+You'll see a screen with:
+
+a warning that your device has been infected with Flubot
+a button or link that asks you to 'install security update'
+
+The page sometimes says that a window may appear preventing the installation and that you should enable the instillation via your devices settings.
+For delivery texts
+You'll see a screen with:
+
+stolen DHL / courier branding
+a button or link asking you to download an app to track your delivery's progress
+
+The page sometimes says your phone may flag the app as suspicious and that you should ignore this warning.
+For voicemail/missed call texts
+You'll see a screen with:
+
+your phone number
+a note saying how long the fake message is (such as 2 minutes and 34 seconds)
+a link to 'Download voicemail app' and instructions to enable the download of the application if this was blocked initially by your phone.
+
+If you have an Android device
+If you have an Android device, it will download an application called Voicemail71.apk, Update42.apk’ or DHL34.apk. This application is malware.
+You would then be asked to install the application.
+The landing page that fraudulently states your device is infected with Flubot can look like this:
+
+ 
+
+
+The landing page that asks you to download the fake DHL application can look like this:
+
+ 
+
+
+The application may be able to:
+
+read your text messages
+send text messages from your phone
+make phone calls from your number
+access your contacts
+
+Installing the software is likely to give scammers access to your passwords and accounts. They may be able to use this information to steal your money or personal information.
+It will also ask other infected Australian phones to send Flubot messages to the numbers it steals from your phone, continuing and expanding the scam.
+If you have an iPhone
+If you have an iPhone, you may see a link to download software. This software isn’t the same as Flubot, but it can still damage your device.
+What to do if you’ve downloaded the Flubot
+
+Act immediately. If you have already clicked the link to download the application, your passwords and online accounts are now at risk from hackers.
+
+Don't enter any passwords or log into any accounts until you have followed the recommended steps. If you need to check your online banking, use a different device to do so.
+Clean your device
+Cleaning your device using the steps recommended will remove the malicious software from your device.
+To clean your device, you can:
+
+contact an IT professional
+download official Android anti-virus software through the Google Play Store
+perform a factory reset of the device, as soon as possible.
+
+The best way to make sure that your phone is clean is to use the 'Erase all Content and Settings' or 'Factory reset' features. The exact name of the feature will depend on the device you have. Performing this reset of your device will delete all of your data including photos, messages, and authentication applications.
+When performing a factory reset it's important that you don't restore from any backups created after you downloaded the app, as they will be infected.
+Change your passwords and secure your information
+If you have logged in to any accounts or apps using a password since downloading the app, you need to change your passwords.
+If you have used the same passwords for any other accounts, you also need to change those passwords.
+Contact your bank and ensure your accounts are secure.
+How to protect yourself
+
+Do not click on links in text messages that contain a link with a series of random numbers and letters.
+Do not call back the individual who sent the text. It’s unlikely that they are a scammer or criminal. Scammers can disguise their caller ID as legitimate numbers to carry out these scams. This is also known as spoofing.
+Delete the message immediately.
+Learn more about FluBot scams and other relevant phone scams  at the IDCARE website .
+
+Have you been scammed?
+
+Make a report to  ReportCyber if you have been a victim of this cybercrime.
+We encourage you to report scams to the ACCC via the report a scam page. This helps us to warn people about current scams, monitor trends and disrupt scams where possible. Please include details of the scam contact you received, for example by including the email or screenshot.
+If you have lost personal information to a scammer and are concerned, you can  contact IDCARE.
+Spread the word to your friends and family to protect them.
+
+Publication history
+
+23 August 2021: We first published this alert about Flubot.
+7 September 2021: We updated this alert with more information about fake parcel delivery messages.
+22 September: We updated this alert with more information about messages relating to Amazon
+7 October: We updated this alert with more information about photo upload texts and information about Flubot scammers regularly updating their text message wording.
+
+
+
+Since August 2021, many Australians have been getting scam text messages about missed calls, voicemails or deliveries. We’ve received over 16,000 reports of these scams.  These scams have also already been a problem overseas in 2021.
+The text messages ask you to tap on a link to download or access something. There are a large number of variants of the Flubot text messages, but often they ask you to download an app to track or organise a time for a delivery, hear a voicemail message, or view photos that have been uploaded. However, the message is fake, there is no delivery, voicemail, or photos uploaded and the app is actually malicious software called Flubot.
+Android phones and iPhones can both receive texts from the Flubot.
+If you receive one of these messages, do not click or tap on the link. Delete the message immediately.
+What the scam messages look like
+
+Scammers are frequently updating the Flubot text message format. We’ll update this page regularly, but we recommend that you  check the @Scamwatch_gov Twitter account  for the most up to date warnings about these messages.
+
+Flubot text messages change regularly
+Flubot scammers are regularly updating the text messages they send out to try and infect your device with Flubot. Recently, we’ve received reports of messages relating to Zoom invites, Google verifications and ‘thank you’ messages from clinics, as well as the major categories.
+Flubot text messages include a link which almost always contains a series of 5-9 random letters and numbers at the end of the link
+As a general rule, if you receive a text message that contains a link, do not click on the link.
+Photo uploads
+Starting in October 2021, some Flubot messages now say that your photos have been uploaded. They provide a link to where the ‘album’ has been uploaded.
+The typical wording of these messages is:
+
+Someone uploaded your | pictures. A whole album is uploaded - | here: consult.priyalco.com/h/?cftlkv">consult.priyalco.com/h/?cftlkv y6j
+
+
+ 
+
+
+Example: An SMS that says someone has uploaded your photos
+We strongly recommend that you never click on the links in these messages. However, if you do accidentally click on this link, we note that this will take you to a page which claims your device is already infected with Flubot and tells you that you need to install a security update to remove Flubot.
+This is a clever trick by scammers; your phone is not infected, but installing the security update will infect your phone as it downloads the Flubot malware.
+Delivery notifications
+Starting in September 2021, many Flubot messages now talk about a delivery. They usually refer to DHL and always ask you to take some form of action in relation to the 'delivery'. We have also started to see reports referring to Amazon deliveries.
+Messages can include:
+
+scheduling a delivery time
+tracking a delivery
+managing a delivery that is 'in transit' or will be 'delivered soon'
+telling you it's your last chance to arrange pick up/delivery of a parcel
+asking you to enter your details to receive a package
+getting 'more information' about your delivery.
+
+Unlike earlier Flubot messages (which are also still circulating), the new text messages may not contain spelling mistakes, so they can be harder to spot. However, they do contain a website link followed by 5-9 random letters and numbers. Here are some examples:
+
+The delivery time for your parcel is 03/09. Check out your options: example.com/g.php?l2r54ya alfal
+Your DHL order ID1842225 will arrive soon. Track progress here
+Your order will be delivered by DHL tomorrow between 11:26 and 14:26. Track progress example.com/n.php?la4pmtf6u yewv
+You have (1) Pending Package! Ref: DHL-6461W Last chance to PICK it up > example.com/t.php?kdnypf0ng0
+You must enter your details 2cc receive your package with DHL crabsunion.com/0axazu.php?gdk642k
+ARRIVAL today: your Amazon package. More INFO at example.com/n.php?la8zvtf0u
+Arriving today: your (d08) Amazon {s7} package. More info at example.com/n.php?ps7gxif4s
+
+
+
+
+ 
+
+
+Example: An SMS that says your order will be delivered soon
+
+
+ 
+
+
+Example: This SMS says it's your last chance to pick up a pending package.
+
+
+ 
+
+
+Example: This SMS says that a parcel is coming today.
+
+
+ 
+
+
+Example: SMS that claims you have 2 packages and it is your last chance to collect.
+
+
+ 
+
+
+Example: This SMS asks you to click to track a package.
+
+Voicemail and missed call notifications (August 2021)
+Missed call and voicemail messages started circulating in Australia in August 2021. They often begin with 5-9 random lowercase letters or numbers, then say you had a missed call or voicemail message.
+The text message often includes several misspellings. Here are some examples.
+
+ab12c3 Nfw voice message received
+gh6tr7 Voicemail message received
+x78y9z New oozce-message received
+
+After saying you have a missed call, voicemail or message, the messages include a link. The message may also say the voicemail message will be automatically deleted if you don’t access it.
+
+
+
+ 
+
+
+
+Example: Android's spam/blocked folder with several scam messages 
+
+
+ 
+
+
+
+Example: A scam message saying that a voicemail message was received.
+
+
+ 
+
+
+
+Example: A fake voice message notification on an iPhone
+
+
+ 
+
+
+
+Example: A text message saying that the recipient missed a call. 
+
+
+ 
+
+
+
+Example: An iPhone notification showing a scam message about a missed call.
+
+What happens if you click or tap the link
+Clicking/tapping the link could lead to downloading malware (malicious software) to your phone.
+Here's what each type of scam looks like.
+For photo upload texts
+You'll see a screen with:
+
+a warning that your device has been infected with Flubot
+a button or link that asks you to 'install security update'
+
+The page sometimes says that a window may appear preventing the installation and that you should enable the instillation via your devices settings.
+For delivery texts
+You'll see a screen with:
+
+stolen DHL / courier branding
+a button or link asking you to download an app to track your delivery's progress
+
+The page sometimes says your phone may flag the app as suspicious and that you should ignore this warning.
+For voicemail/missed call texts
+You'll see a screen with:
+
+your phone number
+a note saying how long the fake message is (such as 2 minutes and 34 seconds)
+a link to 'Download voicemail app' and instructions to enable the download of the application if this was blocked initially by your phone.
+
+If you have an Android device
+If you have an Android device, it will download an application called Voicemail71.apk, Update42.apk’ or DHL34.apk. This application is malware.
+You would then be asked to install the application.
+The landing page that fraudulently states your device is infected with Flubot can look like this:
+
+ 
+
+
+The landing page that asks you to download the fake DHL application can look like this:
+
+ 
+
+
+The application may be able to:
+
+read your text messages
+send text messages from your phone
+make phone calls from your number
+access your contacts
+
+Installing the software is likely to give scammers access to your passwords and accounts. They may be able to use this information to steal your money or personal information.
+It will also ask other infected Australian phones to send Flubot messages to the numbers it steals from your phone, continuing and expanding the scam.
+If you have an iPhone
+If you have an iPhone, you may see a link to download software. This software isn’t the same as Flubot, but it can still damage your device.
+What to do if you’ve downloaded the Flubot
+
+Act immediately. If you have already clicked the link to download the application, your passwords and online accounts are now at risk from hackers.
+
+Don't enter any passwords or log into any accounts until you have followed the recommended steps. If you need to check your online banking, use a different device to do so.
+Clean your device
+Cleaning your device using the steps recommended will remove the malicious software from your device.
+To clean your device, you can:
+
+contact an IT professional
+download official Android anti-virus software through the Google Play Store
+perform a factory reset of the device, as soon as possible.
+
+The best way to make sure that your phone is clean is to use the 'Erase all Content and Settings' or 'Factory reset' features. The exact name of the feature will depend on the device you have. Performing this reset of your device will delete all of your data including photos, messages, and authentication applications.
+When performing a factory reset it's important that you don't restore from any backups created after you downloaded the app, as they will be infected.
+Change your passwords and secure your information
+If you have logged in to any accounts or apps using a password since downloading the app, you need to change your passwords.
+If you have used the same passwords for any other accounts, you also need to change those passwords.
+Contact your bank and ensure your accounts are secure.
+How to protect yourself
+
+Do not click on links in text messages that contain a link with a series of random numbers and letters.
+Do not call back the individual who sent the text. It’s unlikely that they are a scammer or criminal. Scammers can disguise their caller ID as legitimate numbers to carry out these scams. This is also known as spoofing.
+Delete the message immediately.
+Learn more about FluBot scams and other relevant phone scams  at the IDCARE website .
+
+Have you been scammed?
+
+Make a report to  ReportCyber if you have been a victim of this cybercrime.
+We encourage you to report scams to the ACCC via the report a scam page. This helps us to warn people about current scams, monitor trends and disrupt scams where possible. Please include details of the scam contact you received, for example by including the email or screenshot.
+If you have lost personal information to a scammer and are concerned, you can  contact IDCARE.
+Spread the word to your friends and family to protect them.
+
+Publication history
+
+23 August 2021: We first published this alert about Flubot.
+7 September 2021: We updated this alert with more information about fake parcel delivery messages.
+22 September: We updated this alert with more information about messages relating to Amazon
+7 October: We updated this alert with more information about photo upload texts and information about Flubot scammers regularly updating their text message wording.
+
+
+
+Scammers are frequently updating the Flubot text message format. We’ll update this page regularly, but we recommend that you  check the @Scamwatch_gov Twitter account  for the most up to date warnings about these messages.
+
+ 
+
+
+
+
+ 
+
+
+Example: An SMS that says your order will be delivered soon
+
+
+ 
+
+
+Example: This SMS says it's your last chance to pick up a pending package.
+
+
+ 
+
+
+Example: This SMS says that a parcel is coming today.
+
+
+ 
+
+
+Example: SMS that claims you have 2 packages and it is your last chance to collect.
+
+
+ 
+
+
+Example: This SMS asks you to click to track a package.
+
+
+
+ 
+
+
+Example: An SMS that says your order will be delivered soon
+ 
+
+
+
+ 
+
+
+Example: This SMS says it's your last chance to pick up a pending package.
+ 
+
+
+
+ 
+
+
+Example: This SMS says that a parcel is coming today.
+ 
+
+
+
+ 
+
+
+Example: SMS that claims you have 2 packages and it is your last chance to collect.
+ 
+
+
+
+ 
+
+
+Example: This SMS asks you to click to track a package.
+ 
+
+
+
+
+ 
+
+
+
+Example: Android's spam/blocked folder with several scam messages 
+
+
+ 
+
+
+
+Example: A scam message saying that a voicemail message was received.
+
+
+ 
+
+
+
+Example: A fake voice message notification on an iPhone
+
+
+ 
+
+
+
+Example: A text message saying that the recipient missed a call. 
+
+
+ 
+
+
+
+Example: An iPhone notification showing a scam message about a missed call.
+
+
+
+ 
+
+
+
+Example: Android's spam/blocked folder with several scam messages 
+ 
+
+
+
+ 
+
+
+
+Example: A scam message saying that a voicemail message was received.
+ 
+
+
+
+ 
+
+
+
+Example: A fake voice message notification on an iPhone
+ 
+
+
+
+ 
+
+
+
+Example: A text message saying that the recipient missed a call. 
+ 
+
+
+
+ 
+
+
+
+Example: An iPhone notification showing a scam message about a missed call.
+ 
+
+ 
+
+ 
+
+
+Act immediately. If you have already clicked the link to download the application, your passwords and online accounts are now at risk from hackers.
+
+
+Read more
+
+
+
+
+ 
+
+
+
+ 
+Attempts to gain your personal information
+
+
+
+
+Scammers use all kinds of sneaky approaches to steal your personal details. Once obtained, they can use your identity to commit fraudulent activities such as using your credit card or opening a bank account.
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+ 
+Impersonation scams
+
+
+
+
+Identity theft is a type of fraud that involves using someone else's identity to steal money or gain other benefits.
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+ 
+Phishing
+
+
+
+
+Phishing scams are attempts by scammers to trick you into giving out your personal information such as your bank account numbers, passwords and credit card numbers.
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+ 
+Hacking
+
+
+
+
+Hacking occurs when a scammer gains access to your personal information by using technology to break into your computer, mobile device or network.
+
+
+
+
+
+
+
+
+
+Read more
+
+
+
+
+ 
+
+
+
+ 
+Attempts to gain your personal information
+
+
+
+
+Scammers use all kinds of sneaky approaches to steal your personal details. Once obtained, they can use your identity to commit fraudulent activities such as using your credit card or opening a bank account.
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+ 
+Impersonation scams
+
+
+
+
+Identity theft is a type of fraud that involves using someone else's identity to steal money or gain other benefits.
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+ 
+Phishing
+
+
+
+
+Phishing scams are attempts by scammers to trick you into giving out your personal information such as your bank account numbers, passwords and credit card numbers.
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+ 
+Hacking
+
+
+
+
+Hacking occurs when a scammer gains access to your personal information by using technology to break into your computer, mobile device or network.
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+ 
+Attempts to gain your personal information
+
+
+
+
+Scammers use all kinds of sneaky approaches to steal your personal details. Once obtained, they can use your identity to commit fraudulent activities such as using your credit card or opening a bank account.
+
+
+
+
+
+
+
+ 
+
+
+
+ 
+Attempts to gain your personal information
+
+
+
+
+Scammers use all kinds of sneaky approaches to steal your personal details. Once obtained, they can use your identity to commit fraudulent activities such as using your credit card or opening a bank account.
+
+
+
+
+ 
+
+
+ 
+
+
+ 
+Attempts to gain your personal information
+
+
+
+
+Scammers use all kinds of sneaky approaches to steal your personal details. Once obtained, they can use your identity to commit fraudulent activities such as using your credit card or opening a bank account.
+
+
+
+Attempts to gain your personal information
+
+
+
+Scammers use all kinds of sneaky approaches to steal your personal details. Once obtained, they can use your identity to commit fraudulent activities such as using your credit card or opening a bank account.
+
+Scammers use all kinds of sneaky approaches to steal your personal details. Once obtained, they can use your identity to commit fraudulent activities such as using your credit card or opening a bank account.
+
+
+
+
+ 
+
+
+
+ 
+Impersonation scams
+
+
+
+
+Identity theft is a type of fraud that involves using someone else's identity to steal money or gain other benefits.
+
+
+
+
+
+
+
+
+ 
+
+
+
+ 
+Impersonation scams
+
+
+
+
+Identity theft is a type of fraud that involves using someone else's identity to steal money or gain other benefits.
+
+
+
+
+
+ 
+
+
+ 
+
+
+ 
+Impersonation scams
+
+
+
+
+Identity theft is a type of fraud that involves using someone else's identity to steal money or gain other benefits.
+
+
+
+
+Impersonation scams
+
+
+
+Identity theft is a type of fraud that involves using someone else's identity to steal money or gain other benefits.
+
+
+Identity theft is a type of fraud that involves using someone else's identity to steal money or gain other benefits.
+
+
+
+
+
+ 
+
+
+
+ 
+Phishing
+
+
+
+
+Phishing scams are attempts by scammers to trick you into giving out your personal information such as your bank account numbers, passwords and credit card numbers.
+
+
+
+
+
+
+
+
+ 
+
+
+
+ 
+Phishing
+
+
+
+
+Phishing scams are attempts by scammers to trick you into giving out your personal information such as your bank account numbers, passwords and credit card numbers.
+
+
+
+
+
+ 
+
+
+ 
+
+
+ 
+Phishing
+
+
+
+
+Phishing scams are attempts by scammers to trick you into giving out your personal information such as your bank account numbers, passwords and credit card numbers.
+
+
+
+
+Phishing
+
+
+
+Phishing scams are attempts by scammers to trick you into giving out your personal information such as your bank account numbers, passwords and credit card numbers.
+
+
+Phishing scams are attempts by scammers to trick you into giving out your personal information such as your bank account numbers, passwords and credit card numbers.
+
+
+
+
+
+ 
+
+
+
+ 
+Hacking
+
+
+
+
+Hacking occurs when a scammer gains access to your personal information by using technology to break into your computer, mobile device or network.
+
+
+
+
+
+
+
+
+ 
+
+
+
+ 
+Hacking
+
+
+
+
+Hacking occurs when a scammer gains access to your personal information by using technology to break into your computer, mobile device or network.
+
+
+
+
+
+ 
+
+
+ 
+
+
+ 
+Hacking
+
+
+
+
+Hacking occurs when a scammer gains access to your personal information by using technology to break into your computer, mobile device or network.
+
+
+
+
+Hacking
+
+
+
+Hacking occurs when a scammer gains access to your personal information by using technology to break into your computer, mobile device or network.
+
+
+Hacking occurs when a scammer gains access to your personal information by using technology to break into your computer, mobile device or network.
+
+
+Related news
+
+
+
+ 
+National Anti-Scam Centre warns of spike in scams threatening Chinese students
+
+
+
+
+
+21 Sep 2023
+
+
+
+
+
+
+
+ 
+Scam alert - new scam targets customers of loyalty points programs
+
+
+
+
+
+25 Jul 2023
+
+
+
+
+
+
+
+ 
+National Anti-Scam Centre
+
+
+
+
+
+2 Jun 2023
+
+
+
+
+
+
+
+ 
+ACCC calls for united front as scammers steal over $3bn from Australians
+
+
+
+
+
+17 Apr 2023
+
+
+
+
+
+
+
+ 
+ Bank impersonation scams robbing Australians of their life savings
+
+
+
+
+
+30 Mar 2023
+
+
+
+
+
+View more news & alerts
+
+
+
+
+Related news
+
+
+
+ 
+National Anti-Scam Centre warns of spike in scams threatening Chinese students
+
+
+
+
+
+21 Sep 2023
+
+
+
+
+
+
+
+ 
+Scam alert - new scam targets customers of loyalty points programs
+
+
+
+
+
+25 Jul 2023
+
+
+
+
+
+
+
+ 
+National Anti-Scam Centre
+
+
+
+
+
+2 Jun 2023
+
+
+
+
+
+
+
+ 
+ACCC calls for united front as scammers steal over $3bn from Australians
+
+
+
+
+
+17 Apr 2023
+
+
+
+
+
+
+
+ 
+ Bank impersonation scams robbing Australians of their life savings
+
+
+
+
+
+30 Mar 2023
+
+
+
+
+
+View more news & alerts
+
+
+
+
+
+ 
+National Anti-Scam Centre warns of spike in scams threatening Chinese students
+
+
+
+
+
+21 Sep 2023
+
+
+
+
+
+ 
+National Anti-Scam Centre warns of spike in scams threatening Chinese students
+
+
+
+
+
+National Anti-Scam Centre warns of spike in scams threatening Chinese students
+
+
+
+21 Sep 2023
+
+
+21 Sep 2023
+
+
+
+
+ 
+Scam alert - new scam targets customers of loyalty points programs
+
+
+
+
+
+25 Jul 2023
+
+
+
+
+
+ 
+Scam alert - new scam targets customers of loyalty points programs
+
+
+
+
+
+Scam alert - new scam targets customers of loyalty points programs
+
+
+
+25 Jul 2023
+
+
+25 Jul 2023
+
+
+
+
+ 
+National Anti-Scam Centre
+
+
+
+
+
+2 Jun 2023
+
+
+
+
+
+ 
+National Anti-Scam Centre
+
+
+
+
+
+National Anti-Scam Centre
+
+
+
+2 Jun 2023
+
+
+2 Jun 2023
+
+
+
+
+ 
+ACCC calls for united front as scammers steal over $3bn from Australians
+
+
+
+
+
+17 Apr 2023
+
+
+
+
+
+ 
+ACCC calls for united front as scammers steal over $3bn from Australians
+
+
+
+
+
+ACCC calls for united front as scammers steal over $3bn from Australians
+
+
+
+17 Apr 2023
+
+
+17 Apr 2023
+
+
+
+
+ 
+ Bank impersonation scams robbing Australians of their life savings
+
+
+
+
+
+30 Mar 2023
+
+
+
+
+
+ 
+ Bank impersonation scams robbing Australians of their life savings
+
+
+
+
+
+ Bank impersonation scams robbing Australians of their life savings
+
+
+
+30 Mar 2023
+
+
+30 Mar 2023
+
+
+
+
+
+Subscribe for email alerts on the latest scams.
+      
+       
+    
+
+Subscribe to email alerts
+
+
+
+
+
+
+
+
+Subscribe for email alerts on the latest scams.
+      
+       
+    
+
+Subscribe to email alerts
+
+
+
+
+
+
+Subscribe for email alerts on the latest scams.
+      
+       
+    
+
+Subscribe to email alerts
+
+
+
+
+
+Subscribe for email alerts on the latest scams.
+      
+       
+    
+
+Subscribe to email alerts
+
+
+
+Subscribe for email alerts on the latest scams.
+      
+       
+    
+
+Subscribe to email alerts
+
+
+
+
+
+
+
+
+ Follow Scamwatch on Twitter
+
+
+
+ 
+ Follow ACCC on Instagram
+ 
+ Scams Awareness Week videos on Youtube
+
+
+
+
+
+
+
+The ACCC acknowledges the Traditional Custodians of the lands across Australia on which we live and work. We acknowledge their connection to this Country and pay our respect to Elders past, present and emerging.
+
+
+
+Footer menu
+
+
+Privacy
+
+
+Disclaimer
+
+
+Accessibility
+
+
+Vulnerability disclosure
+
+
+
+
+
+
+
+
+
+
+
+ Follow Scamwatch on Twitter
+
+
+
+ 
+ Follow ACCC on Instagram
+ 
+ Scams Awareness Week videos on Youtube
+
+
+
+
+
+
+
+The ACCC acknowledges the Traditional Custodians of the lands across Australia on which we live and work. We acknowledge their connection to this Country and pay our respect to Elders past, present and emerging.
+
+
+
+Footer menu
+
+
+Privacy
+
+
+Disclaimer
+
+
+Accessibility
+
+
+Vulnerability disclosure
+
+
+
+
+
+
+
+
+
+ Follow Scamwatch on Twitter
+
+
+
+ 
+ Follow ACCC on Instagram
+ 
+ Scams Awareness Week videos on Youtube
+
+
+
+
+
+
+
+
+
+
+ Follow Scamwatch on Twitter
+
+
+
+ 
+ Follow ACCC on Instagram
+ 
+ Scams Awareness Week videos on Youtube
+
+
+
+
+
+
+ Follow Scamwatch on Twitter
+
+
+
+ 
+ Follow ACCC on Instagram
+ 
+ Scams Awareness Week videos on Youtube
+
+
+
+
+
+
+The ACCC acknowledges the Traditional Custodians of the lands across Australia on which we live and work. We acknowledge their connection to this Country and pay our respect to Elders past, present and emerging.
+
+
+The ACCC acknowledges the Traditional Custodians of the lands across Australia on which we live and work. We acknowledge their connection to this Country and pay our respect to Elders past, present and emerging.
+
+Missed delivery, call or voicemail (Flubot) scams | Scamwatch
+Missed delivery, call or voicemail (Flubot) scams
+
+Since August 2021, many Australians have been getting scam text messages about missed calls, voicemails or deliveries. We’ve received over 16,000 reports of these scams.  These scams have also already been a problem overseas in 2021.
+The text messages ask you to tap on a link to download or access something. There are a large number of variants of the Flubot text messages, but often they ask you to download an app to track or organise a time for a delivery, hear a voicemail message, or view photos that have been uploaded. However, the message is fake, there is no delivery, voicemail, or photos uploaded and the app is actually malicious software called Flubot.
+Android phones and iPhones can both receive texts from the Flubot.
+If you receive one of these messages, do not click or tap on the link. Delete the message immediately.
+Scammers are frequently updating the Flubot text message format. We’ll update this page regularly, but we recommend that you  check the @Scamwatch_gov Twitter account  for the most up to date warnings about these messages.
+Flubot scammers are regularly updating the text messages they send out to try and infect your device with Flubot. Recently, we’ve received reports of messages relating to Zoom invites, Google verifications and ‘thank you’ messages from clinics, as well as the major categories.
+Flubot text messages include a link which almost always contains a series of 5-9 random letters and numbers at the end of the link
+As a general rule, if you receive a text message that contains a link, do not click on the link.
+Starting in October 2021, some Flubot messages now say that your photos have been uploaded. They provide a link to where the ‘album’ has been uploaded.
+The typical wording of these messages is:
+Example: An SMS that says someone has uploaded your photos
+We strongly recommend that you never click on the links in these messages. However, if you do accidentally click on this link, we note that this will take you to a page which claims your device is already infected with Flubot and tells you that you need to install a security update to remove Flubot.
+This is a clever trick by scammers; your phone is not infected, but installing the security update will infect your phone as it downloads the Flubot malware.
+Starting in September 2021, many Flubot messages now talk about a delivery. They usually refer to DHL and always ask you to take some form of action in relation to the 'delivery'. We have also started to see reports referring to Amazon deliveries.
+Messages can include:
+Unlike earlier Flubot messages (which are also still circulating), the new text messages may not contain spelling mistakes, so they can be harder to spot. However, they do contain a website link followed by 5-9 random letters and numbers. Here are some examples:
+Missed call and voicemail messages started circulating in Australia in August 2021. They often begin with 5-9 random lowercase letters or numbers, then say you had a missed call or voicemail message.
+The text message often includes several misspellings. Here are some examples.
+After saying you have a missed call, voicemail or message, the messages include a link. The message may also say the voicemail message will be automatically deleted if you don’t access it.
+Clicking/tapping the link could lead to downloading malware (malicious software) to your phone.
+Here's what each type of scam looks like.
+For photo upload texts
+You'll see a screen with:
+The page sometimes says that a window may appear preventing the installation and that you should enable the instillation via your devices settings.
+You'll see a screen with:
+The page sometimes says your phone may flag the app as suspicious and that you should ignore this warning.
+You'll see a screen with:
+If you have an Android device, it will download an application called Voicemail71.apk, Update42.apk’ or DHL34.apk. This application is malware.
+You would then be asked to install the application.
+The landing page that fraudulently states your device is infected with Flubot can look like this:
+The landing page that asks you to download the fake DHL application can look like this:
+The application may be able to:
+Installing the software is likely to give scammers access to your passwords and accounts. They may be able to use this information to steal your money or personal information.
+It will also ask other infected Australian phones to send Flubot messages to the numbers it steals from your phone, continuing and expanding the scam.
+If you have an iPhone, you may see a link to download software. This software isn’t the same as Flubot, but it can still damage your device.
+Act immediately. If you have already clicked the link to download the application, your passwords and online accounts are now at risk from hackers.
+Don't enter any passwords or log into any accounts until you have followed the recommended steps. If you need to check your online banking, use a different device to do so.
+Cleaning your device using the steps recommended will remove the malicious software from your device.
+To clean your device, you can:
+The best way to make sure that your phone is clean is to use the 'Erase all Content and Settings' or 'Factory reset' features. The exact name of the feature will depend on the device you have. Performing this reset of your device will delete all of your data including photos, messages, and authentication applications.
+When performing a factory reset it's important that you don't restore from any backups created after you downloaded the app, as they will be infected.
+If you have logged in to any accounts or apps using a password since downloading the app, you need to change your passwords.
+If you have used the same passwords for any other accounts, you also need to change those passwords.
+Contact your bank and ensure your accounts are secure.
+Subscribe for email alerts on the latest scams.
+      
+       
+    
+
+
+The ACCC acknowledges the Traditional Custodians of the lands across Australia on which we live and work. We acknowledge their connection to this Country and pay our respect to Elders past, present and emerging.
+
+
+
+News and alerts
+
+
+Contact us
+
+
+
+
+ACCC
+
+
+Product Safety
+
+
+NASC
+
+
+
+
+
+
+Types of scams
+
+
+
+
+
+
+Protect yourself
+
+Expand submenu for "Protect yourself"
+
+
+
+
+
+
+
+Ways to spot and avoid scams
+
+
+
+
+
+What to do if you've been scammed
+
+
+
+
+
+Help someone who's being scammed
+
+
+
+
+
+Attempts to gain your personal information
+
+
+
+
+
+
+
+
+Report a scam
+
+
+
+
+
+
+News & alerts
+
+Expand submenu for "News & alerts"
+
+
+
+
+
+
+
+Browse news & alerts
+
+
+
+
+
+Subscribe to scam alert emails
+
+
+
+
+
+
+
+
+Research and resources
+
+Expand submenu for "Research and resources"
+
+
+
+
+
+
+
+Scam statistics
+
+
+
+
+
+Scam statistics - public beta
+
+
+
+
+
+
+The Little Black Book of Scams
+
+
+
+
+
+Scams Awareness Network
+
+
+
+
+
+Targeting scams report
+
+
+
+
+
+Resources
+
+
+
+
+
+Dealing with business impersonation scams
+
+
+
+
+
+
+Scams Awareness Week 2023
+
+
+
+
+
+
+
+
+About us
+
+Expand submenu for "About us"
+
+
+
+
+
+
+
+Contact us
+
+
+
+
+
+
+
+
+
+Ways to spot and avoid scams
+
+
+
+
+
+What to do if you've been scammed
+
+
+
+
+
+Help someone who's being scammed
+
+
+
+
+
+Attempts to gain your personal information
+
+
+
+
+
+
+
+Browse news & alerts
+
+
+
+
+
+Subscribe to scam alert emails
+
+
+
+
+
+
+
+Scam statistics
+
+
+
+
+
+Scam statistics - public beta
+
+
+
+
+
+
+The Little Black Book of Scams
+
+
+
+
+
+Scams Awareness Network
+
+
+
+
+
+Targeting scams report
+
+
+
+
+
+Resources
+
+
+
+
+
+Dealing with business impersonation scams
+
+
+
+
+
+
+Scams Awareness Week 2023
+
+
+
+
+
+
+
+Scam statistics - public beta
+
+
+
+
+
+
+Dealing with business impersonation scams
+
+
+
+
+
+
+Contact us
+
+
+
+
+
+Someone uploaded your | pictures. A whole album is uploaded - | here: consult.priyalco.com/h/?cftlkv">consult.priyalco.com/h/?cftlkv y6j
+
+
+scheduling a delivery time
+tracking a delivery
+managing a delivery that is 'in transit' or will be 'delivered soon'
+telling you it's your last chance to arrange pick up/delivery of a parcel
+asking you to enter your details to receive a package
+getting 'more information' about your delivery.
+
+
+The delivery time for your parcel is 03/09. Check out your options: example.com/g.php?l2r54ya alfal
+Your DHL order ID1842225 will arrive soon. Track progress here
+Your order will be delivered by DHL tomorrow between 11:26 and 14:26. Track progress example.com/n.php?la4pmtf6u yewv
+You have (1) Pending Package! Ref: DHL-6461W Last chance to PICK it up > example.com/t.php?kdnypf0ng0
+You must enter your details 2cc receive your package with DHL crabsunion.com/0axazu.php?gdk642k
+ARRIVAL today: your Amazon package. More INFO at example.com/n.php?la8zvtf0u
+Arriving today: your (d08) Amazon {s7} package. More info at example.com/n.php?ps7gxif4s
+
+
+ab12c3 Nfw voice message received
+gh6tr7 Voicemail message received
+x78y9z New oozce-message received
+
+
+a warning that your device has been infected with Flubot
+a button or link that asks you to 'install security update'
+
+
+stolen DHL / courier branding
+a button or link asking you to download an app to track your delivery's progress
+
+
+your phone number
+a note saying how long the fake message is (such as 2 minutes and 34 seconds)
+a link to 'Download voicemail app' and instructions to enable the download of the application if this was blocked initially by your phone.
+
+
+read your text messages
+send text messages from your phone
+make phone calls from your number
+access your contacts
+
+
+contact an IT professional
+download official Android anti-virus software through the Google Play Store
+perform a factory reset of the device, as soon as possible.
+
+
+Do not click on links in text messages that contain a link with a series of random numbers and letters.
+Do not call back the individual who sent the text. It’s unlikely that they are a scammer or criminal. Scammers can disguise their caller ID as legitimate numbers to carry out these scams. This is also known as spoofing.
+Delete the message immediately.
+Learn more about FluBot scams and other relevant phone scams  at the IDCARE website .
+
+
+Make a report to  ReportCyber if you have been a victim of this cybercrime.
+We encourage you to report scams to the ACCC via the report a scam page. This helps us to warn people about current scams, monitor trends and disrupt scams where possible. Please include details of the scam contact you received, for example by including the email or screenshot.
+If you have lost personal information to a scammer and are concerned, you can  contact IDCARE.
+Spread the word to your friends and family to protect them.
+
+
+23 August 2021: We first published this alert about Flubot.
+7 September 2021: We updated this alert with more information about fake parcel delivery messages.
+22 September: We updated this alert with more information about messages relating to Amazon
+7 October: We updated this alert with more information about photo upload texts and information about Flubot scammers regularly updating their text message wording.
+
+
+
+Privacy
+
+
+Disclaimer
+
+
+Accessibility
+
+
+Vulnerability disclosure
+
+
+Search
+
+
+
+
+Menu
+
+
+
+
+(required)
+Search
+Types of scams
+Protect yourself
+Expand submenu for "Protect yourself"
+Ways to spot and avoid scams
+What to do if you've been scammed
+Help someone who's being scammed
+Attempts to gain your personal information
+Report a scam
+News & alerts
+Expand submenu for "News & alerts"
+Browse news & alerts
+Subscribe to scam alert emails
+Research and resources
+Expand submenu for "Research and resources"
+Scam statistics
+Scam statistics - public beta
+The Little Black Book of Scams
+Scams Awareness Network
+Targeting scams report
+Resources
+Dealing with business impersonation scams
+Scams Awareness Week 2023
+About us
+Expand submenu for "About us"
+Contact us
+Listen
+Listen
+Listen
+Missed delivery, call or voicemail (Flubot) scams
+ These scams have also already been a problem overseas in 2021.
+ 
+Attempts to gain your personal information
+
+
+
+ 
+Impersonation scams
+
+
+
+ 
+Phishing
+
+
+
+ 
+Hacking
+
+
+
+ 
+National Anti-Scam Centre warns of spike in scams threatening Chinese students
+
+
+
+ 
+Scam alert - new scam targets customers of loyalty points programs
+
+
+
+ 
+National Anti-Scam Centre
+
+
+
+ 
+ACCC calls for united front as scammers steal over $3bn from Australians
+
+
+
+ 
+ Bank impersonation scams robbing Australians of their life savings
+
+
+
+Subscribe to email alerts
+Follow Scamwatch on Twitter
+Follow ACCC on Instagram
+Scams Awareness Week videos on Youtube
+
+News and alerts
+
+
+Contact us
+
+
+ACCC
+
+
+Product Safety
+
+
+NASC
+
+
+
+
+Types of scams
+
+
+
+
+
+
+Protect yourself
+
+Expand submenu for "Protect yourself"
+
+
+
+
+
+
+
+Ways to spot and avoid scams
+
+
+
+
+
+What to do if you've been scammed
+
+
+
+
+
+Help someone who's being scammed
+
+
+
+
+
+Attempts to gain your personal information
+
+
+
+
+
+
+
+Ways to spot and avoid scams
+
+
+
+
+
+What to do if you've been scammed
+
+
+
+
+
+Help someone who's being scammed
+
+
+
+
+
+Attempts to gain your personal information
+
+
+
+
+
+
+Report a scam
+
+
+
+
+
+
+News & alerts
+
+Expand submenu for "News & alerts"
+
+
+
+
+
+
+
+Browse news & alerts
+
+
+
+
+
+Subscribe to scam alert emails
+
+
+
+
+
+
+
+Browse news & alerts
+
+
+
+
+
+Subscribe to scam alert emails
+
+
+
+
+
+
+Research and resources
+
+Expand submenu for "Research and resources"
+
+
+
+
+
+
+
+Scam statistics
+
+
+
+
+
+Scam statistics - public beta
+
+
+
+
+
+
+The Little Black Book of Scams
+
+
+
+
+
+Scams Awareness Network
+
+
+
+
+
+Targeting scams report
+
+
+
+
+
+Resources
+
+
+
+
+
+Dealing with business impersonation scams
+
+
+
+
+
+
+Scams Awareness Week 2023
+
+
+
+
+
+
+
+Scam statistics
+
+
+
+
+
+Scam statistics - public beta
+
+
+
+
+
+
+Scam statistics - public beta
+
+
+
+
+The Little Black Book of Scams
+
+
+
+
+
+Scams Awareness Network
+
+
+
+
+
+Targeting scams report
+
+
+
+
+
+Resources
+
+
+
+
+
+Dealing with business impersonation scams
+
+
+
+
+
+
+Dealing with business impersonation scams
+
+
+
+
+Scams Awareness Week 2023
+
+
+
+
+
+
+About us
+
+Expand submenu for "About us"
+
+
+
+
+
+
+
+Contact us
+
+
+
+
+
+
+
+Contact us
+
+
+
+Home
+News & alerts
+Someone uploaded your | pictures. A whole album is uploaded - | here: consult.priyalco.com/h/?cftlkv">consult.priyalco.com/h/?cftlkv y6j
+scheduling a delivery time
+tracking a delivery
+managing a delivery that is 'in transit' or will be 'delivered soon'
+telling you it's your last chance to arrange pick up/delivery of a parcel
+asking you to enter your details to receive a package
+getting 'more information' about your delivery.
+The delivery time for your parcel is 03/09. Check out your options: example.com/g.php?l2r54ya alfal
+Your DHL order ID1842225 will arrive soon. Track progress here
+Your order will be delivered by DHL tomorrow between 11:26 and 14:26. Track progress example.com/n.php?la4pmtf6u yewv
+You have (1) Pending Package! Ref: DHL-6461W Last chance to PICK it up > example.com/t.php?kdnypf0ng0
+You must enter your details 2cc receive your package with DHL crabsunion.com/0axazu.php?gdk642k
+ARRIVAL today: your Amazon package. More INFO at example.com/n.php?la8zvtf0u
+Arriving today: your (d08) Amazon {s7} package. More info at example.com/n.php?ps7gxif4s
+ab12c3 Nfw voice message received
+gh6tr7 Voicemail message received
+x78y9z New oozce-message received
+a warning that your device has been infected with Flubot
+a button or link that asks you to 'install security update'
+stolen DHL / courier branding
+a button or link asking you to download an app to track your delivery's progress
+your phone number
+a note saying how long the fake message is (such as 2 minutes and 34 seconds)
+a link to 'Download voicemail app' and instructions to enable the download of the application if this was blocked initially by your phone.
+read your text messages
+send text messages from your phone
+make phone calls from your number
+access your contacts
+contact an IT professional
+download official Android anti-virus software through the Google Play Store
+perform a factory reset of the device, as soon as possible.
+Do not click on links in text messages that contain a link with a series of random numbers and letters.
+Do not call back the individual who sent the text. It’s unlikely that they are a scammer or criminal. Scammers can disguise their caller ID as legitimate numbers to carry out these scams. This is also known as spoofing.
+Delete the message immediately.
+Learn more about FluBot scams and other relevant phone scams  at the IDCARE website .
+Make a report to  ReportCyber if you have been a victim of this cybercrime.
+We encourage you to report scams to the ACCC via the report a scam page. This helps us to warn people about current scams, monitor trends and disrupt scams where possible. Please include details of the scam contact you received, for example by including the email or screenshot.
+If you have lost personal information to a scammer and are concerned, you can  contact IDCARE.
+Spread the word to your friends and family to protect them.
+23 August 2021: We first published this alert about Flubot.
+7 September 2021: We updated this alert with more information about fake parcel delivery messages.
+22 September: We updated this alert with more information about messages relating to Amazon
+7 October: We updated this alert with more information about photo upload texts and information about Flubot scammers regularly updating their text message wording.
+
+Privacy
+
+
+Disclaimer
+
+
+Accessibility
+
+
+Vulnerability disclosure
+

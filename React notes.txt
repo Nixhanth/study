@@ -1,0 +1,18 @@
+React Js
+2 types of componets : Functional & Class Components
+
+I Have to Learn States, Lifecycle methods & "this" binding in React Js
+Understand Hooks Components
+
+there are 4 types in binding method 
+    1) Binding in Render
+    2) Binding in Render with ArrowFunnc
+    3) Binding in Class Constructor
+    4) Class property as ArrowFunc
+
+Conditional rendering
+	1) if /else
+	2) Elements variable 
+	3) Ternary conditonal Operator
+
+font-family: 'Fondamento', cursive;

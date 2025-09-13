@@ -1,0 +1,296 @@
+
+2 - 174 occurrences
+txt - 156 occurrences
+call - 340 occurrences
+free - 218 occurrences
+prize - 89 occurrences
+claim - 111 occurrences
+cash - 61 occurrences
+win - 60 occurrences
+cost - 23 occurrences
+guaranteed - 49 occurrences
+customer - 48 occurrences
+awarded - 38 occurrences
+delivery - 21 occurrences
+prize - 89 occurrences
+750 - 17 occurrences
+price - 17 occurrences
+auction - 16 occurrences
+voucher - 16 occurrences
+order - 14 occurrences
+worth - 13 occurrences
+800 - 13 occurrences
+charges - 12 occurrences
+prize - 89 occurrences
+get - 84 occurrences
+send - 69 occurrences
+cash - 61 occurrences
+win - 60 occurrences
+contact - 55 occurrences
+service - 54 occurrences
+please - 53 occurrences
+week - 51 occurrences
+guaranteed - 49 occurrences
+customer - 48 occurrences
+per - 46 occurrences
+phone - 45 occurrences
+cost - 23 occurrences
+prize - 89 occurrences
+delivery - 21 occurrences
+holiday - 32 occurrences
+message - 31 occurrences
+go - 31 occurrences
+receive - 33 occurrences
+apply - 29 occurrences
+code - 29 occurrences
+award - 28 occurrences
+every - 33 occurrences
+voucher - 16 occurrences
+gift - 18 occurrences
+price - 17 occurrences
+auction - 16 occurrences
+cash - 61 occurrences
+prize - 89 occurrences
+750 - 17 occurrences
+prize - 89 occurrences
+price - 17 occurrences
+800 - 13 occurrences
+charges - 12 occurrences
+payments - 9 occurrences
+discounts - 6 occurrences
+savings - 5 occurrences
+cost - 23 occurrences
+fees - 4 occurrences
+transactions - 3 occurrences
+investments - 2 occurrences
+budget - 1 occurrence
+salary - 0 occurrences (not found in the provided list)
+earnings - 0 occurrences (not found in the provided list)
+loans - 0 occurrences (not found in the provided list)
+mortgage - 0 occurrences (not found in the provided list)
+interest - 0 occurrences (not found in the provided list)
+special - 11 occurrences
+comp - 10 occurrences
+reward - 10 occurrences
+txting - 10 occurrences
+charge - 10 occurrences
+hmv - 10 occurrences
+charge - 10 occurrences
+lucky - 8 occurrences
+digital - 8 occurrences
+waiting - 17 occurrences
+please - 53 occurrences
+win - 60 occurrences
+reward - 10 occurrences
+holiday - 32 occurrences
+voucher - 16 occurrences
+prize - 89 occurrences
+prize - 89 occurrences
+receive - 33 occurrences
+apply - 29 occurrences
+award - 28 occurrences
+every - 33 occurrences
+chance - 27 occurrences
+entry - 26 occurrences
+awarded - 38 occurrences
+prizes - 4 occurrences
+special - 11 occurrences
+comp - 10 occurrences
+reward - 10 occurrences
+txting - 10 occurrences
+charge - 10 occurrences
+hmv - 10 occurrences
+charge - 10 occurrences
+lucky - 8 occurrences
+digital - 8 occurrences
+waiting - 17 occurrences
+please - 53 occurrences
+win - 60 occurrences
+reward - 10 occurrences
+holiday - 32 occurrences
+voucher - 16 occurrences
+prize - 89 occurrences
+prize - 89 occurrences
+receive - 33 occurrences
+apply - 29 occurrences
+award - 28 occurrences
+every - 33 occurrences
+chance - 27 occurrences
+entry - 26 occurrences
+awarded - 38 occurrences
+prizes - 4 occurrences
+access - 7 occurrences
+cc - 6 occurrences
+min - 16 occurrences
+detail - 8 occurrences
+5 - 8 occurrences
+rate - 22 occurrences
+go - 31 occurrences
+come - 14 occurrences
+no1 - 8 occurrences
+op - 13 occurrences
+pobox84 - 6 occurrences
+digital - 8 occurrences
+question - 6 occurrences
+unlock - 0 occurrences
+code - 29 occurrences
+thank - 15 occurrences
+urgent - 62 occurrences
+lucky - 8 occurrences
+draw - 37 occurrences
+date - 9 occurrences
+match - 6 occurrences
+voucher - 16 occurrences
+charge - 10 occurrences
+waiting - 17 occurrences
+prize - 89 occurrences
+prizes - 4 occurrences
+holiday - 32 occurrences
+reward - 10 occurrences
+prize - 89 occurrences
+charge - 10 occurrences
+waiting - 17 occurrences
+access - 7 occurrences
+detail - 8 occurrences
+rate - 22 occurrences
+op - 13 occurrences
+pobox84 - 6 occurrences
+question - 6 occurrences
+thank - 15 occurrences
+urgent - 62 occurrences
+lucky - 8 occurrences
+draw - 37 occurrences
+date - 9 occurrences
+match - 6 occurrences
+unlock - 0 occurrences
+code - 29 occurrences
+voucher - 16 occurrences
+cost - 23 occurrences
+fee - 4 occurrences
+investment - 2 occurrences
+budget - 1 occurrence
+salary - 0 occurrences
+earnings - 0 occurrences
+loans - 0 occurrences
+mortgage - 0 occurrences
+interest - 0 occurrences
+special - 11 occurrences
+comp - 10 occurrences
+txting - 10 occurrences
+hmv - 10 occurrences
+reward - 10 occurrences
+charge - 10 occurrences
+every - 33 occurrences
+chance - 27 occurrences
+entry - 26 occurrences
+awarded - 38 occurrences
+access - 7 occurrences
+cc - 6 occurrences
+min - 16 occurrences
+detail - 8 occurrences
+5 - 8 occurrences
+rate - 22 occurrences
+go - 31 occurrences
+come - 14 occurrences
+no1 - 8 occurrences
+op - 13 occurrences
+2
+txt
+call
+free
+prize
+claim
+cash
+win
+cost
+guaranteed
+customer
+awarded
+delivery
+750
+price
+auction
+voucher
+order
+worth
+800
+charges
+payments
+discounts
+savings
+fees
+transactions
+investments
+budget
+salary
+earnings
+loans
+mortgage
+interest
+special
+comp
+reward
+txting
+hmv
+lucky
+digital
+waiting
+please
+holiday
+receive
+apply
+award
+every
+chance
+entry
+access
+cc
+min
+detail
+5
+rate
+go
+come
+no1
+op
+pobox84
+question
+thank
+urgent
+draw
+date
+match
+unlock
+access
+cc
+min
+detail
+5
+rate
+go
+come
+no1
+op
+pobox84
+question
+thank
+urgent
+draw
+date
+match
+unlock
+fee
+investment
+special
+txting
+lucky
+waiting
+customer
+awarded
+prize
+budget
+earnings
+loans
+mortgage
+interest
+comp

@@ -1,0 +1,1982 @@
+Updated February 3rd, 2023
+The top five states that spam texters targeted in July of 2022 were:
+The states that received the most spam texts per person in 2021 were:
+The top five most popular text scams in 2021 dealt with:
+Popular scam texting trends:
+Prize/Money Awards
+ Delivery Notifications
+Verification Texts
+Gift Card Scams
+Billing Statements
+The Rise of Spam Texting in 2021 & 2022
+States With the Most Spam Texts
+Phone Spam & Spam Texting Statistics & Trends
+The Financial Cost of Spam Texts in 2023
+Spam Text Message Examples
+How Do You Stop Getting Spam Texts?
+
+
+
+
+
+
+
+Toggle Navigation
+
+
+
+
+
+ 
+
+How it Works
+Why SlickText?
+Features
+Pricing
+Contact
+Sign Up!
+
+
+
+
+
+
+
+
+
+
+
+17 Spam Text Statistics & Spam Text Examples for 2023
+Blog Home » 17 Spam Text Statistics & Spam Text Examples for 2023
+17 Spam Text Statistics & Spam Text Examples for 2023
+
+
+
+Updated February 3rd, 2023
+Do you feel like you’ve been getting more spam texts than usual? Odds are, it’s because you are.
+Spam texts are unsolicited messages sent by scammers in an attempt to gain personal or financial information. Sometimes, these scammers may use familiar area codes or pretend to be someone you know in order to gain your trust. 
+While carriers are constantly implementing new security measures, spam texting has exploded in popularity across the United States over the past few years. There’s even a new word to describe the phenomenon: smishing. 
+At SlickText, we have a zero-tolerance policy for spam texters and smishing attempts, and we go to extensive lengths to keep bad actors from using our SMS marketing services. Keeping up-to-date on the latest spam texting statistics, data, and best safety practices can help you further protect your personal information and identify what a fake broadcast text message looks like.
+The Rise of Spam Texting in 2021 & 2022
+It’s not just you — most Americans have seen a dramatic uptick in spam texting. While there’s no one reason for this increase, the COVID-19 pandemic and adapting to a more remote lifestyle have been significant factors.
+
+
+From 2020 to 2021, there was a 58% increase in spam texts sent. 
+
+In September 2021, the number of spam texts sent was 1.227 million. By comparison, in August of 2022, 10.89 billion spam texts were sent.
+In April of 2021, Americans received around 16.9 spam texts a month. In April of 2022, that number skyrocketed to 41 spam texts a month. 
+There’s no shame in getting caught up in a spam attempt. In fact, as of 2021, 1 in 3 Americans had reported falling for a mobile phone scam, and less than 35% of people realize that they’re a target of a scam texting attack. 
+It’s impossible to get a break from spam texts. In fact, in 2021, January and February were the only months with fewer than 6 billion spam messages sent.
+Spam calls decreased by 50% from April to June of 2020, as the COVID-19 pandemic changed the way society operated. 
+Spam text frequency surpassed spam call frequency for the first time in 2020, with the gap continuing to widen in 2021 and 2022 (87,850,585,036 spam texts sent vs. 72,236,875,541 spam calls placed).
+
+
+
+States With the Most Spam Texts
+Depending on where you live, you might see more spam texts than average. Here are the top five targeted states, as well as the top five states with the most smishing attempts per person. 
+The top five states that spam texters targeted in July of 2022 were:
+
+California: 945,462,222
+Texas: 926,540,428
+Georgia: 797,782,825
+Pennsylvania: 660,963,041 
+New York: 627,150,910
+
+The states that received the most spam texts per person in 2021 were:
+
+
+West Virginia: 515
+Idaho: 491
+New York: 483
+Texas: 422
+Nevada: 420
+
+
+ 
+Phone Spam & Spam Texting Statistics & Trends
+Here are the scams and fake messages you should be on the lookout for, as well as the most targeted demographics. 
+The top five most popular text scams in 2021 dealt with:
+
+Deliveries: 26.3%
+COVID-19: 6.5%
+Banking: 3.5%
+Apple products and hardware sweepstakes: 3%
+Healthcare: 1.2%
+
+Popular scam texting trends:
+
+59.4% of spam recipients in 2021 were male, while 38.3% were female. 
+In 2021, the most targeted age range for phone spam was 35-44 for men and 18-34 for women. The least targeted age range for both genders was 65 and up.  
+More recently, smishers have utilized fake two-factor authentication messages to steal personal information. 
+Hackers also tend to use local area codes like 10DLCs or spoof numbers you might recognize in order to gain trust. 
+
+
+ 
+The Financial Cost of Spam Texts in 2023
+Not only can you lose vital personal information in a spam attack, but it can also be detrimental to your personal finances. 
+
+Perhaps surprisingly, younger people have reported losing money to overall fraud more than older generations. In 2021, people ages 20-29 lost money 41% of the time they were exposed to fraud, while those over 80 only lost money 17% of the time. When older people lose money, however, the median amount is $1,500, which is three times the amount lost by young people. 
+The average amount of money lost from a phone scam in 2021 was $502. In 2020, that number was only $351.
+In 2021, there was an estimated $10,066,331,169 lost due to spam texts. 
+
+
+ 
+Spam Text Message Examples
+Spam texts have costly consequences if you engage with them, but how do you identify a fake message? Many spam texts mimic the wording and offers you’d receive in a promotional text, while others copy mass texts for services and deliveries.
+Here are some common examples of what a spam text might look like. Knowing what to look for can help you stop getting spam texts in the future.
+
+Prize/Money Awards
+
+“Congratulations! You’ve won a $500 gift card to Target. Click here to claim your reward.”
+2. Delivery Notifications
+“Hello [Name], your shipment from UPS will arrive today. Click here to track your package.”
+3. Verification Texts
+“Your Wells Fargo account has been locked for suspicious activity. Please log in here and verify your account.”
+4. Gift Card Scams
+“Hey, this is [Name]. I’m in a meeting, but I need you to order 5 Amazon gift cards ASAP. I’ll reimburse you once you send them to this email address.”
+5. Billing Statements
+“[Name], your Verizon billing statement is ready. Please review your charges and send full payment by [date] to avoid late fees.”
+How Do You Stop Getting Spam Texts?
+At their best, spam texts are simply annoying, but at their worst, they can be a gateway to fraud, identity theft, and cyber crimes — all of which can cost you precious time and money. 
+So how do you stop getting spam texts? While there’s no 100% foolproof solution, there are a few things you can do to ensure you only receive the SMS messages you signed up for. 
+
+
+Block the sender
+
+
+Once you block a number, you won’t receive any calls or texts from them again. On an iPhone, click on the contact that the text came from. When you open the contact card, the Info tab will give you the option to block the number. On an Android, press the three buttons in the top corner of the screen, then select “block and report spam.” 
+There’s no limit to the amount of numbers you can block, so you can do this anytime you get a spam text. 
+
+
+Notify your carrier
+
+
+If a carrier knows that a number is sending spam, they’ll investigate and block them from sending any more messages. All you have to do is forward the spam text you received to 7726 — this works for most major cell phone providers, including AT&T, Verizon, and T-Mobile. 
+
+
+Reply stop
+
+
+While replying STOP to some spam texts may not work, there’s a chance the spam is from a service you signed up for at one point in time. If that’s the case, then legitimate short codes give you the option to opt-out by simply replying STOP. 
+
+
+Use a spam-blocking app or setting
+
+
+These days, most phones come with spam-blocking capabilities built in. If you’re on an iPhone, you can go to your settings, select “Messages,” then scroll down until you find the option to filter unknown senders and toggle it on. On Android, open your messages, and click the three dots in the corner. Then, select “Details” and navigate to “App Settings,” then “Spam Protection.” Finally, toggle “Enable Spam Protection” on. Some carriers offer their own spam protection services for free or at a slight charge, like Verizon’s Call Filter and T-Mobile’s Scam Shield.
+If you can’t access this setting on your phone or you want another layer of protection, you can download a third-party app. Free and paid options include:
+
+SpamHound (Free)
+SMS Spam Stopper ($2.99)
+RoboKiller ($3.99/month or $29.99/year)
+NoMoRobo ($1.99/month or $19.99/year)
+Truecaller (Free and paid options)
+
+Report the sender to the FTC and FCC
+
+
+In 2019, a bipartisan bill called the TRACED Act expanded the FCC and Justice Department’s ability to combat scam texting and robocallers. In 2021, the FCC even created a task force called the “Robocall Response Team.” 
+As part of their increased efforts to crack down on scam texting and calling, the FTC and FCC allow people to submit complaints which are then investigated by law enforcement.
+
+
+Add your number to the Do Not Call list
+
+
+Another tool utilized by the FTC is the National Do Not Call list. You can register your number for free, and if you keep receiving spam calls after 31 days, you can file an official report. 
+ 
+ 
+ 
+Sources:
+
+RoboKiller
+Truecaller
+FTC
+NPR
+Earthweb
+
+ShareTweetShare0 Shares
+
+
+
+
+
+
+
+Want to Launch Your Own Text Message Program?
+Create your free account today. No credit card required. No catches.
+Sign Up For FREE!
+Contact Us
+Popular Posts
+
+34 Texting and Driving Statistics That Will Make You Put Your Phone Down
+44 Mind-Blowing SMS Marketing and Texting Statistics
+How to Identify a Text Scam
+The Differences Between SMS vs MMS
+What Is RCS Messaging and How Does It Work?
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Resources
+Text Marketing Best Practices
+The SMS Compliance Guide
+Text Marketing Use Cases
+SlickText Blog
+SlickText Help Center
+
+
+
+
+Product
+Mass Texting Service
+Text Blast Service
+SMS Short Codes
+Business Text Messaging
+SMS Automation
+MMS Marketing
+Text-To-Landline
+SlickText SMS API
+
+
+
+
+Company
+About SlickText
+Affiliate Program
+Privacy policy
+Terms of Use
+Anti-Spam
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+SlickText is a 100% opt-in service. We do not provide lists of phone numbers nor do we access or share our users' contact lists. To learn more about our stance on spam and data privacy, view our anti-spam and privacy policies.
+Standard message & data rates may apply in the US & Canada. For help, text HELP to 31996. To opt-out of any SlickText service, text STOP to 31996.
+Sitemap
+
+
+© 2024 Slick Innovations, LLC. All rights reserved.
+
+
+
+
+
+
+
+
+
+Toggle Navigation
+
+
+
+
+
+ 
+
+How it Works
+Why SlickText?
+Features
+Pricing
+Contact
+Sign Up!
+
+
+
+
+Toggle Navigation
+
+
+
+
+
+ 
+
+How it Works
+Why SlickText?
+Features
+Pricing
+Contact
+Sign Up!
+
+
+
+
+
+
+
+
+17 Spam Text Statistics & Spam Text Examples for 2023
+Blog Home » 17 Spam Text Statistics & Spam Text Examples for 2023
+17 Spam Text Statistics & Spam Text Examples for 2023
+
+
+
+Updated February 3rd, 2023
+Do you feel like you’ve been getting more spam texts than usual? Odds are, it’s because you are.
+Spam texts are unsolicited messages sent by scammers in an attempt to gain personal or financial information. Sometimes, these scammers may use familiar area codes or pretend to be someone you know in order to gain your trust. 
+While carriers are constantly implementing new security measures, spam texting has exploded in popularity across the United States over the past few years. There’s even a new word to describe the phenomenon: smishing. 
+At SlickText, we have a zero-tolerance policy for spam texters and smishing attempts, and we go to extensive lengths to keep bad actors from using our SMS marketing services. Keeping up-to-date on the latest spam texting statistics, data, and best safety practices can help you further protect your personal information and identify what a fake broadcast text message looks like.
+The Rise of Spam Texting in 2021 & 2022
+It’s not just you — most Americans have seen a dramatic uptick in spam texting. While there’s no one reason for this increase, the COVID-19 pandemic and adapting to a more remote lifestyle have been significant factors.
+
+
+From 2020 to 2021, there was a 58% increase in spam texts sent. 
+
+In September 2021, the number of spam texts sent was 1.227 million. By comparison, in August of 2022, 10.89 billion spam texts were sent.
+In April of 2021, Americans received around 16.9 spam texts a month. In April of 2022, that number skyrocketed to 41 spam texts a month. 
+There’s no shame in getting caught up in a spam attempt. In fact, as of 2021, 1 in 3 Americans had reported falling for a mobile phone scam, and less than 35% of people realize that they’re a target of a scam texting attack. 
+It’s impossible to get a break from spam texts. In fact, in 2021, January and February were the only months with fewer than 6 billion spam messages sent.
+Spam calls decreased by 50% from April to June of 2020, as the COVID-19 pandemic changed the way society operated. 
+Spam text frequency surpassed spam call frequency for the first time in 2020, with the gap continuing to widen in 2021 and 2022 (87,850,585,036 spam texts sent vs. 72,236,875,541 spam calls placed).
+
+
+
+States With the Most Spam Texts
+Depending on where you live, you might see more spam texts than average. Here are the top five targeted states, as well as the top five states with the most smishing attempts per person. 
+The top five states that spam texters targeted in July of 2022 were:
+
+California: 945,462,222
+Texas: 926,540,428
+Georgia: 797,782,825
+Pennsylvania: 660,963,041 
+New York: 627,150,910
+
+The states that received the most spam texts per person in 2021 were:
+
+
+West Virginia: 515
+Idaho: 491
+New York: 483
+Texas: 422
+Nevada: 420
+
+
+ 
+Phone Spam & Spam Texting Statistics & Trends
+Here are the scams and fake messages you should be on the lookout for, as well as the most targeted demographics. 
+The top five most popular text scams in 2021 dealt with:
+
+Deliveries: 26.3%
+COVID-19: 6.5%
+Banking: 3.5%
+Apple products and hardware sweepstakes: 3%
+Healthcare: 1.2%
+
+Popular scam texting trends:
+
+59.4% of spam recipients in 2021 were male, while 38.3% were female. 
+In 2021, the most targeted age range for phone spam was 35-44 for men and 18-34 for women. The least targeted age range for both genders was 65 and up.  
+More recently, smishers have utilized fake two-factor authentication messages to steal personal information. 
+Hackers also tend to use local area codes like 10DLCs or spoof numbers you might recognize in order to gain trust. 
+
+
+ 
+The Financial Cost of Spam Texts in 2023
+Not only can you lose vital personal information in a spam attack, but it can also be detrimental to your personal finances. 
+
+Perhaps surprisingly, younger people have reported losing money to overall fraud more than older generations. In 2021, people ages 20-29 lost money 41% of the time they were exposed to fraud, while those over 80 only lost money 17% of the time. When older people lose money, however, the median amount is $1,500, which is three times the amount lost by young people. 
+The average amount of money lost from a phone scam in 2021 was $502. In 2020, that number was only $351.
+In 2021, there was an estimated $10,066,331,169 lost due to spam texts. 
+
+
+ 
+Spam Text Message Examples
+Spam texts have costly consequences if you engage with them, but how do you identify a fake message? Many spam texts mimic the wording and offers you’d receive in a promotional text, while others copy mass texts for services and deliveries.
+Here are some common examples of what a spam text might look like. Knowing what to look for can help you stop getting spam texts in the future.
+
+Prize/Money Awards
+
+“Congratulations! You’ve won a $500 gift card to Target. Click here to claim your reward.”
+2. Delivery Notifications
+“Hello [Name], your shipment from UPS will arrive today. Click here to track your package.”
+3. Verification Texts
+“Your Wells Fargo account has been locked for suspicious activity. Please log in here and verify your account.”
+4. Gift Card Scams
+“Hey, this is [Name]. I’m in a meeting, but I need you to order 5 Amazon gift cards ASAP. I’ll reimburse you once you send them to this email address.”
+5. Billing Statements
+“[Name], your Verizon billing statement is ready. Please review your charges and send full payment by [date] to avoid late fees.”
+How Do You Stop Getting Spam Texts?
+At their best, spam texts are simply annoying, but at their worst, they can be a gateway to fraud, identity theft, and cyber crimes — all of which can cost you precious time and money. 
+So how do you stop getting spam texts? While there’s no 100% foolproof solution, there are a few things you can do to ensure you only receive the SMS messages you signed up for. 
+
+
+Block the sender
+
+
+Once you block a number, you won’t receive any calls or texts from them again. On an iPhone, click on the contact that the text came from. When you open the contact card, the Info tab will give you the option to block the number. On an Android, press the three buttons in the top corner of the screen, then select “block and report spam.” 
+There’s no limit to the amount of numbers you can block, so you can do this anytime you get a spam text. 
+
+
+Notify your carrier
+
+
+If a carrier knows that a number is sending spam, they’ll investigate and block them from sending any more messages. All you have to do is forward the spam text you received to 7726 — this works for most major cell phone providers, including AT&T, Verizon, and T-Mobile. 
+
+
+Reply stop
+
+
+While replying STOP to some spam texts may not work, there’s a chance the spam is from a service you signed up for at one point in time. If that’s the case, then legitimate short codes give you the option to opt-out by simply replying STOP. 
+
+
+Use a spam-blocking app or setting
+
+
+These days, most phones come with spam-blocking capabilities built in. If you’re on an iPhone, you can go to your settings, select “Messages,” then scroll down until you find the option to filter unknown senders and toggle it on. On Android, open your messages, and click the three dots in the corner. Then, select “Details” and navigate to “App Settings,” then “Spam Protection.” Finally, toggle “Enable Spam Protection” on. Some carriers offer their own spam protection services for free or at a slight charge, like Verizon’s Call Filter and T-Mobile’s Scam Shield.
+If you can’t access this setting on your phone or you want another layer of protection, you can download a third-party app. Free and paid options include:
+
+SpamHound (Free)
+SMS Spam Stopper ($2.99)
+RoboKiller ($3.99/month or $29.99/year)
+NoMoRobo ($1.99/month or $19.99/year)
+Truecaller (Free and paid options)
+
+Report the sender to the FTC and FCC
+
+
+In 2019, a bipartisan bill called the TRACED Act expanded the FCC and Justice Department’s ability to combat scam texting and robocallers. In 2021, the FCC even created a task force called the “Robocall Response Team.” 
+As part of their increased efforts to crack down on scam texting and calling, the FTC and FCC allow people to submit complaints which are then investigated by law enforcement.
+
+
+Add your number to the Do Not Call list
+
+
+Another tool utilized by the FTC is the National Do Not Call list. You can register your number for free, and if you keep receiving spam calls after 31 days, you can file an official report. 
+ 
+ 
+ 
+Sources:
+
+RoboKiller
+Truecaller
+FTC
+NPR
+Earthweb
+
+ShareTweetShare0 Shares
+
+
+
+
+
+
+
+Want to Launch Your Own Text Message Program?
+Create your free account today. No credit card required. No catches.
+Sign Up For FREE!
+Contact Us
+Popular Posts
+
+34 Texting and Driving Statistics That Will Make You Put Your Phone Down
+44 Mind-Blowing SMS Marketing and Texting Statistics
+How to Identify a Text Scam
+The Differences Between SMS vs MMS
+What Is RCS Messaging and How Does It Work?
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+17 Spam Text Statistics & Spam Text Examples for 2023
+Blog Home » 17 Spam Text Statistics & Spam Text Examples for 2023
+17 Spam Text Statistics & Spam Text Examples for 2023
+
+
+
+Updated February 3rd, 2023
+Do you feel like you’ve been getting more spam texts than usual? Odds are, it’s because you are.
+Spam texts are unsolicited messages sent by scammers in an attempt to gain personal or financial information. Sometimes, these scammers may use familiar area codes or pretend to be someone you know in order to gain your trust. 
+While carriers are constantly implementing new security measures, spam texting has exploded in popularity across the United States over the past few years. There’s even a new word to describe the phenomenon: smishing. 
+At SlickText, we have a zero-tolerance policy for spam texters and smishing attempts, and we go to extensive lengths to keep bad actors from using our SMS marketing services. Keeping up-to-date on the latest spam texting statistics, data, and best safety practices can help you further protect your personal information and identify what a fake broadcast text message looks like.
+The Rise of Spam Texting in 2021 & 2022
+It’s not just you — most Americans have seen a dramatic uptick in spam texting. While there’s no one reason for this increase, the COVID-19 pandemic and adapting to a more remote lifestyle have been significant factors.
+
+
+From 2020 to 2021, there was a 58% increase in spam texts sent. 
+
+In September 2021, the number of spam texts sent was 1.227 million. By comparison, in August of 2022, 10.89 billion spam texts were sent.
+In April of 2021, Americans received around 16.9 spam texts a month. In April of 2022, that number skyrocketed to 41 spam texts a month. 
+There’s no shame in getting caught up in a spam attempt. In fact, as of 2021, 1 in 3 Americans had reported falling for a mobile phone scam, and less than 35% of people realize that they’re a target of a scam texting attack. 
+It’s impossible to get a break from spam texts. In fact, in 2021, January and February were the only months with fewer than 6 billion spam messages sent.
+Spam calls decreased by 50% from April to June of 2020, as the COVID-19 pandemic changed the way society operated. 
+Spam text frequency surpassed spam call frequency for the first time in 2020, with the gap continuing to widen in 2021 and 2022 (87,850,585,036 spam texts sent vs. 72,236,875,541 spam calls placed).
+
+
+
+States With the Most Spam Texts
+Depending on where you live, you might see more spam texts than average. Here are the top five targeted states, as well as the top five states with the most smishing attempts per person. 
+The top five states that spam texters targeted in July of 2022 were:
+
+California: 945,462,222
+Texas: 926,540,428
+Georgia: 797,782,825
+Pennsylvania: 660,963,041 
+New York: 627,150,910
+
+The states that received the most spam texts per person in 2021 were:
+
+
+West Virginia: 515
+Idaho: 491
+New York: 483
+Texas: 422
+Nevada: 420
+
+
+ 
+Phone Spam & Spam Texting Statistics & Trends
+Here are the scams and fake messages you should be on the lookout for, as well as the most targeted demographics. 
+The top five most popular text scams in 2021 dealt with:
+
+Deliveries: 26.3%
+COVID-19: 6.5%
+Banking: 3.5%
+Apple products and hardware sweepstakes: 3%
+Healthcare: 1.2%
+
+Popular scam texting trends:
+
+59.4% of spam recipients in 2021 were male, while 38.3% were female. 
+In 2021, the most targeted age range for phone spam was 35-44 for men and 18-34 for women. The least targeted age range for both genders was 65 and up.  
+More recently, smishers have utilized fake two-factor authentication messages to steal personal information. 
+Hackers also tend to use local area codes like 10DLCs or spoof numbers you might recognize in order to gain trust. 
+
+
+ 
+The Financial Cost of Spam Texts in 2023
+Not only can you lose vital personal information in a spam attack, but it can also be detrimental to your personal finances. 
+
+Perhaps surprisingly, younger people have reported losing money to overall fraud more than older generations. In 2021, people ages 20-29 lost money 41% of the time they were exposed to fraud, while those over 80 only lost money 17% of the time. When older people lose money, however, the median amount is $1,500, which is three times the amount lost by young people. 
+The average amount of money lost from a phone scam in 2021 was $502. In 2020, that number was only $351.
+In 2021, there was an estimated $10,066,331,169 lost due to spam texts. 
+
+
+ 
+Spam Text Message Examples
+Spam texts have costly consequences if you engage with them, but how do you identify a fake message? Many spam texts mimic the wording and offers you’d receive in a promotional text, while others copy mass texts for services and deliveries.
+Here are some common examples of what a spam text might look like. Knowing what to look for can help you stop getting spam texts in the future.
+
+Prize/Money Awards
+
+“Congratulations! You’ve won a $500 gift card to Target. Click here to claim your reward.”
+2. Delivery Notifications
+“Hello [Name], your shipment from UPS will arrive today. Click here to track your package.”
+3. Verification Texts
+“Your Wells Fargo account has been locked for suspicious activity. Please log in here and verify your account.”
+4. Gift Card Scams
+“Hey, this is [Name]. I’m in a meeting, but I need you to order 5 Amazon gift cards ASAP. I’ll reimburse you once you send them to this email address.”
+5. Billing Statements
+“[Name], your Verizon billing statement is ready. Please review your charges and send full payment by [date] to avoid late fees.”
+How Do You Stop Getting Spam Texts?
+At their best, spam texts are simply annoying, but at their worst, they can be a gateway to fraud, identity theft, and cyber crimes — all of which can cost you precious time and money. 
+So how do you stop getting spam texts? While there’s no 100% foolproof solution, there are a few things you can do to ensure you only receive the SMS messages you signed up for. 
+
+
+Block the sender
+
+
+Once you block a number, you won’t receive any calls or texts from them again. On an iPhone, click on the contact that the text came from. When you open the contact card, the Info tab will give you the option to block the number. On an Android, press the three buttons in the top corner of the screen, then select “block and report spam.” 
+There’s no limit to the amount of numbers you can block, so you can do this anytime you get a spam text. 
+
+
+Notify your carrier
+
+
+If a carrier knows that a number is sending spam, they’ll investigate and block them from sending any more messages. All you have to do is forward the spam text you received to 7726 — this works for most major cell phone providers, including AT&T, Verizon, and T-Mobile. 
+
+
+Reply stop
+
+
+While replying STOP to some spam texts may not work, there’s a chance the spam is from a service you signed up for at one point in time. If that’s the case, then legitimate short codes give you the option to opt-out by simply replying STOP. 
+
+
+Use a spam-blocking app or setting
+
+
+These days, most phones come with spam-blocking capabilities built in. If you’re on an iPhone, you can go to your settings, select “Messages,” then scroll down until you find the option to filter unknown senders and toggle it on. On Android, open your messages, and click the three dots in the corner. Then, select “Details” and navigate to “App Settings,” then “Spam Protection.” Finally, toggle “Enable Spam Protection” on. Some carriers offer their own spam protection services for free or at a slight charge, like Verizon’s Call Filter and T-Mobile’s Scam Shield.
+If you can’t access this setting on your phone or you want another layer of protection, you can download a third-party app. Free and paid options include:
+
+SpamHound (Free)
+SMS Spam Stopper ($2.99)
+RoboKiller ($3.99/month or $29.99/year)
+NoMoRobo ($1.99/month or $19.99/year)
+Truecaller (Free and paid options)
+
+Report the sender to the FTC and FCC
+
+
+In 2019, a bipartisan bill called the TRACED Act expanded the FCC and Justice Department’s ability to combat scam texting and robocallers. In 2021, the FCC even created a task force called the “Robocall Response Team.” 
+As part of their increased efforts to crack down on scam texting and calling, the FTC and FCC allow people to submit complaints which are then investigated by law enforcement.
+
+
+Add your number to the Do Not Call list
+
+
+Another tool utilized by the FTC is the National Do Not Call list. You can register your number for free, and if you keep receiving spam calls after 31 days, you can file an official report. 
+ 
+ 
+ 
+Sources:
+
+RoboKiller
+Truecaller
+FTC
+NPR
+Earthweb
+
+ShareTweetShare0 Shares
+
+
+
+
+
+
+
+Want to Launch Your Own Text Message Program?
+Create your free account today. No credit card required. No catches.
+Sign Up For FREE!
+Contact Us
+Popular Posts
+
+34 Texting and Driving Statistics That Will Make You Put Your Phone Down
+44 Mind-Blowing SMS Marketing and Texting Statistics
+How to Identify a Text Scam
+The Differences Between SMS vs MMS
+What Is RCS Messaging and How Does It Work?
+
+
+
+ 
+
+
+
+
+
+
+17 Spam Text Statistics & Spam Text Examples for 2023
+Blog Home » 17 Spam Text Statistics & Spam Text Examples for 2023
+17 Spam Text Statistics & Spam Text Examples for 2023
+
+
+
+Updated February 3rd, 2023
+Do you feel like you’ve been getting more spam texts than usual? Odds are, it’s because you are.
+Spam texts are unsolicited messages sent by scammers in an attempt to gain personal or financial information. Sometimes, these scammers may use familiar area codes or pretend to be someone you know in order to gain your trust. 
+While carriers are constantly implementing new security measures, spam texting has exploded in popularity across the United States over the past few years. There’s even a new word to describe the phenomenon: smishing. 
+At SlickText, we have a zero-tolerance policy for spam texters and smishing attempts, and we go to extensive lengths to keep bad actors from using our SMS marketing services. Keeping up-to-date on the latest spam texting statistics, data, and best safety practices can help you further protect your personal information and identify what a fake broadcast text message looks like.
+The Rise of Spam Texting in 2021 & 2022
+It’s not just you — most Americans have seen a dramatic uptick in spam texting. While there’s no one reason for this increase, the COVID-19 pandemic and adapting to a more remote lifestyle have been significant factors.
+
+
+From 2020 to 2021, there was a 58% increase in spam texts sent. 
+
+In September 2021, the number of spam texts sent was 1.227 million. By comparison, in August of 2022, 10.89 billion spam texts were sent.
+In April of 2021, Americans received around 16.9 spam texts a month. In April of 2022, that number skyrocketed to 41 spam texts a month. 
+There’s no shame in getting caught up in a spam attempt. In fact, as of 2021, 1 in 3 Americans had reported falling for a mobile phone scam, and less than 35% of people realize that they’re a target of a scam texting attack. 
+It’s impossible to get a break from spam texts. In fact, in 2021, January and February were the only months with fewer than 6 billion spam messages sent.
+Spam calls decreased by 50% from April to June of 2020, as the COVID-19 pandemic changed the way society operated. 
+Spam text frequency surpassed spam call frequency for the first time in 2020, with the gap continuing to widen in 2021 and 2022 (87,850,585,036 spam texts sent vs. 72,236,875,541 spam calls placed).
+
+
+
+States With the Most Spam Texts
+Depending on where you live, you might see more spam texts than average. Here are the top five targeted states, as well as the top five states with the most smishing attempts per person. 
+The top five states that spam texters targeted in July of 2022 were:
+
+California: 945,462,222
+Texas: 926,540,428
+Georgia: 797,782,825
+Pennsylvania: 660,963,041 
+New York: 627,150,910
+
+The states that received the most spam texts per person in 2021 were:
+
+
+West Virginia: 515
+Idaho: 491
+New York: 483
+Texas: 422
+Nevada: 420
+
+
+ 
+Phone Spam & Spam Texting Statistics & Trends
+Here are the scams and fake messages you should be on the lookout for, as well as the most targeted demographics. 
+The top five most popular text scams in 2021 dealt with:
+
+Deliveries: 26.3%
+COVID-19: 6.5%
+Banking: 3.5%
+Apple products and hardware sweepstakes: 3%
+Healthcare: 1.2%
+
+Popular scam texting trends:
+
+59.4% of spam recipients in 2021 were male, while 38.3% were female. 
+In 2021, the most targeted age range for phone spam was 35-44 for men and 18-34 for women. The least targeted age range for both genders was 65 and up.  
+More recently, smishers have utilized fake two-factor authentication messages to steal personal information. 
+Hackers also tend to use local area codes like 10DLCs or spoof numbers you might recognize in order to gain trust. 
+
+
+ 
+The Financial Cost of Spam Texts in 2023
+Not only can you lose vital personal information in a spam attack, but it can also be detrimental to your personal finances. 
+
+Perhaps surprisingly, younger people have reported losing money to overall fraud more than older generations. In 2021, people ages 20-29 lost money 41% of the time they were exposed to fraud, while those over 80 only lost money 17% of the time. When older people lose money, however, the median amount is $1,500, which is three times the amount lost by young people. 
+The average amount of money lost from a phone scam in 2021 was $502. In 2020, that number was only $351.
+In 2021, there was an estimated $10,066,331,169 lost due to spam texts. 
+
+
+ 
+Spam Text Message Examples
+Spam texts have costly consequences if you engage with them, but how do you identify a fake message? Many spam texts mimic the wording and offers you’d receive in a promotional text, while others copy mass texts for services and deliveries.
+Here are some common examples of what a spam text might look like. Knowing what to look for can help you stop getting spam texts in the future.
+
+Prize/Money Awards
+
+“Congratulations! You’ve won a $500 gift card to Target. Click here to claim your reward.”
+2. Delivery Notifications
+“Hello [Name], your shipment from UPS will arrive today. Click here to track your package.”
+3. Verification Texts
+“Your Wells Fargo account has been locked for suspicious activity. Please log in here and verify your account.”
+4. Gift Card Scams
+“Hey, this is [Name]. I’m in a meeting, but I need you to order 5 Amazon gift cards ASAP. I’ll reimburse you once you send them to this email address.”
+5. Billing Statements
+“[Name], your Verizon billing statement is ready. Please review your charges and send full payment by [date] to avoid late fees.”
+How Do You Stop Getting Spam Texts?
+At their best, spam texts are simply annoying, but at their worst, they can be a gateway to fraud, identity theft, and cyber crimes — all of which can cost you precious time and money. 
+So how do you stop getting spam texts? While there’s no 100% foolproof solution, there are a few things you can do to ensure you only receive the SMS messages you signed up for. 
+
+
+Block the sender
+
+
+Once you block a number, you won’t receive any calls or texts from them again. On an iPhone, click on the contact that the text came from. When you open the contact card, the Info tab will give you the option to block the number. On an Android, press the three buttons in the top corner of the screen, then select “block and report spam.” 
+There’s no limit to the amount of numbers you can block, so you can do this anytime you get a spam text. 
+
+
+Notify your carrier
+
+
+If a carrier knows that a number is sending spam, they’ll investigate and block them from sending any more messages. All you have to do is forward the spam text you received to 7726 — this works for most major cell phone providers, including AT&T, Verizon, and T-Mobile. 
+
+
+Reply stop
+
+
+While replying STOP to some spam texts may not work, there’s a chance the spam is from a service you signed up for at one point in time. If that’s the case, then legitimate short codes give you the option to opt-out by simply replying STOP. 
+
+
+Use a spam-blocking app or setting
+
+
+These days, most phones come with spam-blocking capabilities built in. If you’re on an iPhone, you can go to your settings, select “Messages,” then scroll down until you find the option to filter unknown senders and toggle it on. On Android, open your messages, and click the three dots in the corner. Then, select “Details” and navigate to “App Settings,” then “Spam Protection.” Finally, toggle “Enable Spam Protection” on. Some carriers offer their own spam protection services for free or at a slight charge, like Verizon’s Call Filter and T-Mobile’s Scam Shield.
+If you can’t access this setting on your phone or you want another layer of protection, you can download a third-party app. Free and paid options include:
+
+SpamHound (Free)
+SMS Spam Stopper ($2.99)
+RoboKiller ($3.99/month or $29.99/year)
+NoMoRobo ($1.99/month or $19.99/year)
+Truecaller (Free and paid options)
+
+Report the sender to the FTC and FCC
+
+
+In 2019, a bipartisan bill called the TRACED Act expanded the FCC and Justice Department’s ability to combat scam texting and robocallers. In 2021, the FCC even created a task force called the “Robocall Response Team.” 
+As part of their increased efforts to crack down on scam texting and calling, the FTC and FCC allow people to submit complaints which are then investigated by law enforcement.
+
+
+Add your number to the Do Not Call list
+
+
+Another tool utilized by the FTC is the National Do Not Call list. You can register your number for free, and if you keep receiving spam calls after 31 days, you can file an official report. 
+ 
+ 
+ 
+Sources:
+
+RoboKiller
+Truecaller
+FTC
+NPR
+Earthweb
+
+ShareTweetShare0 Shares
+
+
+
+
+
+
+
+Want to Launch Your Own Text Message Program?
+Create your free account today. No credit card required. No catches.
+Sign Up For FREE!
+Contact Us
+Popular Posts
+
+34 Texting and Driving Statistics That Will Make You Put Your Phone Down
+44 Mind-Blowing SMS Marketing and Texting Statistics
+How to Identify a Text Scam
+The Differences Between SMS vs MMS
+What Is RCS Messaging and How Does It Work?
+
+
+
+
+
+
+
+
+17 Spam Text Statistics & Spam Text Examples for 2023
+Blog Home » 17 Spam Text Statistics & Spam Text Examples for 2023
+17 Spam Text Statistics & Spam Text Examples for 2023
+
+
+
+Updated February 3rd, 2023
+Do you feel like you’ve been getting more spam texts than usual? Odds are, it’s because you are.
+Spam texts are unsolicited messages sent by scammers in an attempt to gain personal or financial information. Sometimes, these scammers may use familiar area codes or pretend to be someone you know in order to gain your trust. 
+While carriers are constantly implementing new security measures, spam texting has exploded in popularity across the United States over the past few years. There’s even a new word to describe the phenomenon: smishing. 
+At SlickText, we have a zero-tolerance policy for spam texters and smishing attempts, and we go to extensive lengths to keep bad actors from using our SMS marketing services. Keeping up-to-date on the latest spam texting statistics, data, and best safety practices can help you further protect your personal information and identify what a fake broadcast text message looks like.
+The Rise of Spam Texting in 2021 & 2022
+It’s not just you — most Americans have seen a dramatic uptick in spam texting. While there’s no one reason for this increase, the COVID-19 pandemic and adapting to a more remote lifestyle have been significant factors.
+
+
+From 2020 to 2021, there was a 58% increase in spam texts sent. 
+
+In September 2021, the number of spam texts sent was 1.227 million. By comparison, in August of 2022, 10.89 billion spam texts were sent.
+In April of 2021, Americans received around 16.9 spam texts a month. In April of 2022, that number skyrocketed to 41 spam texts a month. 
+There’s no shame in getting caught up in a spam attempt. In fact, as of 2021, 1 in 3 Americans had reported falling for a mobile phone scam, and less than 35% of people realize that they’re a target of a scam texting attack. 
+It’s impossible to get a break from spam texts. In fact, in 2021, January and February were the only months with fewer than 6 billion spam messages sent.
+Spam calls decreased by 50% from April to June of 2020, as the COVID-19 pandemic changed the way society operated. 
+Spam text frequency surpassed spam call frequency for the first time in 2020, with the gap continuing to widen in 2021 and 2022 (87,850,585,036 spam texts sent vs. 72,236,875,541 spam calls placed).
+
+
+
+States With the Most Spam Texts
+Depending on where you live, you might see more spam texts than average. Here are the top five targeted states, as well as the top five states with the most smishing attempts per person. 
+The top five states that spam texters targeted in July of 2022 were:
+
+California: 945,462,222
+Texas: 926,540,428
+Georgia: 797,782,825
+Pennsylvania: 660,963,041 
+New York: 627,150,910
+
+The states that received the most spam texts per person in 2021 were:
+
+
+West Virginia: 515
+Idaho: 491
+New York: 483
+Texas: 422
+Nevada: 420
+
+
+ 
+Phone Spam & Spam Texting Statistics & Trends
+Here are the scams and fake messages you should be on the lookout for, as well as the most targeted demographics. 
+The top five most popular text scams in 2021 dealt with:
+
+Deliveries: 26.3%
+COVID-19: 6.5%
+Banking: 3.5%
+Apple products and hardware sweepstakes: 3%
+Healthcare: 1.2%
+
+Popular scam texting trends:
+
+59.4% of spam recipients in 2021 were male, while 38.3% were female. 
+In 2021, the most targeted age range for phone spam was 35-44 for men and 18-34 for women. The least targeted age range for both genders was 65 and up.  
+More recently, smishers have utilized fake two-factor authentication messages to steal personal information. 
+Hackers also tend to use local area codes like 10DLCs or spoof numbers you might recognize in order to gain trust. 
+
+
+ 
+The Financial Cost of Spam Texts in 2023
+Not only can you lose vital personal information in a spam attack, but it can also be detrimental to your personal finances. 
+
+Perhaps surprisingly, younger people have reported losing money to overall fraud more than older generations. In 2021, people ages 20-29 lost money 41% of the time they were exposed to fraud, while those over 80 only lost money 17% of the time. When older people lose money, however, the median amount is $1,500, which is three times the amount lost by young people. 
+The average amount of money lost from a phone scam in 2021 was $502. In 2020, that number was only $351.
+In 2021, there was an estimated $10,066,331,169 lost due to spam texts. 
+
+
+ 
+Spam Text Message Examples
+Spam texts have costly consequences if you engage with them, but how do you identify a fake message? Many spam texts mimic the wording and offers you’d receive in a promotional text, while others copy mass texts for services and deliveries.
+Here are some common examples of what a spam text might look like. Knowing what to look for can help you stop getting spam texts in the future.
+
+Prize/Money Awards
+
+“Congratulations! You’ve won a $500 gift card to Target. Click here to claim your reward.”
+2. Delivery Notifications
+“Hello [Name], your shipment from UPS will arrive today. Click here to track your package.”
+3. Verification Texts
+“Your Wells Fargo account has been locked for suspicious activity. Please log in here and verify your account.”
+4. Gift Card Scams
+“Hey, this is [Name]. I’m in a meeting, but I need you to order 5 Amazon gift cards ASAP. I’ll reimburse you once you send them to this email address.”
+5. Billing Statements
+“[Name], your Verizon billing statement is ready. Please review your charges and send full payment by [date] to avoid late fees.”
+How Do You Stop Getting Spam Texts?
+At their best, spam texts are simply annoying, but at their worst, they can be a gateway to fraud, identity theft, and cyber crimes — all of which can cost you precious time and money. 
+So how do you stop getting spam texts? While there’s no 100% foolproof solution, there are a few things you can do to ensure you only receive the SMS messages you signed up for. 
+
+
+Block the sender
+
+
+Once you block a number, you won’t receive any calls or texts from them again. On an iPhone, click on the contact that the text came from. When you open the contact card, the Info tab will give you the option to block the number. On an Android, press the three buttons in the top corner of the screen, then select “block and report spam.” 
+There’s no limit to the amount of numbers you can block, so you can do this anytime you get a spam text. 
+
+
+Notify your carrier
+
+
+If a carrier knows that a number is sending spam, they’ll investigate and block them from sending any more messages. All you have to do is forward the spam text you received to 7726 — this works for most major cell phone providers, including AT&T, Verizon, and T-Mobile. 
+
+
+Reply stop
+
+
+While replying STOP to some spam texts may not work, there’s a chance the spam is from a service you signed up for at one point in time. If that’s the case, then legitimate short codes give you the option to opt-out by simply replying STOP. 
+
+
+Use a spam-blocking app or setting
+
+
+These days, most phones come with spam-blocking capabilities built in. If you’re on an iPhone, you can go to your settings, select “Messages,” then scroll down until you find the option to filter unknown senders and toggle it on. On Android, open your messages, and click the three dots in the corner. Then, select “Details” and navigate to “App Settings,” then “Spam Protection.” Finally, toggle “Enable Spam Protection” on. Some carriers offer their own spam protection services for free or at a slight charge, like Verizon’s Call Filter and T-Mobile’s Scam Shield.
+If you can’t access this setting on your phone or you want another layer of protection, you can download a third-party app. Free and paid options include:
+
+SpamHound (Free)
+SMS Spam Stopper ($2.99)
+RoboKiller ($3.99/month or $29.99/year)
+NoMoRobo ($1.99/month or $19.99/year)
+Truecaller (Free and paid options)
+
+Report the sender to the FTC and FCC
+
+
+In 2019, a bipartisan bill called the TRACED Act expanded the FCC and Justice Department’s ability to combat scam texting and robocallers. In 2021, the FCC even created a task force called the “Robocall Response Team.” 
+As part of their increased efforts to crack down on scam texting and calling, the FTC and FCC allow people to submit complaints which are then investigated by law enforcement.
+
+
+Add your number to the Do Not Call list
+
+
+Another tool utilized by the FTC is the National Do Not Call list. You can register your number for free, and if you keep receiving spam calls after 31 days, you can file an official report. 
+ 
+ 
+ 
+Sources:
+
+RoboKiller
+Truecaller
+FTC
+NPR
+Earthweb
+
+ShareTweetShare0 Shares
+
+
+
+
+
+
+
+Updated February 3rd, 2023
+Do you feel like you’ve been getting more spam texts than usual? Odds are, it’s because you are.
+Spam texts are unsolicited messages sent by scammers in an attempt to gain personal or financial information. Sometimes, these scammers may use familiar area codes or pretend to be someone you know in order to gain your trust. 
+While carriers are constantly implementing new security measures, spam texting has exploded in popularity across the United States over the past few years. There’s even a new word to describe the phenomenon: smishing. 
+At SlickText, we have a zero-tolerance policy for spam texters and smishing attempts, and we go to extensive lengths to keep bad actors from using our SMS marketing services. Keeping up-to-date on the latest spam texting statistics, data, and best safety practices can help you further protect your personal information and identify what a fake broadcast text message looks like.
+The Rise of Spam Texting in 2021 & 2022
+It’s not just you — most Americans have seen a dramatic uptick in spam texting. While there’s no one reason for this increase, the COVID-19 pandemic and adapting to a more remote lifestyle have been significant factors.
+
+
+From 2020 to 2021, there was a 58% increase in spam texts sent. 
+
+In September 2021, the number of spam texts sent was 1.227 million. By comparison, in August of 2022, 10.89 billion spam texts were sent.
+In April of 2021, Americans received around 16.9 spam texts a month. In April of 2022, that number skyrocketed to 41 spam texts a month. 
+There’s no shame in getting caught up in a spam attempt. In fact, as of 2021, 1 in 3 Americans had reported falling for a mobile phone scam, and less than 35% of people realize that they’re a target of a scam texting attack. 
+It’s impossible to get a break from spam texts. In fact, in 2021, January and February were the only months with fewer than 6 billion spam messages sent.
+Spam calls decreased by 50% from April to June of 2020, as the COVID-19 pandemic changed the way society operated. 
+Spam text frequency surpassed spam call frequency for the first time in 2020, with the gap continuing to widen in 2021 and 2022 (87,850,585,036 spam texts sent vs. 72,236,875,541 spam calls placed).
+
+
+
+States With the Most Spam Texts
+Depending on where you live, you might see more spam texts than average. Here are the top five targeted states, as well as the top five states with the most smishing attempts per person. 
+The top five states that spam texters targeted in July of 2022 were:
+
+California: 945,462,222
+Texas: 926,540,428
+Georgia: 797,782,825
+Pennsylvania: 660,963,041 
+New York: 627,150,910
+
+The states that received the most spam texts per person in 2021 were:
+
+
+West Virginia: 515
+Idaho: 491
+New York: 483
+Texas: 422
+Nevada: 420
+
+
+ 
+Phone Spam & Spam Texting Statistics & Trends
+Here are the scams and fake messages you should be on the lookout for, as well as the most targeted demographics. 
+The top five most popular text scams in 2021 dealt with:
+
+Deliveries: 26.3%
+COVID-19: 6.5%
+Banking: 3.5%
+Apple products and hardware sweepstakes: 3%
+Healthcare: 1.2%
+
+Popular scam texting trends:
+
+59.4% of spam recipients in 2021 were male, while 38.3% were female. 
+In 2021, the most targeted age range for phone spam was 35-44 for men and 18-34 for women. The least targeted age range for both genders was 65 and up.  
+More recently, smishers have utilized fake two-factor authentication messages to steal personal information. 
+Hackers also tend to use local area codes like 10DLCs or spoof numbers you might recognize in order to gain trust. 
+
+
+ 
+The Financial Cost of Spam Texts in 2023
+Not only can you lose vital personal information in a spam attack, but it can also be detrimental to your personal finances. 
+
+Perhaps surprisingly, younger people have reported losing money to overall fraud more than older generations. In 2021, people ages 20-29 lost money 41% of the time they were exposed to fraud, while those over 80 only lost money 17% of the time. When older people lose money, however, the median amount is $1,500, which is three times the amount lost by young people. 
+The average amount of money lost from a phone scam in 2021 was $502. In 2020, that number was only $351.
+In 2021, there was an estimated $10,066,331,169 lost due to spam texts. 
+
+
+ 
+Spam Text Message Examples
+Spam texts have costly consequences if you engage with them, but how do you identify a fake message? Many spam texts mimic the wording and offers you’d receive in a promotional text, while others copy mass texts for services and deliveries.
+Here are some common examples of what a spam text might look like. Knowing what to look for can help you stop getting spam texts in the future.
+
+Prize/Money Awards
+
+“Congratulations! You’ve won a $500 gift card to Target. Click here to claim your reward.”
+2. Delivery Notifications
+“Hello [Name], your shipment from UPS will arrive today. Click here to track your package.”
+3. Verification Texts
+“Your Wells Fargo account has been locked for suspicious activity. Please log in here and verify your account.”
+4. Gift Card Scams
+“Hey, this is [Name]. I’m in a meeting, but I need you to order 5 Amazon gift cards ASAP. I’ll reimburse you once you send them to this email address.”
+5. Billing Statements
+“[Name], your Verizon billing statement is ready. Please review your charges and send full payment by [date] to avoid late fees.”
+How Do You Stop Getting Spam Texts?
+At their best, spam texts are simply annoying, but at their worst, they can be a gateway to fraud, identity theft, and cyber crimes — all of which can cost you precious time and money. 
+So how do you stop getting spam texts? While there’s no 100% foolproof solution, there are a few things you can do to ensure you only receive the SMS messages you signed up for. 
+
+
+Block the sender
+
+
+Once you block a number, you won’t receive any calls or texts from them again. On an iPhone, click on the contact that the text came from. When you open the contact card, the Info tab will give you the option to block the number. On an Android, press the three buttons in the top corner of the screen, then select “block and report spam.” 
+There’s no limit to the amount of numbers you can block, so you can do this anytime you get a spam text. 
+
+
+Notify your carrier
+
+
+If a carrier knows that a number is sending spam, they’ll investigate and block them from sending any more messages. All you have to do is forward the spam text you received to 7726 — this works for most major cell phone providers, including AT&T, Verizon, and T-Mobile. 
+
+
+Reply stop
+
+
+While replying STOP to some spam texts may not work, there’s a chance the spam is from a service you signed up for at one point in time. If that’s the case, then legitimate short codes give you the option to opt-out by simply replying STOP. 
+
+
+Use a spam-blocking app or setting
+
+
+These days, most phones come with spam-blocking capabilities built in. If you’re on an iPhone, you can go to your settings, select “Messages,” then scroll down until you find the option to filter unknown senders and toggle it on. On Android, open your messages, and click the three dots in the corner. Then, select “Details” and navigate to “App Settings,” then “Spam Protection.” Finally, toggle “Enable Spam Protection” on. Some carriers offer their own spam protection services for free or at a slight charge, like Verizon’s Call Filter and T-Mobile’s Scam Shield.
+If you can’t access this setting on your phone or you want another layer of protection, you can download a third-party app. Free and paid options include:
+
+SpamHound (Free)
+SMS Spam Stopper ($2.99)
+RoboKiller ($3.99/month or $29.99/year)
+NoMoRobo ($1.99/month or $19.99/year)
+Truecaller (Free and paid options)
+
+Report the sender to the FTC and FCC
+
+
+In 2019, a bipartisan bill called the TRACED Act expanded the FCC and Justice Department’s ability to combat scam texting and robocallers. In 2021, the FCC even created a task force called the “Robocall Response Team.” 
+As part of their increased efforts to crack down on scam texting and calling, the FTC and FCC allow people to submit complaints which are then investigated by law enforcement.
+
+
+Add your number to the Do Not Call list
+
+
+Another tool utilized by the FTC is the National Do Not Call list. You can register your number for free, and if you keep receiving spam calls after 31 days, you can file an official report. 
+ 
+ 
+ 
+Sources:
+
+RoboKiller
+Truecaller
+FTC
+NPR
+Earthweb
+
+ShareTweetShare0 Shares
+
+ShareTweetShare0 Shares
+Share
+Tweet
+Share
+0 Shares
+
+
+Want to Launch Your Own Text Message Program?
+Create your free account today. No credit card required. No catches.
+Sign Up For FREE!
+Contact Us
+Popular Posts
+
+34 Texting and Driving Statistics That Will Make You Put Your Phone Down
+44 Mind-Blowing SMS Marketing and Texting Statistics
+How to Identify a Text Scam
+The Differences Between SMS vs MMS
+What Is RCS Messaging and How Does It Work?
+
+
+
+
+Want to Launch Your Own Text Message Program?
+Create your free account today. No credit card required. No catches.
+Sign Up For FREE!
+Contact Us
+
+
+Want to Launch Your Own Text Message Program?
+Create your free account today. No credit card required. No catches.
+Sign Up For FREE!
+Contact Us
+
+Popular Posts
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Resources
+Text Marketing Best Practices
+The SMS Compliance Guide
+Text Marketing Use Cases
+SlickText Blog
+SlickText Help Center
+
+
+
+
+Product
+Mass Texting Service
+Text Blast Service
+SMS Short Codes
+Business Text Messaging
+SMS Automation
+MMS Marketing
+Text-To-Landline
+SlickText SMS API
+
+
+
+
+Company
+About SlickText
+Affiliate Program
+Privacy policy
+Terms of Use
+Anti-Spam
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+SlickText is a 100% opt-in service. We do not provide lists of phone numbers nor do we access or share our users' contact lists. To learn more about our stance on spam and data privacy, view our anti-spam and privacy policies.
+Standard message & data rates may apply in the US & Canada. For help, text HELP to 31996. To opt-out of any SlickText service, text STOP to 31996.
+Sitemap
+
+
+© 2024 Slick Innovations, LLC. All rights reserved.
+
+
+
+
+
+
+
+
+
+
+
+
+
+Resources
+Text Marketing Best Practices
+The SMS Compliance Guide
+Text Marketing Use Cases
+SlickText Blog
+SlickText Help Center
+
+
+
+
+Product
+Mass Texting Service
+Text Blast Service
+SMS Short Codes
+Business Text Messaging
+SMS Automation
+MMS Marketing
+Text-To-Landline
+SlickText SMS API
+
+
+
+
+Company
+About SlickText
+Affiliate Program
+Privacy policy
+Terms of Use
+Anti-Spam
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+SlickText is a 100% opt-in service. We do not provide lists of phone numbers nor do we access or share our users' contact lists. To learn more about our stance on spam and data privacy, view our anti-spam and privacy policies.
+Standard message & data rates may apply in the US & Canada. For help, text HELP to 31996. To opt-out of any SlickText service, text STOP to 31996.
+Sitemap
+
+
+© 2024 Slick Innovations, LLC. All rights reserved.
+
+
+
+
+
+
+
+
+
+
+
+Resources
+Text Marketing Best Practices
+The SMS Compliance Guide
+Text Marketing Use Cases
+SlickText Blog
+SlickText Help Center
+
+
+
+
+Product
+Mass Texting Service
+Text Blast Service
+SMS Short Codes
+Business Text Messaging
+SMS Automation
+MMS Marketing
+Text-To-Landline
+SlickText SMS API
+
+
+
+
+Company
+About SlickText
+Affiliate Program
+Privacy policy
+Terms of Use
+Anti-Spam
+
+
+
+
+
+
+
+
+
+
+Resources
+Text Marketing Best Practices
+The SMS Compliance Guide
+Text Marketing Use Cases
+SlickText Blog
+SlickText Help Center
+
+
+
+
+Product
+Mass Texting Service
+Text Blast Service
+SMS Short Codes
+Business Text Messaging
+SMS Automation
+MMS Marketing
+Text-To-Landline
+SlickText SMS API
+
+
+
+
+Company
+About SlickText
+Affiliate Program
+Privacy policy
+Terms of Use
+Anti-Spam
+
+
+
+
+
+
+
+
+Resources
+Text Marketing Best Practices
+The SMS Compliance Guide
+Text Marketing Use Cases
+SlickText Blog
+SlickText Help Center
+
+
+
+
+Product
+Mass Texting Service
+Text Blast Service
+SMS Short Codes
+Business Text Messaging
+SMS Automation
+MMS Marketing
+Text-To-Landline
+SlickText SMS API
+
+
+
+
+Company
+About SlickText
+Affiliate Program
+Privacy policy
+Terms of Use
+Anti-Spam
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+SlickText is a 100% opt-in service. We do not provide lists of phone numbers nor do we access or share our users' contact lists. To learn more about our stance on spam and data privacy, view our anti-spam and privacy policies.
+Standard message & data rates may apply in the US & Canada. For help, text HELP to 31996. To opt-out of any SlickText service, text STOP to 31996.
+Sitemap
+
+
+© 2024 Slick Innovations, LLC. All rights reserved.
+
+
+
+
+
+SlickText is a 100% opt-in service. We do not provide lists of phone numbers nor do we access or share our users' contact lists. To learn more about our stance on spam and data privacy, view our anti-spam and privacy policies.
+Standard message & data rates may apply in the US & Canada. For help, text HELP to 31996. To opt-out of any SlickText service, text STOP to 31996.
+Sitemap
+
+
+© 2024 Slick Innovations, LLC. All rights reserved.
+
+
+
+SlickText is a 100% opt-in service. We do not provide lists of phone numbers nor do we access or share our users' contact lists. To learn more about our stance on spam and data privacy, view our anti-spam and privacy policies.
+Standard message & data rates may apply in the US & Canada. For help, text HELP to 31996. To opt-out of any SlickText service, text STOP to 31996.
+Sitemap
+
+
+© 2024 Slick Innovations, LLC. All rights reserved.
+
+17 Spam Text Statistics for 2023 & Spam Text Examples | SlickText
+17 Spam Text Statistics & Spam Text Examples for 2023
+Blog Home » 17 Spam Text Statistics & Spam Text Examples for 2023
+Updated February 3rd, 2023
+Do you feel like you’ve been getting more spam texts than usual? Odds are, it’s because you are.
+Spam texts are unsolicited messages sent by scammers in an attempt to gain personal or financial information. Sometimes, these scammers may use familiar area codes or pretend to be someone you know in order to gain your trust. 
+While carriers are constantly implementing new security measures, spam texting has exploded in popularity across the United States over the past few years. There’s even a new word to describe the phenomenon: smishing. 
+At SlickText, we have a zero-tolerance policy for spam texters and smishing attempts, and we go to extensive lengths to keep bad actors from using our SMS marketing services. Keeping up-to-date on the latest spam texting statistics, data, and best safety practices can help you further protect your personal information and identify what a fake broadcast text message looks like.
+It’s not just you — most Americans have seen a dramatic uptick in spam texting. While there’s no one reason for this increase, the COVID-19 pandemic and adapting to a more remote lifestyle have been significant factors.
+From 2020 to 2021, there was a 58% increase in spam texts sent. 
+Depending on where you live, you might see more spam texts than average. Here are the top five targeted states, as well as the top five states with the most smishing attempts per person. 
+The top five states that spam texters targeted in July of 2022 were:
+The states that received the most spam texts per person in 2021 were:
+
+ 
+Here are the scams and fake messages you should be on the lookout for, as well as the most targeted demographics. 
+The top five most popular text scams in 2021 dealt with:
+Popular scam texting trends:
+ 
+Not only can you lose vital personal information in a spam attack, but it can also be detrimental to your personal finances. 
+ 
+Spam texts have costly consequences if you engage with them, but how do you identify a fake message? Many spam texts mimic the wording and offers you’d receive in a promotional text, while others copy mass texts for services and deliveries.
+Here are some common examples of what a spam text might look like. Knowing what to look for can help you stop getting spam texts in the future.
+“Congratulations! You’ve won a $500 gift card to Target. Click here to claim your reward.”
+2. Delivery Notifications
+“Hello [Name], your shipment from UPS will arrive today. Click here to track your package.”
+3. Verification Texts
+“Your Wells Fargo account has been locked for suspicious activity. Please log in here and verify your account.”
+4. Gift Card Scams
+“Hey, this is [Name]. I’m in a meeting, but I need you to order 5 Amazon gift cards ASAP. I’ll reimburse you once you send them to this email address.”
+5. Billing Statements
+“[Name], your Verizon billing statement is ready. Please review your charges and send full payment by [date] to avoid late fees.”
+At their best, spam texts are simply annoying, but at their worst, they can be a gateway to fraud, identity theft, and cyber crimes — all of which can cost you precious time and money. 
+So how do you stop getting spam texts? While there’s no 100% foolproof solution, there are a few things you can do to ensure you only receive the SMS messages you signed up for. 
+Once you block a number, you won’t receive any calls or texts from them again. On an iPhone, click on the contact that the text came from. When you open the contact card, the Info tab will give you the option to block the number. On an Android, press the three buttons in the top corner of the screen, then select “block and report spam.” 
+There’s no limit to the amount of numbers you can block, so you can do this anytime you get a spam text. 
+If a carrier knows that a number is sending spam, they’ll investigate and block them from sending any more messages. All you have to do is forward the spam text you received to 7726 — this works for most major cell phone providers, including AT&T, Verizon, and T-Mobile. 
+While replying STOP to some spam texts may not work, there’s a chance the spam is from a service you signed up for at one point in time. If that’s the case, then legitimate short codes give you the option to opt-out by simply replying STOP. 
+These days, most phones come with spam-blocking capabilities built in. If you’re on an iPhone, you can go to your settings, select “Messages,” then scroll down until you find the option to filter unknown senders and toggle it on. On Android, open your messages, and click the three dots in the corner. Then, select “Details” and navigate to “App Settings,” then “Spam Protection.” Finally, toggle “Enable Spam Protection” on. Some carriers offer their own spam protection services for free or at a slight charge, like Verizon’s Call Filter and T-Mobile’s Scam Shield.
+If you can’t access this setting on your phone or you want another layer of protection, you can download a third-party app. Free and paid options include:
+In 2019, a bipartisan bill called the TRACED Act expanded the FCC and Justice Department’s ability to combat scam texting and robocallers. In 2021, the FCC even created a task force called the “Robocall Response Team.” 
+As part of their increased efforts to crack down on scam texting and calling, the FTC and FCC allow people to submit complaints which are then investigated by law enforcement.
+Another tool utilized by the FTC is the National Do Not Call list. You can register your number for free, and if you keep receiving spam calls after 31 days, you can file an official report. 
+ 
+ 
+ 
+Create your free account today. No credit card required. No catches.
+SlickText is a 100% opt-in service. We do not provide lists of phone numbers nor do we access or share our users' contact lists. To learn more about our stance on spam and data privacy, view our anti-spam and privacy policies.
+Standard message & data rates may apply in the US & Canada. For help, text HELP to 31996. To opt-out of any SlickText service, text STOP to 31996.
+© 2024 Slick Innovations, LLC. All rights reserved.
+How it Works
+Why SlickText?
+Features
+Pricing
+Contact
+Sign Up!
+
+
+Deliveries: 26.3%
+COVID-19: 6.5%
+Banking: 3.5%
+Apple products and hardware sweepstakes: 3%
+Healthcare: 1.2%
+
+
+
+Block the sender
+
+
+
+
+Notify your carrier
+
+
+
+
+Reply stop
+
+
+
+
+Use a spam-blocking app or setting
+
+
+
+SpamHound (Free)
+SMS Spam Stopper ($2.99)
+RoboKiller ($3.99/month or $29.99/year)
+NoMoRobo ($1.99/month or $19.99/year)
+Truecaller (Free and paid options)
+
+Report the sender to the FTC and FCC
+
+
+
+
+Add your number to the Do Not Call list
+
+
+
+34 Texting and Driving Statistics That Will Make You Put Your Phone Down
+44 Mind-Blowing SMS Marketing and Texting Statistics
+How to Identify a Text Scam
+The Differences Between SMS vs MMS
+What Is RCS Messaging and How Does It Work?
+
+
+Resources
+Text Marketing Best Practices
+The SMS Compliance Guide
+Text Marketing Use Cases
+SlickText Blog
+SlickText Help Center
+
+
+Product
+Mass Texting Service
+Text Blast Service
+SMS Short Codes
+Business Text Messaging
+SMS Automation
+MMS Marketing
+Text-To-Landline
+SlickText SMS API
+
+
+Company
+About SlickText
+Affiliate Program
+Privacy policy
+Terms of Use
+Anti-Spam
+
+Toggle Navigation
+17 Spam Text Statistics & Spam Text Examples for 2023
+Blog Home » 17 Spam Text Statistics & Spam Text Examples for 2023
+Blog Home » 17 Spam Text Statistics & Spam Text Examples for 2023
+17 Spam Text Statistics & Spam Text Examples for 2023
+Do you feel like you’ve been getting more spam texts than usual? Odds are, it’s because you 
+are.
+Spam texts are unsolicited messages sent by scammers in an attempt to gain personal or financial information. Sometimes, these scammers may use familiar area codes or pretend to be someone you know in order to gain your trust. 
+While carriers are constantly implementing new security measures, spam texting has exploded in popularity across the United States over the past few years. There’s even a new word to describe the phenomenon: 
+. 
+At SlickText, we have a zero-tolerance policy for spam texters and smishing attempts, and we go to extensive lengths to keep bad actors from using our 
+SMS marketing
+ services. Keeping up-to-date on the latest spam texting statistics, data, and best safety practices can help you further 
+protect your personal information
+It’s not just you — most Americans have seen a dramatic uptick in spam texting. While there’s no one reason for this increase, the 
+COVID-19 pandemic 
+and adapting to a more remote lifestyle have been significant factors.
+From 2020 to 2021, there was a 58% increase in spam texts sent. 
+In September 2021, the number of spam texts sent was 1.227 million. By comparison, in August of 2022, 10.89 billion spam texts were sent.
+In April of 2021, Americans received around 16.9 spam texts a month. In April of 2022, that number skyrocketed to 41 spam texts a month. 
+There’s no shame in getting caught up in a spam attempt. In fact, as of 2021, 1 in 3 Americans had reported falling for a mobile phone scam, and less than 35% of people realize that they’re a target of a 
+scam texting attack
+. 
+It’s impossible to get a break from spam texts. In fact, in 2021, January and February were the only months with fewer than 6 billion spam messages sent.
+Spam calls decreased by 50% from April to June of 2020, as the COVID-19 pandemic changed the way society operated. 
+Spam text frequency surpassed spam call frequency for the first time in 2020, with the gap continuing to widen in 2021 and 2022 (87,850,585,036 spam texts sent vs. 72,236,875,541 spam calls placed).
+Depending on where you live, you might see more spam texts than average. Here are the top five targeted states, as well as the top five states with the most smishing attempts per person. 
+California: 945,462,222
+Texas: 926,540,428
+Georgia: 797,782,825
+Pennsylvania: 660,963,041 
+627,150,910
+
+
+West Virginia: 515
+Idaho: 491
+New York: 483
+Texas: 422
+Nevada: 420
+Here are the scams and fake messages you should be on the lookout for, as well as the most targeted demographics. 
+Deliveries: 26.3%
+COVID-19
+: 6.5%
+Banking: 3.5%
+Apple products and hardware sweepstakes: 3%
+59.4% of spam recipients in 2021 were male, while 38.3% were female. 
+In 2021, the most targeted age range for phone spam was 35-44 for men and 18-34 for women. The least targeted age range for both genders was 65 and up.  
+More recently, smishers have utilized fake two-factor authentication messages to steal personal information. 
+Hackers also tend to use local area codes like 
+10DLCs
+ or spoof numbers you might recognize in order to gain trust. 
+Not only can you lose vital personal information in a spam attack, but it can also be detrimental to your personal finances. 
+Perhaps surprisingly, younger people have reported losing money to overall fraud more than older generations. In 2021, people ages 20-29 lost money 41% of the time they were exposed to fraud, while those over 80 only lost money 17% of the time. When older people lose money, however, the median amount is $1,500, which is three times the amount lost by young people. 
+The average amount of money lost from a phone scam in 2021 was $502. In 2020, that number was only $351.
+In 2021, there was an estimated $10,066,331,169 lost due to spam texts. 
+At their best, spam texts are simply annoying, but at their worst, they can be a gateway to fraud, identity theft, and cyber crimes — all of which can cost you precious time and money. 
+So how do you stop getting spam texts? While there’s no 100% foolproof solution, there are a few things you can do to ensure you only receive the 
+SMS messages
+ you signed up for. 
+Once you block a number, you won’t receive any calls or texts from them again. On an iPhone, click on the contact that the text came from. When you open the contact card, the Info tab will give you the option to block the number. On an Android, press the three buttons in the top corner of the screen, then select “block and report spam.” 
+There’s no limit to the amount of numbers you can block, so you can do this anytime you get a spam text. 
+If a carrier knows that a number is sending spam, they’ll investigate and block them from sending any more messages. All you have to do is forward the spam text you received to 7726 — this works for most major cell phone providers, including AT&T, Verizon, and T-Mobile. 
+While replying STOP to some spam texts may not work, there’s a chance the spam is from a service you signed up for at one point in time. If that’s the case, then legitimate 
+short codes
+ give you the option to opt-out by simply replying STOP. 
+These days, most phones come with spam-blocking capabilities built in. If you’re on an iPhone, you can go to your settings, select “Messages,” then scroll down until you find the option to filter unknown senders and toggle it on. On Android, open your messages, and click the three dots in the corner. Then, select “Details” and navigate to “App Settings,” then “Spam Protection.” Finally, toggle “Enable Spam Protection” on. Some carriers offer their own spam protection services for free or at a slight charge, like Verizon’s Call Filter and T-Mobile’s Scam Shield.
+If you can’t access this setting on your phone or you want another layer of protection, you can download a third-party app. Free and paid options include:
+SpamHound
+ (Free)
+SMS Spam Stopper
+ ($2.99)
+RoboKiller
+ ($3.99/month or $29.99/year)
+NoMoRobo
+ ($1.99/month or $19.99/year)
+Truecaller
+ (Free and paid options)
+In 2019, a bipartisan bill called the TRACED Act expanded the FCC and Justice Department’s ability to combat scam texting and robocallers. In 2021, the FCC even created a task force called the “Robocall Response Team.” 
+As part of their increased efforts to crack down on scam texting and calling, the 
+FTC
+ and 
+FCC
+ allow people to submit complaints which are then investigated by law enforcement.
+Another tool utilized by the FTC is the 
+National Do Not Call list
+. You can register your number for free, and if you keep receiving spam calls after 31 days, you can file an official report. 
+RoboKiller
+Truecaller
+FTC
+NPR
+Earthweb
+Share
+Share
+Share
+Share
+Tweet
+Tweet
+Tweet
+Tweet
+Share
+Share
+Share
+Share
+0 Shares
+Shares
+How it Works
+Why SlickText?
+Features
+Pricing
+Contact
+Sign Up!
+
+From 2020 to 2021, there was a 58% increase in spam texts sent. 
+
+In September 2021, the number of spam texts sent was 1.227 million. By comparison, in August of 2022, 10.89 billion spam texts were sent.
+In April of 2021, Americans received around 16.9 spam texts a month. In April of 2022, that number skyrocketed to 41 spam texts a month. 
+There’s no shame in getting caught up in a spam attempt. In fact, as of 2021, 1 in 3 Americans had reported falling for a mobile phone scam, and less than 35% of people realize that they’re a target of a scam texting attack. 
+It’s impossible to get a break from spam texts. In fact, in 2021, January and February were the only months with fewer than 6 billion spam messages sent.
+Spam calls decreased by 50% from April to June of 2020, as the COVID-19 pandemic changed the way society operated. 
+Spam text frequency surpassed spam call frequency for the first time in 2020, with the gap continuing to widen in 2021 and 2022 (87,850,585,036 spam texts sent vs. 72,236,875,541 spam calls placed).
+California: 945,462,222
+Texas: 926,540,428
+Georgia: 797,782,825
+Pennsylvania: 660,963,041 
+New York: 627,150,910
+West Virginia: 515
+Idaho: 491
+New York: 483
+Texas: 422
+Nevada: 420
+Deliveries: 26.3%
+COVID-19: 6.5%
+Banking: 3.5%
+Apple products and hardware sweepstakes: 3%
+Healthcare: 1.2%
+59.4% of spam recipients in 2021 were male, while 38.3% were female. 
+In 2021, the most targeted age range for phone spam was 35-44 for men and 18-34 for women. The least targeted age range for both genders was 65 and up.  
+More recently, smishers have utilized fake two-factor authentication messages to steal personal information. 
+Hackers also tend to use local area codes like 10DLCs or spoof numbers you might recognize in order to gain trust. 
+Perhaps surprisingly, younger people have reported losing money to overall fraud more than older generations. In 2021, people ages 20-29 lost money 41% of the time they were exposed to fraud, while those over 80 only lost money 17% of the time. When older people lose money, however, the median amount is $1,500, which is three times the amount lost by young people. 
+The average amount of money lost from a phone scam in 2021 was $502. In 2020, that number was only $351.
+In 2021, there was an estimated $10,066,331,169 lost due to spam texts. 
+Prize/Money Awards
+
+Block the sender
+
+
+Notify your carrier
+
+
+Reply stop
+
+
+Use a spam-blocking app or setting
+
+SpamHound (Free)
+SMS Spam Stopper ($2.99)
+RoboKiller ($3.99/month or $29.99/year)
+NoMoRobo ($1.99/month or $19.99/year)
+Truecaller (Free and paid options)
+
+Report the sender to the FTC and FCC
+
+
+Add your number to the Do Not Call list
+
+RoboKiller
+Truecaller
+FTC
+NPR
+Earthweb
+34 Texting and Driving Statistics That Will Make You Put Your Phone Down
+44 Mind-Blowing SMS Marketing and Texting Statistics
+How to Identify a Text Scam
+The Differences Between SMS vs MMS
+What Is RCS Messaging and How Does It Work?
+Resources
+Text Marketing Best Practices
+The SMS Compliance Guide
+Text Marketing Use Cases
+SlickText Blog
+SlickText Help Center
+Product
+Mass Texting Service
+Text Blast Service
+SMS Short Codes
+Business Text Messaging
+SMS Automation
+MMS Marketing
+Text-To-Landline
+SlickText SMS API
+Company
+About SlickText
+Affiliate Program
+Privacy policy
+Terms of Use
+Anti-Spam

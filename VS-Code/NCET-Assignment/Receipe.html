@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Favorite Recipe</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Merriweather:wght@700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --text-dark: #1a1a1a;
+      --text-light: #5f6368;
+      --accent: #dd4a48;
+      --bg-light: #ffffff;
+      --bg-gray: #f9f9f9;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      background-color: var(--bg-light);
+      color: var(--text-dark);
+      line-height: 1.8;
+    }
+
+    header {
+      padding: 4rem 1rem 2rem;
+      text-align: center;
+      background: linear-gradient(to right, #ffffff, #f7f7f7);
+    }
+
+    header h1 {
+      font-family: 'Merriweather', serif;
+      font-size: 3rem;
+      margin: 0;
+      color: var(--accent);
+    }
+
+    main {
+      max-width: 1100px;
+      margin: auto;
+      padding: 2rem 1rem;
+    }
+
+    .image-container {
+      position: relative;
+      overflow: hidden;
+      border-radius: 14px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+      margin-bottom: 3rem;
+      transition: transform 0.3s ease;
+    }
+
+    .image-container img {
+      width: 100%;
+      height: auto;
+      display: block;
+      transition: transform 0.5s ease;
+    }
+
+    .image-container:hover img {
+      transform: scale(1.05);
+    }
+
+    section {
+      margin-bottom: 3rem;
+    }
+
+    section h2 {
+      font-size: 1.8rem;
+      margin-bottom: 1rem;
+      color: var(--accent);
+      border-left: 5px solid var(--accent);
+      padding-left: 0.8rem;
+    }
+
+    ul, ol {
+      padding-left: 1.5rem;
+      color: var(--text-light);
+    }
+
+    li {
+      margin-bottom: 0.75rem;
+      transition: color 0.3s;
+    }
+
+    li:hover {
+      color: var(--accent);
+    }
+
+    dl {
+      padding-left: 1rem;
+      color: var(--text-light);
+    }
+
+    dt {
+      font-weight: bold;
+      color: var(--text-dark);
+      margin-top: 1rem;
+    }
+
+    dd {
+      margin-left: 1.2rem;
+      margin-bottom: 0.8rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>My Favorite Recipe: Chettinad Kuzhi Paniyaram</h1>
+  </header>
+
+  <main>
+    <div class="image-container">
+      <img src="https://www.tamilnadutourism.tn.gov.in/img/pages/medium-desktop/chettinad-kuzhi-paniyaram-1656996855_88343465475c0e7ee6da.webp" alt="Chettinad Kuzhi Paniyaram">
+    </div>
+
+    <section>
+      <h2>Ingredients</h2>
+      <ul>
+        <li>1 cup raw rice</li>
+        <li>¼ cup urad dal</li>
+        <li>¼ cup fenugreek seeds</li>
+        <li>Oil</li>
+        <li>1 tsp mustard seeds</li>
+        <li>1 tsp urad dal</li>
+        <li>1 pinch asafoetida</li>
+        <li>Curry leaves (handful)</li>
+        <li>1 large onion (finely chopped)</li>
+        <li>1 tbsp ginger (finely chopped)</li>
+        <li>2 green chillies (finely chopped)</li>
+        <li>Salt to taste</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Instructions</h2>
+      <ol>
+        <li>Wash and soak the rice, urad dal, and fenugreek seeds in a bowl for four hours. Drain and grind to a smooth batter.</li>
+        <li>Let the batter ferment overnight or for 6–8 hours.</li>
+        <li>Heat oil and temper with mustard seeds, urad dal, asafoetida, and curry leaves.</li>
+        <li>Add chopped onion, green chilli, ginger, and salt. Sauté well and mix into the batter.</li>
+        <li>Heat the paniyaram pan, pour the batter into moulds, and cook covered for 2–3 minutes.</li>
+        <li>Flip and cook until both sides are golden brown.</li>
+        <li>Serve hot with chutney or sambar.</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Cooking Terms</h2>
+      <dl>
+        <dt>Temper</dt>
+        <dd>The process of adding spices to hot oil to release their flavor.</dd>
+
+        <dt>Ferment</dt>
+        <dd>Allowing batter to sit at room temperature to develop slight sourness and air bubbles.</dd>
+
+        <dt>Saute</dt>
+        <dd>To cook quickly in a small amount of oil over medium-high heat.</dd>
+
+        <dt>Flip</dt>
+        <dd>To turn food to cook both sides evenly.</dd>
+
+        <dt>Mould</dt>
+        <dd>A hollow cavity or pan used to shape or cook food uniformly.</dd>
+      </dl>
+    </section>
+  </main>
+
+</body>
+</html>

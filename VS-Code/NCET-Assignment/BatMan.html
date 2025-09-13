@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Batman | The Dark Knight</title>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Merriweather', serif;
+      background: radial-gradient(circle at top, #0d0d0d, #000000 95%);
+      color: #f5f5f5;
+      overflow-x: hidden;
+    }
+
+    header {
+      text-align: center;
+      padding: 3rem 1rem 2rem;
+      background: linear-gradient(145deg, #111111, #1c1c1c);
+      background-size: 400% 400%;
+      animation: gradientBG 10s ease infinite;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      color: #ffc107;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      position: relative;
+    }
+
+    header h1::after {
+      content: '';
+      position: absolute;
+      width: 80px;
+      height: 3px;
+      background: #ffc107;
+      bottom: -10px;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+
+    @keyframes gradientBG {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 2rem;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2rem;
+    }
+
+    .batman-img {
+      width: 100%;
+      border-radius: 12px;
+      clip-path: polygon(0 0, 100% 0%, 100% 92%, 0% 100%);
+      filter: grayscale(30%) brightness(1.1) contrast(1.2);
+      transition: transform 0.5s ease, filter 0.5s ease;
+    }
+
+    .batman-img:hover {
+      transform: scale(1.02);
+      filter: grayscale(0) brightness(1.2);
+    }
+
+    section {
+      background: transparent;
+      padding: 1rem 0;
+    }
+
+    section h2 {
+      font-size: 1.6rem;
+      color: #fdd835;
+      margin-top: 2rem;
+      margin-bottom: 1rem;
+      border-left: 4px solid #fdd835;
+      padding-left: 10px;
+    }
+
+    p, li, dd {
+      font-size: 1.1rem;
+      margin-bottom: 1rem;
+    }
+
+    ul, ol, dl {
+      margin-left: 2rem;
+    }
+
+    dt {
+      font-weight: bold;
+      color: #ffeb3b;
+    }
+
+    .link-section {
+      text-align: center;
+      margin-top: 4rem;
+      padding: 2.5rem 1rem;
+      background: #101010;
+      border-top: 2px solid #333;
+    }
+
+    .bat-logo {
+      width: 90px;
+      margin-bottom: 1rem;
+      transition: transform 0.4s ease-in-out;
+      opacity: 0.85;
+    }
+
+    .bat-logo:hover {
+      transform: scale(1.15) rotate(-8deg);
+      opacity: 1;
+    }
+
+    .link-section a {
+      display: inline-block;
+      margin-top: 1rem;
+      background: transparent;
+      color: #ffc107;
+      padding: 12px 28px;
+      border: 2px solid #ffc107;
+      border-radius: 30px;
+      font-weight: bold;
+      font-size: 1rem;
+      text-decoration: none;
+      transition: all 0.3s ease-in-out;
+    }
+
+    .link-section a:hover {
+      background-color: #ffc107;
+      color: #000;
+      box-shadow: 0 0 20px #ffc10760;
+      letter-spacing: 1px;
+    }
+
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2.2rem;
+      }
+
+      .bat-logo {
+        width: 60px;
+      }
+
+      .container {
+        padding: 1.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>The Dark Knight Rises</h1>
+  </header>
+
+  <div class="container">
+    <img src="https://wallpapercave.com/wp/wp13483845.jpg" alt="Batman Overlooking Gotham" class="batman-img">
+
+    <section>
+      <p>Batman, also known as Bruce Wayne, is a billionaire by day and Gotham’s silent guardian by night. Motivated by the trauma of losing his parents, he fights crime using intellect, technology, and unbreakable resolve.</p>
+
+      <p>Unlike many superheroes, Batman relies solely on human strength, training, and his moral code. His legacy is one of fear to criminals, but hope to Gotham’s people—a true symbol of justice emerging from the shadows.</p>
+
+      <h2>Top 3 Fun Facts About Batman</h2>
+      <ul>
+        <li>He has mastered over 127 martial arts forms.</li>
+        <li>The Batcave is equipped with a crime lab and AI systems.</li>
+        <li>He carries detailed plans to defeat every member of the Justice League.</li>
+      </ul>
+
+      <h2>Steps to Become Like Batman</h2>
+      <ol>
+        <li>Commit to physical and mental discipline every day.</li>
+        <li>Learn stealth, strategy, and self-defense techniques.</li>
+        <li>Create advanced tools and always be prepared for the worst.</li>
+      </ol>
+
+      <h2>Batman Terms</h2>
+      <dl>
+        <dt>Gotham City</dt>
+        <dd>The crime-ridden city protected by Batman.</dd>
+
+        <dt>Batmobile</dt>
+        <dd>High-tech vehicle used by Batman with armor and gadgets.</dd>
+
+        <dt>Batarang</dt>
+        <dd>A signature bat-shaped throwing weapon used to disarm enemies.</dd>
+      </dl>
+    </section>
+  </div>
+
+  <div class="link-section">
+    <a href="https://www.dc.com/characters/batman" target="_blank">
+      <img src="https://pngimg.com/uploads/batman/batman_PNG89.png" alt="Batman Logo" class="bat-logo"><br>
+      Discover More About Batman
+    </a>
+  </div>
+
+</body>
+</html>

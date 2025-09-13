@@ -1,0 +1,58 @@
+table {
+    border-collapse: collapse;
+    margin: 20px auto;
+    background-color: #fff;
+    border: 2px solid #070707;
+    width: 90%;
+    height: 80vh;
+    cursor: pointer;
+    box-shadow: 0 4px 3px black;
+  }
+  
+  h1 {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    color: #222;
+  }
+  
+  td,
+  th {
+    text-align: center;
+    border: 1px solid black;
+    padding: 10px;
+    font-family: Arial, sans-serif;
+  }
+  
+  
+  th {
+    background-color: hsl(209, 93%, 47%);
+    color: white;
+  }
+  
+  
+  .break,
+  .lunch {
+    background-color: hsl(209, 93%, 47%);
+    color: white;
+    font-weight: bold;
+  }
+  
+  
+  
+  
+  
+  td:not(.break):not(.lunch):not(.day):hover {
+    background-color: #bae6fd;
+    color: #003554;
+    font-weight: bold;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+  
+  
+  
+  
+  .day {
+    font-weight: bold;
+    color: white;
+    background-color: hsl(209, 93%, 47%);
+  }

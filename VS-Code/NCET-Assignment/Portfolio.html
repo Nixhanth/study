@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Nishanth M | AI & ML Engineer | MERN Stack Developer | UI/UX Designer
+    </title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Libre+Baskerville&family=Lato&display=swap"
+      rel="stylesheet"
+    />
+    <script
+      src="https://kit.fontawesome.com/a076d05399.js"
+      crossorigin="anonymous"
+    ></script>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        font-family: "Lato", sans-serif;
+        background-color: #f8f9fb;
+        color: #333;
+        line-height: 1.6;
+      }
+      .navbar {
+        background: linear-gradient(90deg, #0f2027, #203a43, #2c5364);
+        padding: 15px 30px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+      }
+      .logo {
+        font-family: "Libre Baskerville", serif;
+        color: #fff;
+        font-size: 1.8em;
+        font-weight: bold;
+      }
+      .nav-links {
+        display: flex;
+        gap: 20px;
+      }
+      .nav-links a {
+        color: #fff;
+        text-decoration: none;
+        font-size: 1em;
+        padding: 8px 16px;
+        border-radius: 6px;
+        transition: background 0.3s ease;
+      }
+      .nav-links a:hover {
+        background: rgba(255, 255, 255, 0.2);
+      }
+      #home {
+        position: relative;
+        height: 100vh;
+        width: 100%;
+        background: url("https://images.unsplash.com/photo-1514790193030-c89d266d5a9d")
+          no-repeat center center/cover;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+      }
+      #home::before {
+        content: "";
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        background: rgba(255, 255, 255, 0.7);
+        top: 0;
+        left: 0;
+        z-index: 1;
+      }
+      .intro {
+        position: relative;
+        z-index: 2;
+        max-width: 800px;
+        text-align: center;
+        padding: 20px;
+        animation: fadeIn 1.5s ease-in-out;
+      }
+      .intro h1 {
+        font-family: "Libre Baskerville", serif;
+        font-size: 3.5em;
+        color: #203a43;
+        margin-bottom: 20px;
+      }
+      .intro p {
+        font-size: 1.3em;
+        color: #333;
+        margin-bottom: 25px;
+      }
+      .btn {
+        background-color: #203a43;
+        color: #fff;
+        padding: 12px 30px;
+        font-size: 1.1em;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: background 0.3s, transform 0.3s;
+        text-decoration: none;
+        display: inline-block;
+      }
+      .btn:hover {
+        background-color: #0f2027;
+        transform: translateY(-3px);
+      }
+      section {
+        padding: 70px 20px;
+        max-width: 1200px;
+        margin: auto;
+      }
+      section h2 {
+        font-family: "Libre Baskerville", serif;
+        font-size: 2.7em;
+        color: #203a43;
+        text-align: center;
+        margin-bottom: 40px;
+      }
+      section p {
+        font-size: 1.2em;
+        color: #555;
+        text-align: center;
+        max-width: 800px;
+        margin: auto;
+      }
+      .projects-grid,
+      .blog-list {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 30px;
+        margin-top: 40px;
+      }
+      .project-card,
+      .blog-post {
+        background: #ffffff;
+        border-radius: 15px;
+        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+        padding: 25px;
+        text-align: center;
+        transition: transform 0.3s, box-shadow 0.3s;
+      }
+      .project-card:hover,
+      .blog-post:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+      }
+      .project-card h3,
+      .blog-post h3 {
+        color: #007b8f;
+        margin-bottom: 15px;
+        font-size: 1.5em;
+      }
+      .project-card p,
+      .blog-post p {
+        font-size: 1em;
+        color: #555;
+      }
+
+      #contact {
+        background-color: #f4f7f9;
+        padding: 70px 20px;
+      }
+      .contact-form {
+        max-width: 700px;
+        margin: auto;
+        background: #ffffff;
+        padding: 40px;
+        border-radius: 15px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      }
+      .contact-form input,
+      .contact-form textarea {
+        width: 100%;
+        padding: 15px;
+        margin: 15px 0;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+        font-size: 1em;
+        font-family: "Lato", sans-serif;
+      }
+      .contact-form button {
+        background-color: #007b8f;
+        color: #fff;
+        padding: 12px 30px;
+        font-size: 1.1em;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: background 0.3s ease;
+      }
+      .contact-form button:hover {
+        background-color: #005f6b;
+      }
+
+      .menu-toggle {
+        display: none;
+      }
+      @media (max-width: 768px) {
+        .nav-links {
+          display: none;
+          flex-direction: column;
+          background-color: #203a43;
+          position: absolute;
+          right: 0;
+          top: 60px;
+          width: 200px;
+          padding: 20px;
+        }
+        .nav-links.active {
+          display: flex;
+        }
+        .menu-toggle {
+          display: block;
+          color: #fff;
+          font-size: 2em;
+          cursor: pointer;
+        }
+        .intro h1 {
+          font-size: 2.5em;
+        }
+        .intro p {
+          font-size: 1em;
+        }
+      }
+      @keyframes fadeIn {
+        0% {
+          opacity: 0;
+          transform: translateY(20px);
+        }
+        100% {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="logo">Portfolio</div>
+      <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+      <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#blog">Blog</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section id="home">
+      <div class="intro">
+        <h1>Hello, I'm Nishanth M</h1>
+        <p>AI & ML Engineer | MERN Stack Developer | UI/UX Designer</p>
+        <a href="#about" class="btn">Learn More</a>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        I am a Full-Stack Developer, AI/ML Engineer, and UI/UX Designer
+        passionate about building intuitive digital experiences. Skilled in MERN
+        stack development, deep learning frameworks (TensorFlow, Keras,
+        PyTorch), Computer Vision, and Frontend Design (React, Tailwind CSS,
+        Figma).
+      </p>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="projects-grid">
+        <div class="project-card">
+          <h3>Money-Related Spam Detection</h3>
+          <p>
+            Model using 5 algorithms to detect money-related scams. (Internship
+            - Taiwan)
+          </p>
+        </div>
+        <div class="project-card">
+          <h3>Ransomware Assessment Tool</h3>
+          <p>
+            Hackathon project to assess and prevent ransomware attacks using
+            queries.
+          </p>
+        </div>
+        <div class="project-card">
+          <h3>Home Appliances Defect Detection</h3>
+          <p>Image classifier to detect defects in appliances (Hackathon)</p>
+        </div>
+        <div class="project-card">
+          <h3>Data Augmentation Tool</h3>
+          <p>Created synthetic data using Keras for model training.</p>
+        </div>
+        <div class="project-card">
+          <h3>Plant Leaf Disease Detection (CNN)</h3>
+          <p>Used Deep Learning (TF/Keras) to identify leaf disease.</p>
+        </div>
+        <div class="project-card">
+          <h3>Frontend Web App</h3>
+          <p>Built React + Tailwind web app using Vite for speed and design.</p>
+        </div>
+        <div class="project-card">
+          <h3>AI Plant Detection (VIT)</h3>
+          <p>Plant leaf detection using Vision Transformer algorithm.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="blog">
+      <h2>Blog</h2>
+      <div class="blog-list">
+        <div class="blog-post">
+          <h3>Why UI/UX Matters</h3>
+          <p>Exploring the role of design in user satisfaction.</p>
+        </div>
+        <div class="blog-post">
+          <h3>Intro to MERN Stack</h3>
+          <p>Build fast and scalable full-stack apps.</p>
+        </div>
+        <div class="blog-post">
+          <h3>Top AI Trends 2025</h3>
+          <p>What's next in AI and ML innovations?</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <div class="contact-form">
+        <form>
+          <input type="text" placeholder="Your Name" required />
+          <input type="email" placeholder="Your Email" required />
+          <textarea rows="6" placeholder="Your Message" required></textarea>
+          <button type="submit">Send Message</button>
+        </form>
+      </div>
+    </section>
+
+    <script>
+      function toggleMenu() {
+        document.getElementById("navLinks").classList.toggle("active");
+      }
+    </script>
+  </body>
+</html>
